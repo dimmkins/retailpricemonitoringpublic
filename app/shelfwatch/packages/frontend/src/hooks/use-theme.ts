@@ -29,7 +29,9 @@ export function useAppTheme() {
   );
 
   useEffect(() => {
-    document.documentElement.classList.toggle('dark', isDark);
+    const root = document.documentElement;
+    root.classList.toggle('dark', isDark);
+    root.style.colorScheme = isDark ? 'dark' : 'light';
   }, [isDark]);
 
   useEffect(() => {
