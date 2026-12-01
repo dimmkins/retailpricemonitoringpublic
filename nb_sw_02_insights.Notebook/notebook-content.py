@@ -3,6 +3,9 @@
 # METADATA ********************
 
 # META {
+# META   "kernel_info": {
+# META     "name": "synapse_pyspark"
+# META   },
 # META   "dependencies": {
 # META     "lakehouse": {
 # META       "default_lakehouse": "aa1781d4-7888-47fd-827a-130f1b8236d9",
@@ -18,6 +21,13 @@
 # Output: sw.fact_insight (one row per insight), sw.fact_digest (weekly summary per brand).
 # Data sent to the model: only aggregated public shelf data (prices, promo shares, product names). No personal data.
 
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
+
 # CELL ********************
 
 # %% CELL
@@ -25,6 +35,13 @@ WEEKS_TO_BUILD = 2          # latest N weeks (re-generated idempotently)
 AI_MAX_INSIGHTS = 600       # per week, highest priority first; the rest keep the rule text
 AI_DIGEST_BRANDS = 120      # brands with the most SKUs get a weekly AI digest
 USE_AI = True
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
 
 # CELL ********************
 
@@ -60,6 +77,13 @@ dl = dec_to_float(dl)
 lvlt["week_start"] = pd.to_datetime(lvlt.week_start).dt.date
 match = spark.table(f"{S}.bridge_product_match").toPandas()
 print(len(fs), "shelf rows;", target_weeks)
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
 
 # CELL ********************
 
@@ -195,6 +219,13 @@ ins = pd.DataFrame(insights)
 print("rule insights:", len(ins))
 print(ins.groupby(["week_start", "severity"]).size())
 
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
+
 # CELL ********************
 
 # %% CELL  AI phrasing (Fabric AI functions); falls back to the rule text on any error
@@ -239,6 +270,13 @@ if USE_AI and len(ins):
         ai_status = f"ai failed: {type(e).__name__}: {str(e)[:300]}"
 print(ai_status)
 
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
+
 # CELL ********************
 
 # %% CELL  Persist insights
@@ -260,6 +298,13 @@ if spark.catalog.tableExists(f"{S}.fact_insight"):
     sdf = keep.unionByName(sdf, allowMissingColumns=True)
 sdf.cache().count()
 sdf.write.mode("overwrite").option("overwriteSchema", "true").saveAsTable(f"{S}.fact_insight")
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
 
 # CELL ********************
 
@@ -300,9 +345,23 @@ if spark.catalog.tableExists(f"{S}.fact_digest"):
 dsdf.cache().count()
 dsdf.write.mode("overwrite").option("overwriteSchema", "true").saveAsTable(f"{S}.fact_digest")
 
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
+
 # CELL ********************
 
 # %% CELL  Run log
 log = spark.createDataFrame([(dt.datetime.utcnow(), str(latest), len(ins), ai_status, digest_status)], "run_utc timestamp, latest_week string, insights long, ai_status string, digest_status string")
 log.write.mode("append").saveAsTable(f"{S}.log_insight_run")
 print(ai_status, "|", digest_status)
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
