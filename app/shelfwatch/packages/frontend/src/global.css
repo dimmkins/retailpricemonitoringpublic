@@ -161,8 +161,14 @@
 }
 
 @layer base {
+  :root {
+    color-scheme: light;
+  }
+
   .dark {
     /* Color tokens — dark theme */
+    color-scheme: dark;
+
     --color-background: #292929;
     --color-foreground: #ffffff;
 
@@ -225,6 +231,11 @@
   textarea,
   button {
     font-family: inherit;
+  }
+
+  select option {
+    color: var(--color-popover-foreground);
+    background-color: var(--color-popover);
   }
 }
 

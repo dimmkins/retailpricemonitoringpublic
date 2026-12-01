@@ -33,6 +33,7 @@ afterEach(() => {
   document.documentElement.removeAttribute('data-theme');
   document.documentElement.removeAttribute('data-appearance');
   document.documentElement.classList.remove('dark');
+  document.documentElement.style.removeProperty('color-scheme');
   vi.unstubAllGlobals();
 });
 
@@ -45,6 +46,9 @@ describe('app theme', () => {
 
       expect(result.current.isDark).toBe(isDark);
       expect(document.documentElement.classList.contains('dark')).toBe(isDark);
+      expect(document.documentElement.style.colorScheme).toBe(
+        isDark ? 'dark' : 'light'
+      );
       expect(window.matchMedia).toHaveBeenCalledWith(
         '(prefers-color-scheme: dark)'
       );
@@ -77,9 +81,11 @@ describe('app theme', () => {
     act(() => setSystemTheme(true));
     expect(result.current.isDark).toBe(true);
     expect(document.documentElement).toHaveClass('dark');
+    expect(document.documentElement.style.colorScheme).toBe('dark');
     act(() => setSystemTheme(false));
     expect(result.current.isDark).toBe(false);
     expect(document.documentElement).not.toHaveClass('dark');
+    expect(document.documentElement.style.colorScheme).toBe('light');
   });
 
   it.each([false, true])(
