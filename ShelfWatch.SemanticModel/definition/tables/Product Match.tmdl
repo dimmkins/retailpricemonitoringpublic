@@ -1,0 +1,27 @@
+/// Same product sold by different retailers in one country (matched on brand, pack size and product-name words). One Match ID per product group.
+table 'Product Match'
+
+	column 'Product SK'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_sk
+
+	column 'Match ID'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: match_id
+
+	column 'Country Code'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: country_code
+
+	partition 'Product Match' = entity
+		mode: directLake
+		source
+			entityName: bridge_product_match
+			schemaName: sw
+			expressionSource: 'DirectLake - RetailPriceLH'
+

@@ -1,0 +1,39 @@
+services:
+  auth:
+    expiryInMinutes: 60
+    password:
+      enabled: false
+    fabric:
+      enabled: true
+      externalEntraExchange: true
+    allowedRedirectUris:
+    - http://localhost:5173
+    - http://127.0.0.1:5173
+    - http://localhost:5174
+    - http://127.0.0.1:5174
+    enabled: true
+  data:
+    dialect: ''
+    allowIntrospection: false
+    enabled: false
+  storage:
+    enabled: false
+  staticHosting:
+    indexDocument: index.html
+    anonymousAccess: false
+    embedded:
+      only: false
+    enabled: true
+  functions:
+    enabled: false
+connectors:
+  shelfwatch:
+    connector: fabric-semanticmodel
+    version: 1
+    operations:
+    - name: executeQuery
+    auth:
+      type: delegated
+    config:
+      workspaceId: 973cf956-bde2-4558-a6ce-d87e89f17c5e
+      itemId: 76aedc19-befc-40b3-a637-4957c72cbe7a

@@ -1,0 +1,60 @@
+/// Scrape weeks (ISO week, Monday). One row per week with data; Week Index counts scraped weeks only.
+table Week
+
+	column 'Week Start'
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: week_start
+
+	column 'Week End'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: week_end
+
+	column 'Week Label'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: week_label
+		sortByColumn: 'Week Index'
+
+	column 'ISO Week'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: iso_week
+
+	column 'ISO Year'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: iso_year
+
+	/// 1 = first scraped week.
+	column 'Week Index'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: week_index
+
+	/// 0 = latest scraped week.
+	column 'Weeks Ago'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: weeks_ago
+
+	column 'Is Latest'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_latest
+
+	partition Week = entity
+		mode: directLake
+		source
+			entityName: dim_week
+			schemaName: sw
+			expressionSource: 'DirectLake - RetailPriceLH'
+

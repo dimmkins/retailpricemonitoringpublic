@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Retail_Rimi_LT",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/Retail_Rimi_LT",
+        "itemId": "b48c667a-f871-4cf8-bc82-51e490557503",
+        "workspaceId": "72b87263-cad1-40da-b1f4-a597db972de6"
+      }
+    }
+  },
+  {
+    "name": "Retail_Rimi",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/Retail_Rimi",
+        "itemId": "b48c667a-f871-4cf8-bc82-51e490557503",
+        "workspaceId": "72b87263-cad1-40da-b1f4-a597db972de6"
+      }
+    }
+  },
+  {
+    "name": "Retail_IKI_LT",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/Retail_IKI_LT",
+        "itemId": "b48c667a-f871-4cf8-bc82-51e490557503",
+        "workspaceId": "72b87263-cad1-40da-b1f4-a597db972de6"
+      }
+    }
+  },
+  {
+    "name": "Retail_Barbora_LT",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/Retail_Barbora_LT",
+        "itemId": "b48c667a-f871-4cf8-bc82-51e490557503",
+        "workspaceId": "72b87263-cad1-40da-b1f4-a597db972de6"
+      }
+    }
+  },
+  {
+    "name": "Retail_Barbora",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/Retail_Barbora",
+        "itemId": "b48c667a-f871-4cf8-bc82-51e490557503",
+        "workspaceId": "72b87263-cad1-40da-b1f4-a597db972de6"
+      }
+    }
+  }
+]

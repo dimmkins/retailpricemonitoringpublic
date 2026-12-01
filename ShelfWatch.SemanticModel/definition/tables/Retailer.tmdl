@@ -1,0 +1,46 @@
+/// Monitored e-shops: Rimi LV/LT, Barbora LV/LT, IKI LT.
+table Retailer
+
+	column 'Retailer Key'
+		dataType: string
+		isHidden
+		isKey
+		summarizeBy: none
+		sourceColumn: retailer_key
+
+	column Retailer
+		dataType: string
+		summarizeBy: none
+		sourceColumn: retailer
+		sortByColumn: 'Retailer Sort'
+
+	column Chain
+		dataType: string
+		summarizeBy: none
+		sourceColumn: chain
+
+	column 'Country Code'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: country_code
+
+	column Country
+		dataType: string
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: country
+
+	column 'Retailer Sort'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: retailer_sort
+
+	partition Retailer = entity
+		mode: directLake
+		source
+			entityName: dim_retailer
+			schemaName: sw
+			expressionSource: 'DirectLake - RetailPriceLH'
+

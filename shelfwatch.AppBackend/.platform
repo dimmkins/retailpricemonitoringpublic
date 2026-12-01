@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "AppBackend",
+    "displayName": "shelfwatch"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7cdfadd7-ee1b-9e6b-4481-331265b13be8"
+  }
+}
