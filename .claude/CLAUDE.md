@@ -8,6 +8,7 @@
 - **Platforma:** Microsoft Fabric + Power BI (workspaces, Lakehouse, Warehouse, semantiskie modeļi, atskaites).
 - **Projekta formāts:** Power BI atskaites un modeļi tiek glabāti kā **PBIP** (PBIR + TMDL), versiju kontrolē Git.
 - **Savienošanās:** tikai caur **Azure CLI** (`az`) un, ja pieejams, **Fabric CLI** (`fab`). Nekādu pieslēgšanās datu kodā vai konfigurācijā.
+- **papildus informācija**
 
 ### Autentifikācija
 
