@@ -1,0 +1,43 @@
+id: shelfwatch
+name: shelfwatch
+version: 1.0.0
+services:
+  auth:
+    enabled: true
+    fabric:
+      enabled: true
+      externalEntraExchange: true
+    password:
+      enabled: false
+    allowedRedirectUris:
+      - http://localhost:5173
+      - http://127.0.0.1:5173
+      - https://fast-cave-dc79f1cbd1-westeurope.webapp.fabricapps.net
+  data:
+    enabled: false
+    path: packages/data
+    buildCommand: npm run build
+  staticHosting:
+    enabled: true
+    path: packages/frontend
+    folder: dist
+    buildCommand: npm run build:fabric
+    indexDocument: index.html
+    assetAccess: protected
+    embedded:
+      only: false
+  storage:
+    enabled: false
+  functions:
+    enabled: false
+connectors:
+  - name: shelfwatch
+    type: fabric-semanticmodel
+    config:
+      workspaceId: 973cf956-bde2-4558-a6ce-d87e89f17c5e
+      itemId: 76aedc19-befc-40b3-a637-4957c72cbe7a
+    auth:
+      type: delegated
+    version: "1"
+    operations:
+      - name: executeQuery

@@ -1,0 +1,14 @@
+[     571ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:15795
+[   13189ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   57670ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   57954ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   58969ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[  122554ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1078
+[  127272ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=94b6a734:15795
+[  131356ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[  146059ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1078
+[  148784ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=94b6a734:15795
+[  151277ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[  159062ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1078
+[  161938ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=94b6a734:15795
+[  165450ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364

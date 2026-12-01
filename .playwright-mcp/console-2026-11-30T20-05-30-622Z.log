@@ -1,0 +1,136 @@
+[    3222ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:15795
+[   18426ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   38471ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   65710ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   65887ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   66557ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   67104ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   67352ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[   68384ms] [WARNING] WARN Domains that should be unioned has conflicting sort properties. Sort will be set to true. @ http://localhost:5173/@vite/client:364
+[  261108ms] [ERROR] [vite] SyntaxError: The requested module '/src/components/ui.tsx' does not provide an export named 'weekLong' @ http://localhost:5173/@vite/client:364
+[  261109ms] [ERROR] [vite] Failed to reload /src/app/Shell.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:364
+[  261127ms] [ERROR] [vite] SyntaxError: The requested module '/src/components/ui.tsx' does not provide an export named 'weekLong' @ http://localhost:5173/@vite/client:364
+[  261127ms] [ERROR] [vite] Failed to reload /src/app/FilterBar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:364
+[  261265ms] [ERROR] [vite] SyntaxError: The requested module '/src/components/ui.tsx' does not provide an export named 'weekLong' @ http://localhost:5173/@vite/client:364
+[  261265ms] [ERROR] [vite] Failed to reload /src/app/FilterBar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:364
+[  261266ms] [ERROR] [vite] SyntaxError: The requested module '/src/components/ui.tsx' does not provide an export named 'weekLong' @ http://localhost:5173/@vite/client:364
+[  261266ms] [ERROR] [vite] Failed to reload /src/app/Shell.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:364
+[  261283ms] [ERROR] [ErrorBoundary] Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) @ http://localhost:5173/@vite/client:364
+[  261285ms] [ERROR] [ErrorBoundary] Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) @ http://localhost:5173/@vite/client:364
+[  261289ms] [ERROR] %o
+
+%s
+
+%s
+ Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) The above error occurred in the <Shell> component. React will try to recreate this component tree from scratch using the error boundary you provided, C. @ http://localhost:5173/@vite/client:364
+[  261301ms] [ERROR] [vite] SyntaxError: The requested module '/src/components/ui.tsx' does not provide an export named 'weekLong' @ http://localhost:5173/@vite/client:364
+[  261301ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:364
+[  261305ms] [ERROR] [vite] SyntaxError: The requested module '/src/components/ui.tsx' does not provide an export named 'weekLong' @ http://localhost:5173/@vite/client:364
+[  261306ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:364
+[  261333ms] [ERROR] [ErrorBoundary] Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) @ http://localhost:5173/@vite/client:364
+[  261335ms] [ERROR] [ErrorBoundary] Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) @ http://localhost:5173/@vite/client:364
+[  261336ms] [ERROR] %o
+
+%s
+
+%s
+ Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) The above error occurred in the <Shell> component. React will try to recreate this component tree from scratch using the error boundary you provided, C. @ http://localhost:5173/@vite/client:364
+[  285541ms] [ERROR] [ErrorBoundary] Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) @ http://localhost:5173/@vite/client:364
+[  285544ms] [ERROR] [ErrorBoundary] Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) @ http://localhost:5173/@vite/client:364
+[  285546ms] [ERROR] %o
+
+%s
+
+%s
+ Error: useFilters must be used inside FilterProvider
+    at useFilters (http://localhost:5173/src/app/filters.tsx:54:21)
+    at Shell (http://localhost:5173/src/app/Shell.tsx:223:22)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:14133:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:4398:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:5769:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:6385:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:942:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9142:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9038:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:9022:6) The above error occurred in the <Shell> component. React will try to recreate this component tree from scratch using the error boundary you provided, C. @ http://localhost:5173/@vite/client:364
+[  418663ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=301e0881:15795

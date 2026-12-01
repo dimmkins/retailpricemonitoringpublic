@@ -1,0 +1,6 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _mine = TREATAS({@@MINE@@}, 'Product'[Brand])
+EVALUATE
+  SUMMARIZECOLUMNS('Product'[Category], 'Retailer'[Retailer], 'Retailer'[Retailer Sort], _week, _mine, "Listed", [Listed SKUs])
+ORDER BY 'Product'[Category], 'Retailer'[Retailer Sort]

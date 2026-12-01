@@ -1,0 +1,27 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-11-30T19:30:00Z"},
+  "title": "ShelfWatch Baltics — UI mockup",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1920, "h": 1080, "title": "1 · Overview — Weekly Shelf Pulse", "is_interactive": true},
+    "Price.dc.html": {"x": 2000, "y": 0, "w": 1920, "h": 1080, "title": "2 · Price positioning", "is_interactive": true},
+    "Promotions.dc.html": {"x": 4000, "y": 0, "w": 1920, "h": 1080, "title": "3 · Promotions", "is_interactive": true},
+    "Assortment.dc.html": {"x": 6000, "y": 0, "w": 1920, "h": 1080, "title": "4 · Assortment & Availability", "is_interactive": true},
+    "LvLt.dc.html": {"x": 0, "y": 1500, "w": 1920, "h": 1080, "title": "5 · LV vs LT (Rimi)", "is_interactive": true},
+    "Product.dc.html": {"x": 2000, "y": 1500, "w": 1920, "h": 1080, "title": "6 · Product detail (drill-through)", "is_interactive": true},
+    "Insights.dc.html": {"x": 4000, "y": 1500, "w": 1920, "h": 1080, "title": "7 · AI Insights feed", "is_interactive": true},
+    "DesignSystem.dc.html": {"x": 6000, "y": 1500, "w": 1920, "h": 1080, "title": "Design tokens & components"},
+    "Nav.dc.html": {"x": 0, "y": 3000, "w": 232, "h": 1080, "title": "Component · Nav"},
+    "TopBar.dc.html": {"x": 312, "y": 3000, "w": 1688, "h": 72, "title": "Component · Top bar"}
+  },
+  "order": ["Main.dc.html", "Price.dc.html", "Promotions.dc.html", "Assortment.dc.html", "LvLt.dc.html", "Product.dc.html", "Insights.dc.html", "DesignSystem.dc.html", "Nav.dc.html", "TopBar.dc.html"],
+  "notes": {
+    "t1": {"x": 0, "y": -300, "text": "Report pages · 1920×1080 · Power BI canvas — demo: LAIMA vs competitors, Chocolate, W48 2026 (real data)", "kind": "title1", "maxW": 7920},
+    "t2": {"x": 0, "y": 1200, "text": "Drill-through, AI insights and design system", "kind": "title1", "maxW": 7920},
+    "t3": {"x": 0, "y": 2700, "text": "Shared components", "kind": "title1", "maxW": 2000},
+    "s1": {"x": 2100, "y": 3000, "w": 520, "text": "All figures come from the weekly scrape of 26 Nov 2026 (W48) in SampleDWH MI. Product images are placeholders — in Power BI they come from the ImageURL column. Nav + top bar = Fabric app shell; the content area (1688×1008 from x=232, y=72) is the Power BI page.", "fill": "teal"}
+  },
+  "designSystems": []
+}

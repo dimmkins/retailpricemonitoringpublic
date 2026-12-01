@@ -1,0 +1,586 @@
+- generic [ref=e5]:
+  - navigation "Main" [ref=e6]:
+    - generic [ref=e19]:
+      - generic [ref=e20]: ShelfWatch
+      - generic [ref=e21]: Baltics
+    - generic [ref=e22]:
+      - generic [ref=e23]: Analyse
+      - button "Overview" [ref=e24]
+      - button "Price" [ref=e30]
+      - button "Promotions" [ref=e34]
+      - button "Assortment" [ref=e39]
+      - button "LV vs LT" [ref=e43]
+      - button "Product detail" [ref=e47]
+    - generic [ref=e58]:
+      - generic [ref=e59]: Intelligence
+      - button "AI insights" [ref=e60]
+    - generic [ref=e64]:
+      - generic [ref=e65]: Coverage
+      - generic [ref=e66]: Rimi, Barbora (LV + LT), IKI LT · weekly e-shop scrape
+  - generic [ref=e67]:
+    - banner [ref=e68]:
+      - generic [ref=e69]:
+        - heading "Weekly Shelf Pulse" [level=1] [ref=e70]
+        - generic [ref=e71]: Your brand vs competitors, this week
+      - group "Filters" [ref=e72]:
+        - generic [ref=e73]:
+          - generic [ref=e74]: Week
+          - combobox "Week" [ref=e75]:
+            - option "W48 2026 · 2026-11-23" [selected]
+            - option "W47 2026 · 2026-11-16"
+            - option "W46 2026 · 2026-11-09"
+            - option "W45 2026 · 2026-11-02"
+            - option "W44 2026 · 2026-10-26"
+            - option "W43 2026 · 2026-10-19"
+            - option "W42 2026 · 2026-10-12"
+            - option "W41 2026 · 2026-10-05"
+            - option "W40 2026 · 2026-09-28"
+            - option "W39 2026 · 2026-09-21"
+            - option "W38 2026 · 2026-09-14"
+            - option "W37 2026 · 2026-09-07"
+            - option "W36 2026 · 2026-08-31"
+            - option "W35 2026 · 2026-08-24"
+            - option "W34 2026 · 2026-08-17"
+            - option "W33 2026 · 2026-08-10"
+            - option "W32 2026 · 2026-08-03"
+            - option "W31 2026 · 2026-07-27"
+            - option "W30 2026 · 2026-07-20"
+            - option "W29 2026 · 2026-07-13"
+            - option "W28 2026 · 2026-07-06"
+            - option "W27 2026 · 2026-06-29"
+            - option "W26 2026 · 2026-06-22"
+            - option "W25 2026 · 2026-06-15"
+            - option "W24 2026 · 2026-06-08"
+            - option "W23 2026 · 2026-06-01"
+            - option "W22 2026 · 2026-05-25"
+            - option "W21 2026 · 2026-05-18"
+            - option "W20 2026 · 2026-05-11"
+            - option "W19 2026 · 2026-05-04"
+            - option "W18 2026 · 2026-04-27"
+            - option "W17 2026 · 2026-04-20"
+            - option "W16 2026 · 2026-04-13"
+            - option "W15 2026 · 2026-04-06"
+            - option "W14 2026 · 2026-03-30"
+            - option "W13 2026 · 2026-03-23"
+            - option "W12 2026 · 2026-03-16"
+            - option "W11 2026 · 2026-03-09"
+            - option "W10 2026 · 2026-03-02"
+            - option "W09 2026 · 2026-02-23"
+            - option "W08 2026 · 2026-02-16"
+            - option "W07 2026 · 2026-02-09"
+            - option "W06 2026 · 2026-02-02"
+            - option "W05 2026 · 2026-01-26"
+            - option "W04 2026 · 2026-01-19"
+            - option "W03 2026 · 2026-01-12"
+            - option "W02 2026 · 2026-01-05"
+            - option "W01 2026 · 2025-12-29"
+            - option "W52 2025 · 2025-12-22"
+            - option "W51 2025 · 2025-12-15"
+            - option "W50 2025 · 2025-12-08"
+            - option "W49 2025 · 2025-12-01"
+            - option "W48 2025 · 2025-11-24"
+            - option "W47 2025 · 2025-11-17"
+            - option "W46 2025 · 2025-11-10"
+            - option "W45 2025 · 2025-11-03"
+            - option "W44 2025 · 2025-10-27"
+            - option "W43 2025 · 2025-10-20"
+            - option "W42 2025 · 2025-10-13"
+            - option "W41 2025 · 2025-10-06"
+            - option "W40 2025 · 2025-09-29"
+            - option "W39 2025 · 2025-09-22"
+            - option "W38 2025 · 2025-09-15"
+            - option "W37 2025 · 2025-09-08"
+            - option "W36 2025 · 2025-09-01"
+            - option "W35 2025 · 2025-08-25"
+            - option "W34 2025 · 2025-08-18"
+            - option "W33 2025 · 2025-08-11"
+            - option "W32 2025 · 2025-08-04"
+            - option "W31 2025 · 2025-07-28"
+            - option "W30 2025 · 2025-07-21"
+            - option "W29 2025 · 2025-07-14"
+            - option "W28 2025 · 2025-07-07"
+            - option "W27 2025 · 2025-06-30"
+            - option "W26 2025 · 2025-06-23"
+            - option "W25 2025 · 2025-06-16"
+            - option "W24 2025 · 2025-06-09"
+            - option "W23 2025 · 2025-06-02"
+            - option "W22 2025 · 2025-05-26"
+            - option "W21 2025 · 2025-05-19"
+            - option "W19 2025 · 2025-05-05"
+            - option "null · null"
+        - generic [ref=e76]:
+          - generic [ref=e77]: Country
+          - combobox "Country" [ref=e78]:
+            - option "Latvia" [selected]
+            - option "Lithuania"
+        - generic [ref=e79]:
+          - generic [ref=e80]: Category
+          - combobox "Category" [ref=e81]:
+            - option "Candy & sweets"
+            - option "Spices & sauces"
+            - option "Biscuits & wafers"
+            - option "Canned food"
+            - option "Bread & bakery"
+            - option "Chocolate" [selected]
+            - option "World cuisine"
+            - option "Nuts & dried fruit"
+            - option "Juices & drinks"
+            - option "Salty snacks"
+        - generic [ref=e82]:
+          - generic [ref=e83]: My brand
+          - combobox "My brand" [ref=e84]:
+            - option "LAIMA" [selected]
+            - option "MILKA"
+            - option "PERGALE"
+            - option "ROSHEN"
+            - option "KARL FAZER"
+            - option "KITKAT"
+            - option "KINDER"
+            - option "SKRIVERU"
+            - option "SCHOGETTEN"
+            - option "SNICKERS"
+            - option "RIMI"
+            - option "GEISHA"
+            - option "RITTER SPORT"
+            - option "TWIX"
+            - option "TUPLA"
+            - option "WELL DONE PREMIUM"
+            - option "LION"
+            - option "PRINCE POLO"
+            - option "MIO&RIO"
+            - option "MILLENNIUM"
+            - option "POESIA"
+            - option "CHUVS"
+            - option "LINDT"
+            - option "TOBLERONE"
+            - option "NESTLE"
+            - option "BLUM BACKERS"
+            - option "TOFFIFEE"
+            - option "MERCURY PLUS"
+            - option "SALLING"
+            - option "3 BIT"
+            - option "BOUNTY"
+            - option "RIMI SMART"
+            - option "MERCI"
+            - option "SELECTION BY RIMI"
+            - option "ALPINELLA"
+            - option "NUTELLA"
+            - option "MARABOU"
+            - option "KALEV"
+            - option "MARS"
+            - option "NUTEGO"
+            - option "RIF"
+            - option "DAIM"
+            - option "APP'LITE"
+            - option "LILVA"
+            - option "CEMOI"
+            - option "GO ON"
+            - option "DIOREL"
+            - option "PURE CHOCOLATE"
+            - option "LOTUS BISCOFF"
+            - option "JACO"
+            - option "KARUNA MIGLE"
+            - option "RIMI GREATLIFE"
+            - option "HEMATOGENAS"
+            - option "CADBURY"
+            - option "DUMLE"
+            - option "RIKOND"
+            - option "ZENTIS"
+            - option "MILKY WAY"
+            - option "MANIJA"
+            - option "JAUNVITA"
+            - option "PAW PATROL"
+        - generic [ref=e85]:
+          - generic [ref=e86]: Competitors
+          - combobox "Add or remove competitor" [ref=e87]:
+            - option "MILKA, PERGALE, KARL FAZER" [selected]
+            - option "✓ MILKA"
+            - option "✓ PERGALE"
+            - option "ROSHEN"
+            - option "✓ KARL FAZER"
+            - option "KITKAT"
+            - option "KINDER"
+            - option "SKRIVERU"
+            - option "SCHOGETTEN"
+            - option "SNICKERS"
+            - option "RIMI"
+            - option "GEISHA"
+            - option "RITTER SPORT"
+            - option "TWIX"
+            - option "TUPLA"
+            - option "WELL DONE PREMIUM"
+            - option "LION"
+            - option "PRINCE POLO"
+            - option "MIO&RIO"
+            - option "MILLENNIUM"
+            - option "POESIA"
+            - option "CHUVS"
+            - option "LINDT"
+            - option "TOBLERONE"
+            - option "NESTLE"
+            - option "BLUM BACKERS"
+            - option "TOFFIFEE"
+            - option "MERCURY PLUS"
+            - option "SALLING"
+            - option "3 BIT"
+            - option "BOUNTY"
+            - option "RIMI SMART"
+            - option "MERCI"
+            - option "SELECTION BY RIMI"
+            - option "ALPINELLA"
+            - option "NUTELLA"
+            - option "MARABOU"
+            - option "KALEV"
+            - option "MARS"
+            - option "NUTEGO"
+            - option "RIF"
+            - option "DAIM"
+            - option "APP'LITE"
+            - option "LILVA"
+            - option "CEMOI"
+            - option "GO ON"
+            - option "DIOREL"
+            - option "PURE CHOCOLATE"
+            - option "LOTUS BISCOFF"
+            - option "JACO"
+            - option "KARUNA MIGLE"
+            - option "RIMI GREATLIFE"
+            - option "HEMATOGENAS"
+            - option "CADBURY"
+            - option "DUMLE"
+            - option "RIKOND"
+            - option "ZENTIS"
+            - option "MILKY WAY"
+            - option "MANIJA"
+            - option "JAUNVITA"
+            - option "PAW PATROL"
+      - button "Switch to dark mode" [ref=e88]
+    - main [ref=e91]:
+      - generic [ref=e92]:
+        - region "This week in 30 seconds" [ref=e93]:
+          - generic [ref=e94]:
+            - heading "This week in 30 seconds" [level=2] [ref=e95]
+            - generic [ref=e96]: AI summary of the latest scrape for your brand, competitors and category
+            - button "See all 7 insights →" [ref=e193]
+          - generic [ref=e194]:
+            - article [ref=e195]:
+              - generic [ref=e196]:
+                - generic [ref=e197]: High
+                - generic [ref=e198]: Promotion
+                - generic "Phrased by Fabric AI functions" [ref=e200]: AI
+              - heading "MILKA promotions at Barbora LV" [level=3] [ref=e204]
+              - paragraph [ref=e205]: MILKA has 25 of 35 Chocolate SKUs on promotion at Barbora LV; promo share 0.714, up from 0.114, average discount 0.261.
+            - article [ref=e206]:
+              - generic [ref=e207]:
+                - generic [ref=e208]: High
+                - generic [ref=e209]: Price
+                - generic "Phrased by Fabric AI functions" [ref=e211]: AI
+              - heading "Karl Fazer Crunchy 55g Price Gap" [level=3] [ref=e215]
+              - paragraph [ref=e216]: Šokolādes batoniņš Karl Fazer Crunchy 55g is 51% dearer at Rimi LV than at Barbora LV — Regular price €1.95 at Rimi LV vs €1.29 at Barbora LV for the same product.
+            - article [ref=e217]:
+              - generic [ref=e218]:
+                - generic [ref=e219]: High
+                - generic [ref=e220]: Price
+                - generic "Phrased by Fabric AI functions" [ref=e222]: AI
+              - 'heading "Price gap: Īpaši tumšā šokolāde 70% 90g" [level=3] [ref=e226]'
+              - paragraph [ref=e227]: Īpaši tumšā šokolāde Laima Lukss 70% 90g (LAIMA) is 50% dearer at Rimi LV — Regular price €2.99 at Rimi LV vs €1.99 at Barbora LV for the same product.
+        - region "Key indicators" [ref=e228]:
+          - region "Listed SKUs · LAIMA" [ref=e230]:
+            - generic [ref=e231]:
+              - heading "Listed SKUs · LAIMA" [level=4] [ref=e234]
+              - group "77. ± 0 vs previous week. of 533 in category" [ref=e236]:
+                - generic [ref=e237]:
+                  - generic [ref=e238]: "77"
+                  - generic [ref=e239]:
+                    - generic [ref=e240]: ± 0
+                    - generic [ref=e242]: vs previous week
+                  - generic [ref=e243]: of 533 in category
+          - region "Share of assortment" [ref=e246]:
+            - generic [ref=e247]:
+              - heading "Share of assortment" [level=4] [ref=e250]
+              - group "14.4%. ▼ 0.1 pp vs previous week. your SKUs / category SKUs" [ref=e252]:
+                - generic [ref=e253]:
+                  - generic [ref=e254]: 14.4%
+                  - generic [ref=e255]:
+                    - generic [ref=e256]: ▼ 0.1 pp
+                    - generic [ref=e258]: vs previous week
+                  - generic [ref=e259]: your SKUs / category SKUs
+          - region "Promo share" [ref=e262]:
+            - generic [ref=e263]:
+              - heading "Promo share" [level=4] [ref=e266]
+              - group "28.6%. ▼ 1.3 pp vs previous week. Category 21.2%" [ref=e268]:
+                - generic [ref=e269]:
+                  - generic [ref=e270]: 28.6%
+                  - generic [ref=e271]:
+                    - generic [ref=e272]: ▼ 1.3 pp
+                    - generic [ref=e274]: vs previous week
+                  - generic [ref=e275]: Category 21.2%
+          - region "Avg discount depth" [ref=e278]:
+            - generic [ref=e279]:
+              - heading "Avg discount depth" [level=4] [ref=e282]
+              - group "30.8%. ± 0.0 pp vs previous week. Category 28.7%" [ref=e284]:
+                - generic [ref=e285]:
+                  - generic [ref=e286]: 30.8%
+                  - generic [ref=e287]:
+                    - generic [ref=e288]: ± 0.0 pp
+                    - generic [ref=e290]: vs previous week
+                  - generic [ref=e291]: Category 28.7%
+          - region "Price index vs category" [ref=e294]:
+            - generic [ref=e295]:
+              - heading "Price index vs category" [level=4] [ref=e298]
+              - group "105. ± 0 vs previous week. €24.89/kg vs €23.63/kg" [ref=e300]:
+                - generic [ref=e301]:
+                  - generic [ref=e302]: "105"
+                  - generic [ref=e303]:
+                    - generic [ref=e304]: ± 0
+                    - generic [ref=e306]: vs previous week
+                  - generic [ref=e307]: €24.89/kg vs €23.63/kg
+          - region "Out-of-stock rate" [ref=e310]:
+            - generic [ref=e311]:
+              - heading "Out-of-stock rate" [level=4] [ref=e314]
+              - group "1.3%. ▲ 1.3 pp vs previous week. Category 1.9%" [ref=e316]:
+                - generic [ref=e317]:
+                  - generic [ref=e318]: 1.3%
+                  - generic [ref=e319]:
+                    - generic [ref=e320]: ▲ 1.3 pp
+                    - generic [ref=e322]: vs previous week
+                  - generic [ref=e323]: Category 1.9%
+        - generic [ref=e181]:
+          - region "Promo share trend % of each brand's SKUs on promotion · Chocolate · LV · last 13 weeks" [ref=e326]:
+            - generic [ref=e327]:
+              - generic [ref=e328]:
+                - generic [ref=e329]:
+                  - heading "Promo share trend" [level=4] [ref=e330]
+                  - generic [ref=e331]: "% of each brand's SKUs on promotion · Chocolate · LV · last 13 weeks"
+                - toolbar "Visual actions":
+                  - generic:
+                    - button "Copy"
+                    - generic:
+                      - button "More actions"
+              - group "Visual" [ref=e335]:
+                - generic "Vega visualization" [ref=e337]:
+                  - img [ref=e338]:
+                    - generic [ref=e343]:
+                      - 'generic "X-axis for a discrete scale with 13 values: W36, W37, W38, W39, W40, ending with W48" [ref=e347]':
+                        - generic [ref=e350]:
+                          - generic [ref=e351]: W36
+                          - generic [ref=e352]: W37
+                          - generic [ref=e353]: W38
+                          - generic [ref=e354]: W39
+                          - generic [ref=e355]: W40
+                          - generic [ref=e356]: W41
+                          - generic [ref=e357]: W42
+                          - generic [ref=e358]: W43
+                          - generic [ref=e359]: W44
+                          - generic [ref=e360]: W45
+                          - generic [ref=e361]: W46
+                          - generic [ref=e362]: W47
+                          - generic [ref=e363]: W48
+                      - generic "Y-axis titled 'Promo share' for a linear scale with values from 0.0 to 0.9" [ref=e364]:
+                        - generic [ref=e366]:
+                          - generic:
+                            - generic: 0%
+                            - generic: 20%
+                            - generic: 40%
+                            - generic: 60%
+                            - generic: 80%
+                          - generic: Promo share
+                      - generic [ref=e369]:
+                        - 'generic "week: W36; Promo share: 88%; Brand: KARL FAZER; Week: W36; Series: KARL FAZER" [ref=e374]'
+                        - 'generic "week: W36; Promo share: 59%; Brand: LAIMA; Week: W36; Series: LAIMA" [ref=e379]'
+                        - 'generic "week: W36; Promo share: 11%; Brand: MILKA; Week: W36; Series: MILKA" [ref=e384]'
+                        - 'generic "week: W36; Promo share: 12%; Brand: PERGALE; Week: W36; Series: PERGALE" [ref=e389]'
+                        - 'generic "week: W36; Promo share: 29%; Brand: Category average; Week: W36; Series: Category average" [ref=e394]'
+                      - generic [ref=e395]:
+                        - 'generic "week: W36; Promo share: 88%; Brand: KARL FAZER; Week: W36; Series: KARL FAZER" [ref=e396]'
+                        - 'generic "week: W36; Promo share: 59%; Brand: LAIMA; Week: W36; Series: LAIMA" [ref=e397]'
+                        - 'generic "week: W36; Promo share: 11%; Brand: MILKA; Week: W36; Series: MILKA" [ref=e398]'
+                        - 'generic "week: W36; Promo share: 12%; Brand: PERGALE; Week: W36; Series: PERGALE" [ref=e399]'
+                        - 'generic "week: W37; Promo share: 52%; Brand: KARL FAZER; Week: W37; Series: KARL FAZER" [ref=e400]'
+                        - 'generic "week: W37; Promo share: 39%; Brand: LAIMA; Week: W37; Series: LAIMA" [ref=e401]'
+                        - 'generic "week: W37; Promo share: 32%; Brand: MILKA; Week: W37; Series: MILKA" [ref=e402]'
+                        - 'generic "week: W37; Promo share: 14%; Brand: PERGALE; Week: W37; Series: PERGALE" [ref=e403]'
+                        - 'generic "week: W38; Promo share: 44%; Brand: KARL FAZER; Week: W38; Series: KARL FAZER" [ref=e404]'
+                        - 'generic "week: W38; Promo share: 43%; Brand: LAIMA; Week: W38; Series: LAIMA" [ref=e405]'
+                        - 'generic "week: W38; Promo share: 57%; Brand: MILKA; Week: W38; Series: MILKA" [ref=e406]'
+                        - 'generic "week: W38; Promo share: 35%; Brand: PERGALE; Week: W38; Series: PERGALE" [ref=e407]'
+                        - 'generic "week: W39; Promo share: 20%; Brand: KARL FAZER; Week: W39; Series: KARL FAZER" [ref=e408]'
+                        - 'generic "week: W39; Promo share: 22%; Brand: LAIMA; Week: W39; Series: LAIMA" [ref=e409]'
+                        - 'generic "week: W39; Promo share: 8%; Brand: MILKA; Week: W39; Series: MILKA" [ref=e410]'
+                        - 'generic "week: W39; Promo share: 32%; Brand: PERGALE; Week: W39; Series: PERGALE" [ref=e411]'
+                        - 'generic "week: W40; Promo share: 20%; Brand: KARL FAZER; Week: W40; Series: KARL FAZER" [ref=e412]'
+                        - 'generic "week: W40; Promo share: 22%; Brand: LAIMA; Week: W40; Series: LAIMA" [ref=e413]'
+                        - 'generic "week: W40; Promo share: 6%; Brand: MILKA; Week: W40; Series: MILKA" [ref=e414]'
+                        - 'generic "week: W40; Promo share: 33%; Brand: PERGALE; Week: W40; Series: PERGALE" [ref=e415]'
+                        - 'generic "week: W41; Promo share: 0%; Brand: KARL FAZER; Week: W41; Series: KARL FAZER" [ref=e416]'
+                        - 'generic "week: W41; Promo share: 16%; Brand: LAIMA; Week: W41; Series: LAIMA" [ref=e417]'
+                        - 'generic "week: W41; Promo share: 20%; Brand: MILKA; Week: W41; Series: MILKA" [ref=e418]'
+                        - 'generic "week: W41; Promo share: 14%; Brand: PERGALE; Week: W41; Series: PERGALE" [ref=e419]'
+                        - 'generic "week: W42; Promo share: 0%; Brand: KARL FAZER; Week: W42; Series: KARL FAZER" [ref=e420]'
+                        - 'generic "week: W42; Promo share: 16%; Brand: LAIMA; Week: W42; Series: LAIMA" [ref=e421]'
+                        - 'generic "week: W42; Promo share: 18%; Brand: MILKA; Week: W42; Series: MILKA" [ref=e422]'
+                        - 'generic "week: W42; Promo share: 15%; Brand: PERGALE; Week: W42; Series: PERGALE" [ref=e423]'
+                        - 'generic "week: W43; Promo share: 83%; Brand: KARL FAZER; Week: W43; Series: KARL FAZER" [ref=e424]'
+                        - 'generic "week: W43; Promo share: 63%; Brand: LAIMA; Week: W43; Series: LAIMA" [ref=e425]'
+                        - 'generic "week: W43; Promo share: 67%; Brand: MILKA; Week: W43; Series: MILKA" [ref=e426]'
+                        - 'generic "week: W43; Promo share: 44%; Brand: PERGALE; Week: W43; Series: PERGALE" [ref=e427]'
+                        - 'generic "week: W44; Promo share: 83%; Brand: KARL FAZER; Week: W44; Series: KARL FAZER" [ref=e428]'
+                        - 'generic "week: W44; Promo share: 65%; Brand: LAIMA; Week: W44; Series: LAIMA" [ref=e429]'
+                        - 'generic "week: W44; Promo share: 70%; Brand: MILKA; Week: W44; Series: MILKA" [ref=e430]'
+                        - 'generic "week: W44; Promo share: 55%; Brand: PERGALE; Week: W44; Series: PERGALE" [ref=e431]'
+                        - 'generic "week: W45; Promo share: 4%; Brand: KARL FAZER; Week: W45; Series: KARL FAZER" [ref=e432]'
+                        - 'generic "week: W45; Promo share: 27%; Brand: LAIMA; Week: W45; Series: LAIMA" [ref=e433]'
+                        - 'generic "week: W45; Promo share: 11%; Brand: MILKA; Week: W45; Series: MILKA" [ref=e434]'
+                        - 'generic "week: W45; Promo share: 13%; Brand: PERGALE; Week: W45; Series: PERGALE" [ref=e435]'
+                        - 'generic "week: W46; Promo share: 4%; Brand: KARL FAZER; Week: W46; Series: KARL FAZER" [ref=e436]'
+                        - 'generic "week: W46; Promo share: 67%; Brand: LAIMA; Week: W46; Series: LAIMA" [ref=e437]'
+                        - 'generic "week: W46; Promo share: 13%; Brand: MILKA; Week: W46; Series: MILKA" [ref=e438]'
+                        - 'generic "week: W46; Promo share: 16%; Brand: PERGALE; Week: W46; Series: PERGALE" [ref=e439]'
+                        - 'generic "week: W47; Promo share: 61%; Brand: KARL FAZER; Week: W47; Series: KARL FAZER" [ref=e440]'
+                        - 'generic "week: W47; Promo share: 30%; Brand: LAIMA; Week: W47; Series: LAIMA" [ref=e441]'
+                        - 'generic "week: W47; Promo share: 32%; Brand: MILKA; Week: W47; Series: MILKA" [ref=e442]'
+                        - 'generic "week: W47; Promo share: 20%; Brand: PERGALE; Week: W47; Series: PERGALE" [ref=e443]'
+                        - 'generic "week: W48; Promo share: 26%; Brand: KARL FAZER; Week: W48; Series: KARL FAZER" [ref=e444]'
+                        - 'generic "week: W48; Promo share: 29%; Brand: LAIMA; Week: W48; Series: LAIMA" [ref=e445]'
+                        - 'generic "week: W48; Promo share: 70%; Brand: MILKA; Week: W48; Series: MILKA" [ref=e446]'
+                        - 'generic "week: W48; Promo share: 9%; Brand: PERGALE; Week: W48; Series: PERGALE" [ref=e447]'
+                        - 'generic "week: W36; Promo share: 29%; Brand: Category average; Week: W36; Series: Category average" [ref=e448]'
+                        - 'generic "week: W37; Promo share: 28%; Brand: Category average; Week: W37; Series: Category average" [ref=e449]'
+                        - 'generic "week: W38; Promo share: 45%; Brand: Category average; Week: W38; Series: Category average" [ref=e450]'
+                        - 'generic "week: W39; Promo share: 18%; Brand: Category average; Week: W39; Series: Category average" [ref=e451]'
+                        - 'generic "week: W40; Promo share: 20%; Brand: Category average; Week: W40; Series: Category average" [ref=e452]'
+                        - 'generic "week: W41; Promo share: 16%; Brand: Category average; Week: W41; Series: Category average" [ref=e453]'
+                        - 'generic "week: W42; Promo share: 18%; Brand: Category average; Week: W42; Series: Category average" [ref=e454]'
+                        - 'generic "week: W43; Promo share: 38%; Brand: Category average; Week: W43; Series: Category average" [ref=e455]'
+                        - 'generic "week: W44; Promo share: 41%; Brand: Category average; Week: W44; Series: Category average" [ref=e456]'
+                        - 'generic "week: W45; Promo share: 20%; Brand: Category average; Week: W45; Series: Category average" [ref=e457]'
+                        - 'generic "week: W46; Promo share: 29%; Brand: Category average; Week: W46; Series: Category average" [ref=e458]'
+                        - 'generic "week: W47; Promo share: 22%; Brand: Category average; Week: W47; Series: Category average" [ref=e459]'
+                        - 'generic "week: W48; Promo share: 21%; Brand: Category average; Week: W48; Series: Category average" [ref=e460]'
+                      - generic [ref=e461]:
+                        - 'generic "week: W36; Week: W36; Category average: 29%; KARL FAZER: 88%; LAIMA: 59%; MILKA: 11%; PERGALE: 12%"'
+                        - 'generic "week: W37; Week: W37; Category average: 28%; KARL FAZER: 52%; LAIMA: 39%; MILKA: 32%; PERGALE: 14%"'
+                        - 'generic "week: W38; Week: W38; Category average: 45%; KARL FAZER: 44%; LAIMA: 43%; MILKA: 57%; PERGALE: 35%"'
+                        - 'generic "week: W39; Week: W39; Category average: 18%; KARL FAZER: 20%; LAIMA: 22%; MILKA: 8%; PERGALE: 32%"'
+                        - 'generic "week: W40; Week: W40; Category average: 20%; KARL FAZER: 20%; LAIMA: 22%; MILKA: 6%; PERGALE: 33%"'
+                        - 'generic "week: W41; Week: W41; Category average: 16%; KARL FAZER: 0%; LAIMA: 16%; MILKA: 20%; PERGALE: 14%"'
+                        - 'generic "week: W42; Week: W42; Category average: 18%; KARL FAZER: 0%; LAIMA: 16%; MILKA: 18%; PERGALE: 15%"'
+                        - 'generic "week: W43; Week: W43; Category average: 38%; KARL FAZER: 83%; LAIMA: 63%; MILKA: 67%; PERGALE: 44%"'
+                        - 'generic "week: W44; Week: W44; Category average: 41%; KARL FAZER: 83%; LAIMA: 65%; MILKA: 70%; PERGALE: 55%"'
+                        - 'generic "week: W45; Week: W45; Category average: 20%; KARL FAZER: 4%; LAIMA: 27%; MILKA: 11%; PERGALE: 13%"'
+                        - 'generic "week: W46; Week: W46; Category average: 29%; KARL FAZER: 4%; LAIMA: 67%; MILKA: 13%; PERGALE: 16%"'
+                        - 'generic "week: W47; Week: W47; Category average: 22%; KARL FAZER: 61%; LAIMA: 30%; MILKA: 32%; PERGALE: 20%"'
+                        - 'generic "week: W48; Week: W48; Category average: 21%; KARL FAZER: 26%; LAIMA: 29%; MILKA: 70%; PERGALE: 9%"'
+                      - 'generic "Symbol legend titled ''Brand'' for fill color and stroke color with 5 values: LAIMA, MILKA, PERGALE, KARL FAZER, Category average" [ref=e476]':
+                        - generic [ref=e478]:
+                          - generic [ref=e482]:
+                            - generic [ref=e483]: LAIMA
+                            - generic [ref=e487]: MILKA
+                            - generic [ref=e491]: PERGALE
+                            - generic [ref=e495]: KARL FAZER
+                            - generic [ref=e499]: Category average
+                          - generic [ref=e503]: Brand
+          - region "LAIMA across all 5 retailers" [ref=e183]:
+            - generic [ref=e184]:
+              - heading "LAIMA across all 5 retailers" [level=2] [ref=e185]
+              - generic [ref=e186]: All monitored categories · selected week
+            - table [ref=e506]:
+              - rowgroup [ref=e507]:
+                - row [ref=e508]:
+                  - columnheader "Retailer" [ref=e509]
+                  - columnheader "SKUs" [ref=e510]
+                  - columnheader "Share" [ref=e511]
+                  - columnheader "Promo share vs retailer" [ref=e512]
+                  - columnheader "OOS" [ref=e513]
+              - rowgroup [ref=e514]:
+                - row [ref=e515]:
+                  - rowheader "Rimi LV" [ref=e516]
+                  - cell "105" [ref=e517]
+                  - cell "3.5%" [ref=e518]
+                  - cell "52.4% all 26.7%" [ref=e519]:
+                    - generic [ref=e520]:
+                      - generic [ref=e524]: 52.4%
+                      - generic [ref=e525]: all 26.7%
+                  - cell "1" [ref=e526]
+                - row [ref=e527]:
+                  - rowheader "Barbora LV" [ref=e528]
+                  - cell "106" [ref=e529]
+                  - cell "3.0%" [ref=e530]
+                  - cell "2.8% all 14.4%" [ref=e531]:
+                    - generic [ref=e532]:
+                      - generic [ref=e536]: 2.8%
+                      - generic [ref=e537]: all 14.4%
+                  - cell "1" [ref=e538]
+                - row [ref=e539]:
+                  - rowheader "Rimi LT" [ref=e540]
+                  - cell "15" [ref=e541]
+                  - cell "0.9%" [ref=e542]
+                  - cell "13.3% all 49.2%" [ref=e543]:
+                    - generic [ref=e544]:
+                      - generic [ref=e548]: 13.3%
+                      - generic [ref=e549]: all 49.2%
+                  - cell "0" [ref=e550]
+                - row [ref=e551]:
+                  - rowheader "Barbora LT" [ref=e552]
+                  - cell "22" [ref=e553]
+                  - cell "1.3%" [ref=e554]
+                  - cell "9.1% all 11.9%" [ref=e555]:
+                    - generic [ref=e556]:
+                      - generic [ref=e560]: 9.1%
+                      - generic [ref=e561]: all 11.9%
+                  - cell "0" [ref=e562]
+                - row [ref=e563]:
+                  - rowheader "IKI LT" [ref=e564]
+                  - cell "18" [ref=e565]
+                  - cell "1.5%" [ref=e566]
+                  - cell "27.8% all 21.0%" [ref=e567]:
+                    - generic [ref=e568]:
+                      - generic [ref=e572]: 27.8%
+                      - generic [ref=e573]: all 21.0%
+                  - cell "0" [ref=e574]
+            - paragraph [ref=e575]: Bar = your promo share · tick = whole retailer. IKI LT lists in-stock items only.
+        - region "Biggest moves this week" [ref=e188]:
+          - generic [ref=e189]:
+            - heading "Biggest moves this week" [level=2] [ref=e190]
+            - generic [ref=e191]: Price paid vs previous week (promo start/end or regular price change) · your brand and competitors · click to drill through
+          - generic [ref=e576]:
+            - button "MILKA · Barbora LV Šokolāde MILKA Hazelnut Creme 85g €1.99 €1.49 -25% Promotion started" [ref=e577]:
+              - generic [ref=e578]: MILKA · Barbora LV
+              - generic [ref=e579]: Šokolāde MILKA Hazelnut Creme 85g
+              - generic [ref=e580]:
+                - generic [ref=e581]: €1.99
+                - generic [ref=e582]: €1.49
+                - generic [ref=e583]: "-25%"
+              - generic [ref=e584]: Promotion started
+            - button "MILKA · Barbora LV Piena šokolāde MILKA Happy Cow 90g €1.99 €1.49 -25% Promotion started" [ref=e585]:
+              - generic [ref=e586]: MILKA · Barbora LV
+              - generic [ref=e587]: Piena šokolāde MILKA Happy Cow 90g
+              - generic [ref=e588]:
+                - generic [ref=e589]: €1.99
+                - generic [ref=e590]: €1.49
+                - generic [ref=e591]: "-25%"
+              - generic [ref=e592]: Promotion started
+            - button "MILKA · Barbora LV Piena šokolāde MILKA ar veseliem riekstiem 95g €1.99 €1.49 -25% Promotion started" [ref=e593]:
+              - generic [ref=e594]: MILKA · Barbora LV
+              - generic [ref=e595]: Piena šokolāde MILKA ar veseliem riekstiem 95g
+              - generic [ref=e596]:
+                - generic [ref=e597]: €1.99
+                - generic [ref=e598]: €1.49
+                - generic [ref=e599]: "-25%"
+              - generic [ref=e600]: Promotion started
+            - button "MILKA · Barbora LV Piena šokolāde MILKA Briscoff 90g €1.99 €1.49 -25% Promotion started" [ref=e601]:
+              - generic [ref=e602]: MILKA · Barbora LV
+              - generic [ref=e603]: Piena šokolāde MILKA Briscoff 90g
+              - generic [ref=e604]:
+                - generic [ref=e605]: €1.99
+                - generic [ref=e606]: €1.49
+                - generic [ref=e607]: "-25%"
+              - generic [ref=e608]: Promotion started
+            - button "MILKA · Barbora LV Piena šokolāde MILKA ar lazdu riekstiem 90g €1.99 €1.49 -25% Promotion started" [ref=e609]:
+              - generic [ref=e610]: MILKA · Barbora LV
+              - generic [ref=e611]: Piena šokolāde MILKA ar lazdu riekstiem 90g
+              - generic [ref=e612]:
+                - generic [ref=e613]: €1.99
+                - generic [ref=e614]: €1.49
+                - generic [ref=e615]: "-25%"
+              - generic [ref=e616]: Promotion started

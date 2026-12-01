@@ -1,0 +1,8 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+EVALUATE
+  FILTER(
+    SUMMARIZECOLUMNS('Product'[Brand], _week, "Shared", [Shared SKUs], "Gap", [Avg LV Price Gap %]),
+    [Shared] >= 8 || 'Product'[Brand] IN @@SET@@
+  )
+ORDER BY [Gap] DESC

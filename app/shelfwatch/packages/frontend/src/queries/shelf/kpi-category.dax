@@ -1,0 +1,13 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _ret = TREATAS(@@RKEYS@@, 'Retailer'[Retailer Key])
+  VAR _cat = TREATAS({@@CAT@@}, 'Product'[Category])
+EVALUATE
+  CALCULATETABLE(
+    ROW(
+      "Listed", [Listed SKUs], "ListedPW", [Listed SKUs PW], "Promo", [Promo Share %], "PromoSKUs", [Promo SKUs],
+      "Disc", [Avg Discount Depth %], "Ppkg", [Avg Regular Price per kg], "OOS", [OOS Rate %],
+      "Up", [Price Increases], "Down", [Price Decreases], "New", [New Listings], "Delist", [Delistings]
+    ),
+    _week, _ret, _cat
+  )

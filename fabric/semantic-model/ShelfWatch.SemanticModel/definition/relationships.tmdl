@@ -1,0 +1,44 @@
+relationship 'Shelf Product SK to Product'
+	fromColumn: Shelf.'Product SK'
+	toColumn: Product.'Product SK'
+
+relationship 'Shelf Retailer Key to Retailer'
+	fromColumn: Shelf.'Retailer Key'
+	toColumn: Retailer.'Retailer Key'
+
+relationship 'Shelf Week Start to Week'
+	fromColumn: Shelf.'Week Start'
+	toColumn: Week.'Week Start'
+
+relationship 'Delisting Product SK to Product'
+	fromColumn: Delisting.'Product SK'
+	toColumn: Product.'Product SK'
+
+relationship 'Delisting Retailer Key to Retailer'
+	fromColumn: Delisting.'Retailer Key'
+	toColumn: Retailer.'Retailer Key'
+
+relationship 'Delisting Week Start to Week'
+	fromColumn: Delisting.'Week Start'
+	toColumn: Week.'Week Start'
+
+relationship 'LV LT Price Product SK LV to Product'
+	fromColumn: 'LV LT Price'.'Product SK LV'
+	toColumn: Product.'Product SK'
+
+relationship 'LV LT Price Week Start to Week'
+	fromColumn: 'LV LT Price'.'Week Start'
+	toColumn: Week.'Week Start'
+
+relationship 'Product Match Product SK to Product'
+	fromColumn: 'Product Match'.'Product SK'
+	toColumn: Product.'Product SK'
+
+relationship 'Insight Week Start to Week'
+	fromColumn: Insight.'Week Start'
+	toColumn: Week.'Week Start'
+
+relationship 'Digest Week Start to Week'
+	fromColumn: Digest.'Week Start'
+	toColumn: Week.'Week Start'
+

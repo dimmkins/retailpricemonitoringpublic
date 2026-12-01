@@ -1,0 +1,14 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _ret = TREATAS(@@RKEYS@@, 'Retailer'[Retailer Key])
+  VAR _cat = TREATAS({@@CAT@@}, 'Product'[Category])
+EVALUATE
+  FILTER(
+    SUMMARIZECOLUMNS(
+      'Product'[Product SK], 'Product'[Product], 'Product'[Brand], 'Retailer'[Retailer], _week, _ret, _cat,
+      "Prev", [Previous Shelf Price], "Now", [Shelf Price], "Chg", [Regular Price Change],
+      "Promo", [Promo Price Now], "Start", [Promo Starts]
+    ),
+    NOT ISBLANK([Chg])
+  )
+ORDER BY [Chg] DESC

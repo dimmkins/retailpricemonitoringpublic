@@ -1,0 +1,12 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _m = CALCULATETABLE(VALUES('Product Match'[Match ID]), 'Product Match'[Product SK] = @@SK@@)
+  VAR _sks = UNION({@@SK@@}, SELECTCOLUMNS(FILTER(ALL('Product Match'), 'Product Match'[Match ID] IN _m), "sk", 'Product Match'[Product SK]))
+  VAR _f = TREATAS(_sks, 'Product'[Product SK])
+EVALUATE
+  SUMMARIZECOLUMNS(
+    'Retailer'[Retailer], 'Retailer'[Retailer Sort], 'Product'[Product SK], 'Product'[Product], _f, _week,
+    "Reg", [Shelf Price], "Promo", [Promo Price Now], "Ppkg", [Price per kg], "Low30", [Lowest Price 30d],
+    "PW12", [Promo Weeks Last 12], "OOS", [OOS SKUs], "Listed", [Listed SKUs]
+  )
+ORDER BY 'Retailer'[Retailer Sort]

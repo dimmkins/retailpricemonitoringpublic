@@ -1,0 +1,5 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+EVALUATE
+  SUMMARIZECOLUMNS('Product'[Product SK], 'Product'[Product], 'Product'[Brand], _week, "LV", [LV Price], "LT", [LT Price])
+ORDER BY 'Product'[Brand]

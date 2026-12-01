@@ -1,0 +1,6 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _cat = TREATAS({@@CAT@@}, 'Product'[Category])
+EVALUATE
+  SUMMARIZECOLUMNS('Retailer'[Retailer], 'Retailer'[Retailer Sort], 'Shelf'[Promo Type], _week, _cat, "N", [Promo SKUs])
+ORDER BY 'Retailer'[Retailer Sort], 'Shelf'[Promo Type]

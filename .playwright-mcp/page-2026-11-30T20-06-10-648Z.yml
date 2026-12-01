@@ -1,0 +1,570 @@
+- generic [ref=e5]:
+  - navigation "Main" [ref=e6]:
+    - generic [ref=e19]:
+      - generic [ref=e20]: ShelfWatch
+      - generic [ref=e21]: Baltics
+    - generic [ref=e22]:
+      - generic [ref=e23]: Analyse
+      - button "Overview" [ref=e24]
+      - button "Price" [active] [ref=e30]
+      - button "Promotions" [ref=e34]
+      - button "Assortment" [ref=e39]
+      - button "LV vs LT" [ref=e43]
+      - button "Product detail" [ref=e47]
+    - generic [ref=e58]:
+      - generic [ref=e59]: Intelligence
+      - button "AI insights" [ref=e60]
+    - generic [ref=e64]:
+      - generic [ref=e65]: Coverage
+      - generic [ref=e66]: Rimi, Barbora (LV + LT), IKI LT · weekly e-shop scrape
+  - generic [ref=e67]:
+    - banner [ref=e68]:
+      - generic [ref=e69]:
+        - heading "Price positioning" [level=1] [ref=e617]
+        - generic [ref=e71]: Regular shelf prices and price per kg
+      - group "Filters" [ref=e72]:
+        - generic [ref=e73]:
+          - generic [ref=e74]: Week
+          - combobox "Week" [ref=e75]:
+            - option "W48 2026 · 2026-11-23" [selected]
+            - option "W47 2026 · 2026-11-16"
+            - option "W46 2026 · 2026-11-09"
+            - option "W45 2026 · 2026-11-02"
+            - option "W44 2026 · 2026-10-26"
+            - option "W43 2026 · 2026-10-19"
+            - option "W42 2026 · 2026-10-12"
+            - option "W41 2026 · 2026-10-05"
+            - option "W40 2026 · 2026-09-28"
+            - option "W39 2026 · 2026-09-21"
+            - option "W38 2026 · 2026-09-14"
+            - option "W37 2026 · 2026-09-07"
+            - option "W36 2026 · 2026-08-31"
+            - option "W35 2026 · 2026-08-24"
+            - option "W34 2026 · 2026-08-17"
+            - option "W33 2026 · 2026-08-10"
+            - option "W32 2026 · 2026-08-03"
+            - option "W31 2026 · 2026-07-27"
+            - option "W30 2026 · 2026-07-20"
+            - option "W29 2026 · 2026-07-13"
+            - option "W28 2026 · 2026-07-06"
+            - option "W27 2026 · 2026-06-29"
+            - option "W26 2026 · 2026-06-22"
+            - option "W25 2026 · 2026-06-15"
+            - option "W24 2026 · 2026-06-08"
+            - option "W23 2026 · 2026-06-01"
+            - option "W22 2026 · 2026-05-25"
+            - option "W21 2026 · 2026-05-18"
+            - option "W20 2026 · 2026-05-11"
+            - option "W19 2026 · 2026-05-04"
+            - option "W18 2026 · 2026-04-27"
+            - option "W17 2026 · 2026-04-20"
+            - option "W16 2026 · 2026-04-13"
+            - option "W15 2026 · 2026-04-06"
+            - option "W14 2026 · 2026-03-30"
+            - option "W13 2026 · 2026-03-23"
+            - option "W12 2026 · 2026-03-16"
+            - option "W11 2026 · 2026-03-09"
+            - option "W10 2026 · 2026-03-02"
+            - option "W09 2026 · 2026-02-23"
+            - option "W08 2026 · 2026-02-16"
+            - option "W07 2026 · 2026-02-09"
+            - option "W06 2026 · 2026-02-02"
+            - option "W05 2026 · 2026-01-26"
+            - option "W04 2026 · 2026-01-19"
+            - option "W03 2026 · 2026-01-12"
+            - option "W02 2026 · 2026-01-05"
+            - option "W01 2026 · 2025-12-29"
+            - option "W52 2025 · 2025-12-22"
+            - option "W51 2025 · 2025-12-15"
+            - option "W50 2025 · 2025-12-08"
+            - option "W49 2025 · 2025-12-01"
+            - option "W48 2025 · 2025-11-24"
+            - option "W47 2025 · 2025-11-17"
+            - option "W46 2025 · 2025-11-10"
+            - option "W45 2025 · 2025-11-03"
+            - option "W44 2025 · 2025-10-27"
+            - option "W43 2025 · 2025-10-20"
+            - option "W42 2025 · 2025-10-13"
+            - option "W41 2025 · 2025-10-06"
+            - option "W40 2025 · 2025-09-29"
+            - option "W39 2025 · 2025-09-22"
+            - option "W38 2025 · 2025-09-15"
+            - option "W37 2025 · 2025-09-08"
+            - option "W36 2025 · 2025-09-01"
+            - option "W35 2025 · 2025-08-25"
+            - option "W34 2025 · 2025-08-18"
+            - option "W33 2025 · 2025-08-11"
+            - option "W32 2025 · 2025-08-04"
+            - option "W31 2025 · 2025-07-28"
+            - option "W30 2025 · 2025-07-21"
+            - option "W29 2025 · 2025-07-14"
+            - option "W28 2025 · 2025-07-07"
+            - option "W27 2025 · 2025-06-30"
+            - option "W26 2025 · 2025-06-23"
+            - option "W25 2025 · 2025-06-16"
+            - option "W24 2025 · 2025-06-09"
+            - option "W23 2025 · 2025-06-02"
+            - option "W22 2025 · 2025-05-26"
+            - option "W21 2025 · 2025-05-19"
+            - option "W19 2025 · 2025-05-05"
+            - option "null · null"
+        - generic [ref=e76]:
+          - generic [ref=e77]: Country
+          - combobox "Country" [ref=e78]:
+            - option "Latvia" [selected]
+            - option "Lithuania"
+        - generic [ref=e79]:
+          - generic [ref=e80]: Category
+          - combobox "Category" [ref=e81]:
+            - option "Candy & sweets"
+            - option "Spices & sauces"
+            - option "Biscuits & wafers"
+            - option "Canned food"
+            - option "Bread & bakery"
+            - option "Chocolate" [selected]
+            - option "World cuisine"
+            - option "Nuts & dried fruit"
+            - option "Juices & drinks"
+            - option "Salty snacks"
+        - generic [ref=e82]:
+          - generic [ref=e83]: My brand
+          - combobox "My brand" [ref=e84]:
+            - option "LAIMA" [selected]
+            - option "MILKA"
+            - option "PERGALE"
+            - option "ROSHEN"
+            - option "KARL FAZER"
+            - option "KITKAT"
+            - option "KINDER"
+            - option "SKRIVERU"
+            - option "SCHOGETTEN"
+            - option "SNICKERS"
+            - option "RIMI"
+            - option "GEISHA"
+            - option "RITTER SPORT"
+            - option "TWIX"
+            - option "TUPLA"
+            - option "WELL DONE PREMIUM"
+            - option "LION"
+            - option "PRINCE POLO"
+            - option "MIO&RIO"
+            - option "MILLENNIUM"
+            - option "POESIA"
+            - option "CHUVS"
+            - option "LINDT"
+            - option "TOBLERONE"
+            - option "NESTLE"
+            - option "BLUM BACKERS"
+            - option "TOFFIFEE"
+            - option "MERCURY PLUS"
+            - option "SALLING"
+            - option "3 BIT"
+            - option "BOUNTY"
+            - option "RIMI SMART"
+            - option "MERCI"
+            - option "SELECTION BY RIMI"
+            - option "ALPINELLA"
+            - option "NUTELLA"
+            - option "MARABOU"
+            - option "KALEV"
+            - option "MARS"
+            - option "NUTEGO"
+            - option "RIF"
+            - option "DAIM"
+            - option "APP'LITE"
+            - option "LILVA"
+            - option "CEMOI"
+            - option "GO ON"
+            - option "DIOREL"
+            - option "PURE CHOCOLATE"
+            - option "LOTUS BISCOFF"
+            - option "JACO"
+            - option "KARUNA MIGLE"
+            - option "RIMI GREATLIFE"
+            - option "HEMATOGENAS"
+            - option "CADBURY"
+            - option "DUMLE"
+            - option "RIKOND"
+            - option "ZENTIS"
+            - option "MILKY WAY"
+            - option "MANIJA"
+            - option "JAUNVITA"
+            - option "PAW PATROL"
+        - generic [ref=e85]:
+          - generic [ref=e86]: Competitors
+          - combobox "Add or remove competitor" [ref=e87]:
+            - option "MILKA, PERGALE, KARL FAZER" [selected]
+            - option "✓ MILKA"
+            - option "✓ PERGALE"
+            - option "ROSHEN"
+            - option "✓ KARL FAZER"
+            - option "KITKAT"
+            - option "KINDER"
+            - option "SKRIVERU"
+            - option "SCHOGETTEN"
+            - option "SNICKERS"
+            - option "RIMI"
+            - option "GEISHA"
+            - option "RITTER SPORT"
+            - option "TWIX"
+            - option "TUPLA"
+            - option "WELL DONE PREMIUM"
+            - option "LION"
+            - option "PRINCE POLO"
+            - option "MIO&RIO"
+            - option "MILLENNIUM"
+            - option "POESIA"
+            - option "CHUVS"
+            - option "LINDT"
+            - option "TOBLERONE"
+            - option "NESTLE"
+            - option "BLUM BACKERS"
+            - option "TOFFIFEE"
+            - option "MERCURY PLUS"
+            - option "SALLING"
+            - option "3 BIT"
+            - option "BOUNTY"
+            - option "RIMI SMART"
+            - option "MERCI"
+            - option "SELECTION BY RIMI"
+            - option "ALPINELLA"
+            - option "NUTELLA"
+            - option "MARABOU"
+            - option "KALEV"
+            - option "MARS"
+            - option "NUTEGO"
+            - option "RIF"
+            - option "DAIM"
+            - option "APP'LITE"
+            - option "LILVA"
+            - option "CEMOI"
+            - option "GO ON"
+            - option "DIOREL"
+            - option "PURE CHOCOLATE"
+            - option "LOTUS BISCOFF"
+            - option "JACO"
+            - option "KARUNA MIGLE"
+            - option "RIMI GREATLIFE"
+            - option "HEMATOGENAS"
+            - option "CADBURY"
+            - option "DUMLE"
+            - option "RIKOND"
+            - option "ZENTIS"
+            - option "MILKY WAY"
+            - option "MANIJA"
+            - option "JAUNVITA"
+            - option "PAW PATROL"
+      - button "Switch to dark mode" [ref=e88]
+    - main [ref=e91]:
+      - generic [ref=e618]:
+        - region "Price indicators" [ref=e619]:
+          - region "Price index vs category · LAIMA" [ref=e621]:
+            - generic [ref=e622]:
+              - heading "Price index vs category · LAIMA" [level=4] [ref=e625]
+              - group "105. ± 0 vs previous week. 100 = category average €/kg" [ref=e627]:
+                - generic [ref=e628]:
+                  - generic [ref=e629]: "105"
+                  - generic [ref=e630]:
+                    - generic [ref=e631]: ± 0
+                    - generic [ref=e633]: vs previous week
+                  - generic [ref=e634]: 100 = category average €/kg
+          - region "LAIMA avg price per kg" [ref=e637]:
+            - generic [ref=e638]:
+              - heading "LAIMA avg price per kg" [level=4] [ref=e641]
+              - group "€24.89. Category €23.63" [ref=e643]:
+                - generic [ref=e644]:
+                  - generic [ref=e645]: €24.89
+                  - generic [ref=e646]: Category €23.63
+          - region "Gap vs MILKA (€/kg)" [ref=e649]:
+            - generic [ref=e650]:
+              - heading "Gap vs MILKA (€/kg)" [level=4] [ref=e653]
+              - group "+8.9%. €24.91 vs €22.86 per kg" [ref=e655]:
+                - generic [ref=e656]:
+                  - generic [ref=e657]: +8.9%
+                  - generic [ref=e658]: €24.91 vs €22.86 per kg
+          - region "Regular price changes" [ref=e661]:
+            - generic [ref=e662]:
+              - heading "Regular price changes" [level=4] [ref=e665]
+              - group "3. 0 up · 3 down · whole category" [ref=e667]:
+                - generic [ref=e668]:
+                  - generic [ref=e669]: "3"
+                  - generic [ref=e670]: 0 up · 3 down · whole category
+        - generic [ref=e672]:
+          - region "Price ladder Average regular price per kg by brand · black tick = category average · Chocolate" [ref=e674]:
+            - generic [ref=e675]:
+              - generic [ref=e676]:
+                - generic [ref=e677]:
+                  - heading "Price ladder" [level=4] [ref=e678]
+                  - generic [ref=e679]: Average regular price per kg by brand · black tick = category average · Chocolate
+                - toolbar "Visual actions":
+                  - generic:
+                    - button "Copy"
+                    - generic:
+                      - button "More actions"
+              - group "Visual" [ref=e683]:
+                - generic "Vega visualization" [ref=e685]:
+                  - img [ref=e686]:
+                    - generic [ref=e691]:
+                      - generic "X-axis titled 'Average regular price per kg (€), €/kg, €/kg' for a linear scale with values from 10 to 40" [ref=e695]:
+                        - generic [ref=e697]:
+                          - generic:
+                            - generic: €10
+                            - generic: €15
+                            - generic: €20
+                            - generic: €25
+                            - generic: €30
+                            - generic: €35
+                            - generic: €40
+                          - generic: Average regular price per kg (€), €/kg, €/kg
+                      - 'generic "Y-axis for a discrete scale with 2 values: Barbora LV, Rimi LV" [ref=e698]':
+                        - generic [ref=e701]:
+                          - generic [ref=e702]: Barbora LV
+                          - generic [ref=e703]: Rimi LV
+                      - generic [ref=e706]:
+                        - 'generic "Average regular price per kg (€): €20.63; retailer: Barbora LV; Brand: MILKA; Retailer: Barbora LV; €/kg: €20.63; Listed SKUs: 35" [ref=e707]'
+                        - 'generic "Average regular price per kg (€): €23.37; retailer: Barbora LV; Brand: PERGALE; Retailer: Barbora LV; €/kg: €23.37; Listed SKUs: 33" [ref=e708]'
+                        - 'generic "Average regular price per kg (€): €22.96; retailer: Barbora LV; Brand: LAIMA; Retailer: Barbora LV; €/kg: €22.96; Listed SKUs: 30" [ref=e709]'
+                        - 'generic "Average regular price per kg (€): €15.14; retailer: Barbora LV; Brand: ROSHEN; Retailer: Barbora LV; €/kg: €15.14; Listed SKUs: 22" [ref=e710]'
+                        - 'generic "Average regular price per kg (€): €24.05; retailer: Barbora LV; Brand: KARL FAZER; Retailer: Barbora LV; €/kg: €24.05; Listed SKUs: 12" [ref=e711]'
+                        - 'generic "Average regular price per kg (€): €20.79; retailer: Barbora LV; Brand: KITKAT; Retailer: Barbora LV; €/kg: €20.79; Listed SKUs: 11" [ref=e712]'
+                        - 'generic "Average regular price per kg (€): €26.87; retailer: Barbora LV; Brand: SKRIVERU; Retailer: Barbora LV; €/kg: €26.87; Listed SKUs: 5" [ref=e713]'
+                        - 'generic "Average regular price per kg (€): €26.27; retailer: Barbora LV; Brand: KINDER; Retailer: Barbora LV; €/kg: €26.27; Listed SKUs: 5" [ref=e714]'
+                        - 'generic "Average regular price per kg (€): €26.15; retailer: Rimi LV; Brand: LAIMA; Retailer: Rimi LV; €/kg: €26.15; Listed SKUs: 47" [ref=e715]'
+                        - 'generic "Average regular price per kg (€): €26.58; retailer: Rimi LV; Brand: MILKA; Retailer: Rimi LV; €/kg: €26.58; Listed SKUs: 21" [ref=e716]'
+                        - 'generic "Average regular price per kg (€): €17.99; retailer: Rimi LV; Brand: PERGALE; Retailer: Rimi LV; €/kg: €17.99; Listed SKUs: 20" [ref=e717]'
+                        - 'generic "Average regular price per kg (€): €30.86; retailer: Rimi LV; Brand: KINDER; Retailer: Rimi LV; €/kg: €30.86; Listed SKUs: 14" [ref=e718]'
+                        - 'generic "Average regular price per kg (€): €29.68; retailer: Rimi LV; Brand: KITKAT; Retailer: Rimi LV; €/kg: €29.68; Listed SKUs: 11" [ref=e719]'
+                        - 'generic "Average regular price per kg (€): €35.65; retailer: Rimi LV; Brand: KARL FAZER; Retailer: Rimi LV; €/kg: €35.65; Listed SKUs: 11" [ref=e720]'
+                        - 'generic "Average regular price per kg (€): €32.62; retailer: Rimi LV; Brand: SKRIVERU; Retailer: Rimi LV; €/kg: €32.62; Listed SKUs: 10" [ref=e721]'
+                        - 'generic "Average regular price per kg (€): €14.85; retailer: Rimi LV; Brand: ROSHEN; Retailer: Rimi LV; €/kg: €14.85; Listed SKUs: 5" [ref=e722]'
+                      - generic [ref=e723]:
+                        - 'generic "€/kg: €20.63; Retailer: Barbora LV; Brand: MILKA" [ref=e724]': MILKA
+                        - 'generic "€/kg: €23.37; Retailer: Barbora LV; Brand: PERGALE" [ref=e725]': PERGALE
+                        - 'generic "€/kg: €22.96; Retailer: Barbora LV; Brand: LAIMA" [ref=e726]': LAIMA
+                        - 'generic "€/kg: €24.05; Retailer: Barbora LV; Brand: KARL FAZER" [ref=e727]': KARL FAZER
+                        - 'generic "€/kg: €26.15; Retailer: Rimi LV; Brand: LAIMA" [ref=e728]': LAIMA
+                        - 'generic "€/kg: €26.58; Retailer: Rimi LV; Brand: MILKA" [ref=e729]': MILKA
+                        - 'generic "€/kg: €17.99; Retailer: Rimi LV; Brand: PERGALE" [ref=e730]': PERGALE
+                        - 'generic "€/kg: €35.65; Retailer: Rimi LV; Brand: KARL FAZER" [ref=e731]': KARL FAZER
+                      - generic [ref=e732]:
+                        - 'generic "€/kg: €22.80; Retailer: Barbora LV; Category average €/kg: €22.80" [ref=e733]'
+                        - 'generic "€/kg: €24.49; Retailer: Rimi LV; Category average €/kg: €24.49" [ref=e734]'
+          - region "Price index vs category Brand €/kg ÷ category €/kg × 100 · Barbora unit prices reflect current promo prices" [ref=e737]:
+            - generic [ref=e738]:
+              - generic [ref=e739]:
+                - generic [ref=e740]:
+                  - heading "Price index vs category" [level=4] [ref=e741]
+                  - generic [ref=e742]: Brand €/kg ÷ category €/kg × 100 · Barbora unit prices reflect current promo prices
+                - toolbar "Visual actions":
+                  - generic:
+                    - button "Copy"
+                    - generic:
+                      - button "More actions"
+              - group "Visual" [ref=e746]:
+                - generic "Vega visualization" [ref=e748]:
+                  - img [ref=e749]:
+                    - generic [ref=e754]:
+                      - generic "X-axis titled 'Price index (100 = category)' for a linear scale with values from 0 to 200" [ref=e758]:
+                        - generic [ref=e760]:
+                          - generic:
+                            - generic: "0"
+                            - generic: "50"
+                            - generic: "100"
+                            - generic: "150"
+                            - generic: "200"
+                          - generic: Price index (100 = category)
+                      - 'generic "Y-axis for a discrete scale with 4 values: LAIMA, MILKA, PERGALE, KARL FAZER" [ref=e761]':
+                        - generic [ref=e764]:
+                          - generic [ref=e765]: LAIMA
+                          - generic [ref=e766]: MILKA
+                          - generic [ref=e767]: PERGALE
+                          - generic [ref=e768]: KARL FAZER
+                      - generic [ref=e771]:
+                        - 'generic "Price index (100 = category): 90; brand: MILKA; Retailer: Barbora LV; Brand: MILKA" [ref=e779]'
+                        - 'generic "Price index (100 = category): 103; brand: PERGALE; Retailer: Barbora LV; Brand: PERGALE" [ref=e787]'
+                        - 'generic "Price index (100 = category): 101; brand: LAIMA; Retailer: Barbora LV; Brand: LAIMA" [ref=e795]'
+                        - 'generic "Price index (100 = category): 105; brand: KARL FAZER; Retailer: Barbora LV; Brand: KARL FAZER" [ref=e803]'
+                        - 'generic "Price index (100 = category): 107; brand: LAIMA; Retailer: Rimi LV; Brand: LAIMA" [ref=e811]'
+                        - 'generic "Price index (100 = category): 109; brand: MILKA; Retailer: Rimi LV; Brand: MILKA" [ref=e819]'
+                        - 'generic "Price index (100 = category): 73; brand: PERGALE; Retailer: Rimi LV; Brand: PERGALE" [ref=e827]'
+                        - 'generic "Price index (100 = category): 146; brand: KARL FAZER; Retailer: Rimi LV; Brand: KARL FAZER" [ref=e835]'
+                      - 'generic "Symbol legend titled ''Retailer'' for fill color with 2 values: Barbora LV, Rimi LV" [ref=e836]':
+                        - generic [ref=e838]:
+                          - generic [ref=e842]:
+                            - generic [ref=e843]: Barbora LV
+                            - generic [ref=e849]: Rimi LV
+                          - generic [ref=e855]: Retailer
+        - generic [ref=e858]:
+          - region "Regular price per kg Last 13 weeks · LV" [ref=e860]:
+            - generic [ref=e861]:
+              - generic [ref=e862]:
+                - generic [ref=e863]:
+                  - heading "Regular price per kg" [level=4] [ref=e864]
+                  - generic [ref=e865]: Last 13 weeks · LV
+                - toolbar "Visual actions":
+                  - generic:
+                    - button "Copy"
+                    - generic:
+                      - button "More actions"
+              - group "Visual" [ref=e869]:
+                - generic "Vega visualization" [ref=e871]:
+                  - img [ref=e872]:
+                    - generic [ref=e877]:
+                      - 'generic "X-axis for a discrete scale with 13 values: W36, W37, W38, W39, W40, ending with W48" [ref=e881]':
+                        - generic [ref=e884]:
+                          - generic [ref=e885]: W36
+                          - generic [ref=e886]: W37
+                          - generic [ref=e887]: W38
+                          - generic [ref=e888]: W39
+                          - generic [ref=e889]: W40
+                          - generic [ref=e890]: W41
+                          - generic [ref=e891]: W42
+                          - generic [ref=e892]: W43
+                          - generic [ref=e893]: W44
+                          - generic [ref=e894]: W45
+                          - generic [ref=e895]: W46
+                          - generic [ref=e896]: W47
+                          - generic [ref=e897]: W48
+                      - generic "Y-axis titled 'Regular €/kg' for a linear scale with values from 19 to 30" [ref=e898]:
+                        - generic [ref=e900]:
+                          - generic:
+                            - generic: €20
+                            - generic: €22
+                            - generic: €24
+                            - generic: €26
+                            - generic: €28
+                            - generic: €30
+                          - generic: Regular €/kg
+                      - generic [ref=e903]:
+                        - 'generic "week: W36; Regular €/kg: €29.29; Brand: KARL FAZER; Week: W36; Series: KARL FAZER" [ref=e908]'
+                        - 'generic "week: W36; Regular €/kg: €26.91; Brand: LAIMA; Week: W36; Series: LAIMA" [ref=e913]'
+                        - 'generic "week: W36; Regular €/kg: €23.09; Brand: MILKA; Week: W36; Series: MILKA" [ref=e918]'
+                        - 'generic "week: W36; Regular €/kg: €21.22; Brand: PERGALE; Week: W36; Series: PERGALE" [ref=e923]'
+                        - 'generic "week: W36; Regular €/kg: €24.30; Brand: Category average; Week: W36; Series: Category average" [ref=e928]'
+                      - generic [ref=e929]:
+                        - 'generic "week: W36; Regular €/kg: €29.29; Brand: KARL FAZER; Week: W36; Series: KARL FAZER" [ref=e930]'
+                        - 'generic "week: W36; Regular €/kg: €26.91; Brand: LAIMA; Week: W36; Series: LAIMA" [ref=e931]'
+                        - 'generic "week: W36; Regular €/kg: €23.09; Brand: MILKA; Week: W36; Series: MILKA" [ref=e932]'
+                        - 'generic "week: W36; Regular €/kg: €21.22; Brand: PERGALE; Week: W36; Series: PERGALE" [ref=e933]'
+                        - 'generic "week: W37; Regular €/kg: €28.03; Brand: KARL FAZER; Week: W37; Series: KARL FAZER" [ref=e934]'
+                        - 'generic "week: W37; Regular €/kg: €26.17; Brand: LAIMA; Week: W37; Series: LAIMA" [ref=e935]'
+                        - 'generic "week: W37; Regular €/kg: €23.20; Brand: MILKA; Week: W37; Series: MILKA" [ref=e936]'
+                        - 'generic "week: W37; Regular €/kg: €20.96; Brand: PERGALE; Week: W37; Series: PERGALE" [ref=e937]'
+                        - 'generic "week: W38; Regular €/kg: €29.46; Brand: KARL FAZER; Week: W38; Series: KARL FAZER" [ref=e938]'
+                        - 'generic "week: W38; Regular €/kg: €25.19; Brand: LAIMA; Week: W38; Series: LAIMA" [ref=e939]'
+                        - 'generic "week: W38; Regular €/kg: €23.20; Brand: MILKA; Week: W38; Series: MILKA" [ref=e940]'
+                        - 'generic "week: W38; Regular €/kg: €20.96; Brand: PERGALE; Week: W38; Series: PERGALE" [ref=e941]'
+                        - 'generic "week: W39; Regular €/kg: €29.46; Brand: KARL FAZER; Week: W39; Series: KARL FAZER" [ref=e942]'
+                        - 'generic "week: W39; Regular €/kg: €25.13; Brand: LAIMA; Week: W39; Series: LAIMA" [ref=e943]'
+                        - 'generic "week: W39; Regular €/kg: €23.11; Brand: MILKA; Week: W39; Series: MILKA" [ref=e944]'
+                        - 'generic "week: W39; Regular €/kg: €20.75; Brand: PERGALE; Week: W39; Series: PERGALE" [ref=e945]'
+                        - 'generic "week: W40; Regular €/kg: €29.46; Brand: KARL FAZER; Week: W40; Series: KARL FAZER" [ref=e946]'
+                        - 'generic "week: W40; Regular €/kg: €25.13; Brand: LAIMA; Week: W40; Series: LAIMA" [ref=e947]'
+                        - 'generic "week: W40; Regular €/kg: €23.14; Brand: MILKA; Week: W40; Series: MILKA" [ref=e948]'
+                        - 'generic "week: W40; Regular €/kg: €20.56; Brand: PERGALE; Week: W40; Series: PERGALE" [ref=e949]'
+                        - 'generic "week: W41; Regular €/kg: €29.46; Brand: KARL FAZER; Week: W41; Series: KARL FAZER" [ref=e950]'
+                        - 'generic "week: W41; Regular €/kg: €25.11; Brand: LAIMA; Week: W41; Series: LAIMA" [ref=e951]'
+                        - 'generic "week: W41; Regular €/kg: €22.82; Brand: MILKA; Week: W41; Series: MILKA" [ref=e952]'
+                        - 'generic "week: W41; Regular €/kg: €20.56; Brand: PERGALE; Week: W41; Series: PERGALE" [ref=e953]'
+                        - 'generic "week: W42; Regular €/kg: €29.30; Brand: KARL FAZER; Week: W42; Series: KARL FAZER" [ref=e954]'
+                        - 'generic "week: W42; Regular €/kg: €25.11; Brand: LAIMA; Week: W42; Series: LAIMA" [ref=e955]'
+                        - 'generic "week: W42; Regular €/kg: €22.73; Brand: MILKA; Week: W42; Series: MILKA" [ref=e956]'
+                        - 'generic "week: W42; Regular €/kg: €20.60; Brand: PERGALE; Week: W42; Series: PERGALE" [ref=e957]'
+                        - 'generic "week: W43; Regular €/kg: €29.30; Brand: KARL FAZER; Week: W43; Series: KARL FAZER" [ref=e958]'
+                        - 'generic "week: W43; Regular €/kg: €25.06; Brand: LAIMA; Week: W43; Series: LAIMA" [ref=e959]'
+                        - 'generic "week: W43; Regular €/kg: €22.40; Brand: MILKA; Week: W43; Series: MILKA" [ref=e960]'
+                        - 'generic "week: W43; Regular €/kg: €20.52; Brand: PERGALE; Week: W43; Series: PERGALE" [ref=e961]'
+                        - 'generic "week: W44; Regular €/kg: €29.59; Brand: KARL FAZER; Week: W44; Series: KARL FAZER" [ref=e962]'
+                        - 'generic "week: W44; Regular €/kg: €25.08; Brand: LAIMA; Week: W44; Series: LAIMA" [ref=e963]'
+                        - 'generic "week: W44; Regular €/kg: €22.81; Brand: MILKA; Week: W44; Series: MILKA" [ref=e964]'
+                        - 'generic "week: W44; Regular €/kg: €20.26; Brand: PERGALE; Week: W44; Series: PERGALE" [ref=e965]'
+                        - 'generic "week: W45; Regular €/kg: €29.59; Brand: KARL FAZER; Week: W45; Series: KARL FAZER" [ref=e966]'
+                        - 'generic "week: W45; Regular €/kg: €24.78; Brand: LAIMA; Week: W45; Series: LAIMA" [ref=e967]'
+                        - 'generic "week: W45; Regular €/kg: €22.74; Brand: MILKA; Week: W45; Series: MILKA" [ref=e968]'
+                        - 'generic "week: W45; Regular €/kg: €21.12; Brand: PERGALE; Week: W45; Series: PERGALE" [ref=e969]'
+                        - 'generic "week: W46; Regular €/kg: €29.59; Brand: KARL FAZER; Week: W46; Series: KARL FAZER" [ref=e970]'
+                        - 'generic "week: W46; Regular €/kg: €24.74; Brand: LAIMA; Week: W46; Series: LAIMA" [ref=e971]'
+                        - 'generic "week: W46; Regular €/kg: €22.74; Brand: MILKA; Week: W46; Series: MILKA" [ref=e972]'
+                        - 'generic "week: W46; Regular €/kg: €21.12; Brand: PERGALE; Week: W46; Series: PERGALE" [ref=e973]'
+                        - 'generic "week: W47; Regular €/kg: €29.59; Brand: KARL FAZER; Week: W47; Series: KARL FAZER" [ref=e974]'
+                        - 'generic "week: W47; Regular €/kg: €24.81; Brand: LAIMA; Week: W47; Series: LAIMA" [ref=e975]'
+                        - 'generic "week: W47; Regular €/kg: €22.75; Brand: MILKA; Week: W47; Series: MILKA" [ref=e976]'
+                        - 'generic "week: W47; Regular €/kg: €21.14; Brand: PERGALE; Week: W47; Series: PERGALE" [ref=e977]'
+                        - 'generic "week: W48; Regular €/kg: €29.59; Brand: KARL FAZER; Week: W48; Series: KARL FAZER" [ref=e978]'
+                        - 'generic "week: W48; Regular €/kg: €24.89; Brand: LAIMA; Week: W48; Series: LAIMA" [ref=e979]'
+                        - 'generic "week: W48; Regular €/kg: €22.86; Brand: MILKA; Week: W48; Series: MILKA" [ref=e980]'
+                        - 'generic "week: W48; Regular €/kg: €21.41; Brand: PERGALE; Week: W48; Series: PERGALE" [ref=e981]'
+                        - 'generic "week: W36; Regular €/kg: €24.30; Brand: Category average; Week: W36; Series: Category average" [ref=e982]'
+                        - 'generic "week: W37; Regular €/kg: €24.12; Brand: Category average; Week: W37; Series: Category average" [ref=e983]'
+                        - 'generic "week: W38; Regular €/kg: €24.15; Brand: Category average; Week: W38; Series: Category average" [ref=e984]'
+                        - 'generic "week: W39; Regular €/kg: €24.09; Brand: Category average; Week: W39; Series: Category average" [ref=e985]'
+                        - 'generic "week: W40; Regular €/kg: €23.67; Brand: Category average; Week: W40; Series: Category average" [ref=e986]'
+                        - 'generic "week: W41; Regular €/kg: €23.53; Brand: Category average; Week: W41; Series: Category average" [ref=e987]'
+                        - 'generic "week: W42; Regular €/kg: €23.53; Brand: Category average; Week: W42; Series: Category average" [ref=e988]'
+                        - 'generic "week: W43; Regular €/kg: €23.64; Brand: Category average; Week: W43; Series: Category average" [ref=e989]'
+                        - 'generic "week: W44; Regular €/kg: €23.64; Brand: Category average; Week: W44; Series: Category average" [ref=e990]'
+                        - 'generic "week: W45; Regular €/kg: €23.84; Brand: Category average; Week: W45; Series: Category average" [ref=e991]'
+                        - 'generic "week: W46; Regular €/kg: €23.69; Brand: Category average; Week: W46; Series: Category average" [ref=e992]'
+                        - 'generic "week: W47; Regular €/kg: €23.65; Brand: Category average; Week: W47; Series: Category average" [ref=e993]'
+                        - 'generic "week: W48; Regular €/kg: €23.63; Brand: Category average; Week: W48; Series: Category average" [ref=e994]'
+                      - generic [ref=e995]:
+                        - 'generic "week: W36; Week: W36; Category average: €24.30; KARL FAZER: €29.29; LAIMA: €26.91; MILKA: €23.09; PERGALE: €21.22"'
+                        - 'generic "week: W37; Week: W37; Category average: €24.12; KARL FAZER: €28.03; LAIMA: €26.17; MILKA: €23.20; PERGALE: €20.96"'
+                        - 'generic "week: W38; Week: W38; Category average: €24.15; KARL FAZER: €29.46; LAIMA: €25.19; MILKA: €23.20; PERGALE: €20.96"'
+                        - 'generic "week: W39; Week: W39; Category average: €24.09; KARL FAZER: €29.46; LAIMA: €25.13; MILKA: €23.11; PERGALE: €20.75"'
+                        - 'generic "week: W40; Week: W40; Category average: €23.67; KARL FAZER: €29.46; LAIMA: €25.13; MILKA: €23.14; PERGALE: €20.56"'
+                        - 'generic "week: W41; Week: W41; Category average: €23.53; KARL FAZER: €29.46; LAIMA: €25.11; MILKA: €22.82; PERGALE: €20.56"'
+                        - 'generic "week: W42; Week: W42; Category average: €23.53; KARL FAZER: €29.30; LAIMA: €25.11; MILKA: €22.73; PERGALE: €20.60"'
+                        - 'generic "week: W43; Week: W43; Category average: €23.64; KARL FAZER: €29.30; LAIMA: €25.06; MILKA: €22.40; PERGALE: €20.52"'
+                        - 'generic "week: W44; Week: W44; Category average: €23.64; KARL FAZER: €29.59; LAIMA: €25.08; MILKA: €22.81; PERGALE: €20.26"'
+                        - 'generic "week: W45; Week: W45; Category average: €23.84; KARL FAZER: €29.59; LAIMA: €24.78; MILKA: €22.74; PERGALE: €21.12"'
+                        - 'generic "week: W46; Week: W46; Category average: €23.69; KARL FAZER: €29.59; LAIMA: €24.74; MILKA: €22.74; PERGALE: €21.12"'
+                        - 'generic "week: W47; Week: W47; Category average: €23.65; KARL FAZER: €29.59; LAIMA: €24.81; MILKA: €22.75; PERGALE: €21.14"'
+                        - 'generic "week: W48; Week: W48; Category average: €23.63; KARL FAZER: €29.59; LAIMA: €24.89; MILKA: €22.86; PERGALE: €21.41"'
+                      - 'generic "Symbol legend titled ''Brand'' for fill color and stroke color with 5 values: LAIMA, MILKA, PERGALE, KARL FAZER, Category average" [ref=e1010]':
+                        - generic [ref=e1012]:
+                          - generic [ref=e1016]:
+                            - generic [ref=e1017]: LAIMA
+                            - generic [ref=e1021]: MILKA
+                            - generic [ref=e1025]: PERGALE
+                            - generic [ref=e1029]: KARL FAZER
+                            - generic [ref=e1033]: Category average
+                          - generic [ref=e1037]: Brand
+          - region "Regular price changes this week" [ref=e1040]:
+            - generic [ref=e1041]:
+              - heading "Regular price changes this week" [level=2] [ref=e1042]
+              - generic [ref=e1043]: Whole category vs previous scraped week · ⚑ = regular price raised and promotion started in the same week
+            - table [ref=e1045]:
+              - rowgroup [ref=e1046]:
+                - row [ref=e1047]:
+                  - columnheader "Product" [ref=e1048]
+                  - columnheader "Retailer" [ref=e1049]
+                  - columnheader "Was" [ref=e1050]
+                  - columnheader "Now" [ref=e1051]
+                  - columnheader "Change" [ref=e1052]
+                  - columnheader "Promo now" [ref=e1053]
+              - rowgroup [ref=e1054]:
+                - row [ref=e1055]:
+                  - cell [ref=e1056]:
+                    - button "POESIA · Tumšā šokolāde Poesia 100g" [ref=e1057]
+                  - cell "Rimi LV" [ref=e1058]
+                  - cell "€1.19" [ref=e1059]
+                  - cell "€1.09" [ref=e1060]
+                  - cell "-8.4%" [ref=e1061]
+                  - cell "—" [ref=e1062]
+                - row [ref=e1063]:
+                  - cell [ref=e1064]:
+                    - button "POESIA · Piena šokolāde Poesia 100g" [ref=e1065]
+                  - cell "Rimi LV" [ref=e1066]
+                  - cell "€1.09" [ref=e1067]
+                  - cell "€0.99" [ref=e1068]
+                  - cell "-9.2%" [ref=e1069]
+                  - cell "—" [ref=e1070]
+                - row [ref=e1071]:
+                  - cell [ref=e1072]:
+                    - button "LAIMA · Konfektes Trifele 1kg" [ref=e1073]
+                  - cell "Rimi LV" [ref=e1074]
+                  - cell "€18.99" [ref=e1075]
+                  - cell "€9.50" [ref=e1076]
+                  - cell "-50.0%" [ref=e1077]
+                  - cell "—" [ref=e1078]

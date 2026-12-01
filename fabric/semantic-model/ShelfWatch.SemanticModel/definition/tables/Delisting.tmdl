@@ -1,0 +1,46 @@
+/// Products listed in a retailer's previous scraped week but missing in this week.
+table Delisting
+
+	/// Products that disappeared from the e-shop this week.
+	measure Delistings = COUNTROWS ( 'Delisting' )
+		formatString: #,##0
+		displayFolder: Assortment
+
+	/// Last regular price before delisting (product grain).
+	measure 'Delisted Last Price' = MAX ( 'Delisting'[Last Regular Price] )
+		formatString: €#,##0.00
+		displayFolder: Assortment
+
+	column 'Product SK'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_sk
+
+	column 'Retailer Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: retailer_key
+
+	column 'Week Start'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: week_start
+
+	column 'Last Regular Price'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: last_shelf_price
+
+	partition Delisting = entity
+		mode: directLake
+		source
+			entityName: fact_delisting
+			schemaName: sw
+			expressionSource: 'DirectLake - RetailPriceLH'

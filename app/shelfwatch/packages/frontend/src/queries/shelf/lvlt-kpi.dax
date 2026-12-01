@@ -1,0 +1,12 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _mine = TREATAS({@@MINE@@}, 'Product'[Brand])
+EVALUATE
+  CALCULATETABLE(
+    ROW(
+      "Shared", [Shared SKUs], "Gap", [Avg LV Price Gap %], "LVd", [LV Dearer SKUs], "LTd", [LT Dearer SKUs],
+      "Same", [Same Price SKUs], "LVp", [LV Promo Share %], "LTp", [LT Promo Share %],
+      "MineShared", CALCULATE([Shared SKUs], _mine), "MineGap", CALCULATE([Avg LV Price Gap %], _mine)
+    ),
+    _week
+  )

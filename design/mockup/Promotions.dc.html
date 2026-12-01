@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Promotions</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1C5D99}a:hover{color:#12263A}
+</style>
+</helmet>
+<div style="width: 1920px; height: 1080px; display: flex; background: #F4F6F8; font-family: 'Segoe UI', Inter, system-ui, sans-serif; color: #14202B; overflow: hidden">
+<dc-import name="Nav" active="promo" hint-size="232px,1080px"></dc-import>
+<div style="width: 1688px; height: 1080px; display: flex; flex-direction: column">
+<dc-import name="TopBar" heading="Promotions" sub="Chocolate · Latvia · who is on promo, how deep, how often" country="Latvia" retailer="Rimi, Barbora" category="Chocolate" hint-size="1688px,72px"></dc-import>
+<main style="flex: 1; box-sizing: border-box; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+
+<section aria-label="Promotion indicators" style="height: 120px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+<sc-for list="{{kpis}}" as="k" hint-placeholder-count="4">
+<div style="box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 14px 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; color: #5F6B78">{{k.label}}</span>
+<div style="display: flex; align-items: baseline; gap: 10px">
+<span style="font-size: 32px; font-weight: 700; letter-spacing: -0.02em">{{k.value}}</span>
+<span style="{{k.deltaStyle}}">{{k.delta}}</span>
+</div>
+<span style="font-size: 12px; color: #5F6B78">{{k.sub}}</span>
+</div>
+</sc-for>
+</section>
+
+<section aria-label="Promo calendar" style="height: 392px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Promo calendar</h2>
+<span style="font-size: 12px; color: #5F6B78">% of each brand's chocolate SKUs on promotion, week by week</span>
+</div>
+<div role="group" aria-label="Retailer" style="margin-left: auto; display: flex; gap: 6px">
+<button type="button" aria-pressed="true" style="height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid #12263A; background: #12263A; color: #FFFFFF; font-family: inherit; font-size: 13px; font-weight: 600">Rimi LV</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid #D5DBE2; background: #FFFFFF; color: #14202B; font-family: inherit; font-size: 13px; font-weight: 600">Barbora LV</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid #D5DBE2; background: #FFFFFF; color: #14202B; font-family: inherit; font-size: 13px; font-weight: 600">Rimi LT</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid #D5DBE2; background: #FFFFFF; color: #14202B; font-family: inherit; font-size: 13px; font-weight: 600">Barbora LT</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid #D5DBE2; background: #FFFFFF; color: #14202B; font-family: inherit; font-size: 13px; font-weight: 600">IKI LT</button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: 150px repeat(13, minmax(0, 1fr)); gap: 4px">
+<span></span>
+<sc-for list="{{weeks}}" as="w" hint-placeholder-count="13">
+<span style="{{w.style}}">{{w.t}}</span>
+</sc-for>
+</div>
+<sc-for list="{{heat}}" as="r" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 150px repeat(13, minmax(0, 1fr)); gap: 4px; height: 40px">
+<span style="{{r.labelStyle}}">{{r.brand}}</span>
+<sc-for list="{{r.cells}}" as="c" hint-placeholder-count="13">
+<span style="{{c.style}}">{{c.t}}</span>
+</sc-for>
+</div>
+</sc-for>
+<div style="display: flex; align-items: center; gap: 10px; font-size: 11px; color: #5F6B78; margin-top: auto">
+<span>0%</span>
+<span style="width: 160px; height: 10px; border-radius: 5px; background: linear-gradient(90deg, #F1F5F9, #1F4E79)"></span>
+<span>100%</span>
+<span style="margin-left: 16px; display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 10px; border-radius: 2px; background: repeating-linear-gradient(45deg, #E3E7EC 0 3px, #FFFFFF 3px 6px)"></span>Brand field missing in source</span>
+<span style="margin-left: auto">Peak weeks for everyone: W38 (Sep 18) and W48 — LAIMA promotes less often than MILKA but holds a steadier 40–50% level.</span>
+</div>
+</section>
+
+<div style="flex: 1; display: flex; gap: 16px">
+<section aria-label="Promo type mix" style="width: 540px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Promo type mix</h2>
+<span style="font-size: 12px; color: #5F6B78">All monitored categories · W48 · share of promoted SKUs</span>
+</div>
+<div style="display: flex; gap: 14px; font-size: 12px; color: #4A5866">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #1F4E79"></span>Loyalty card</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #8EB3D6"></span>Standard discount</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #E8590C"></span>Multi-buy</span>
+</div>
+<sc-for list="{{mix}}" as="m" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="width: 84px; font-size: 13px; font-weight: 600">{{m.r}}</span>
+<div style="display: flex; width: 340px; height: 22px; border-radius: 4px; overflow: hidden">
+<span style="{{m.a}}"></span><span style="{{m.b}}"></span><span style="{{m.c}}"></span>
+</div>
+<span style="font-size: 12px; color: #4A5866">{{m.lbl}}</span>
+</div>
+</sc-for>
+<span style="font-size: 11px; color: #5F6B78; margin-top: auto">Loyalty-card prices dominate everywhere; Barbora LT is the multi-buy outlier.</span>
+</section>
+
+<section aria-label="Discount depth" style="width: 500px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Average discount depth</h2>
+<span style="font-size: 12px; color: #5F6B78">Promoted chocolate SKUs · W48</span>
+</div>
+<div style="display: flex; gap: 14px; font-size: 12px; color: #4A5866">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #12263A"></span>Rimi LV</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #8EA1B5"></span>Barbora LV</span>
+</div>
+<sc-for list="{{depth}}" as="d" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 10px">
+<span style="{{d.nameStyle}}">{{d.b}}</span>
+<div style="display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; align-items: center; gap: 6px"><span style="{{d.r1}}"></span><span style="font-size: 12px; font-weight: 700">{{d.rt}}</span></div>
+<div style="display: flex; align-items: center; gap: 6px"><span style="{{d.r2}}"></span><span style="font-size: 12px; font-weight: 700; color: #4A5866">{{d.bt}}</span></div>
+</div>
+</div>
+</sc-for>
+</section>
+
+<section aria-label="Competitor promo alerts" style="flex: 1; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Competitor promo alerts</h2>
+<span style="font-size: 12px; color: #5F6B78">Rules + AI · new this week</span>
+</div>
+<sc-for list="{{alerts}}" as="a" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border-radius: 8px; background: #F8FAFB; border: 1px solid #EEF1F4">
+<div style="display: flex; gap: 8px; align-items: center">
+<span style="{{a.sevStyle}}">{{a.sev}}</span>
+<span style="font-size: 12px; font-weight: 700">{{a.who}}</span>
+</div>
+<span style="font-size: 13px; line-height: 1.4">{{a.text}}</span>
+</div>
+</sc-for>
+</section>
+</div>
+
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const dBad = 'font-size: 13px; font-weight: 700; color: #B42318';
+    const dFlat = 'font-size: 13px; font-weight: 700; color: #5F6B78';
+    const kpis = [
+      { label: 'Promo share · LAIMA', value: '33.0%', delta: '▼ 1.1 pp', deltaStyle: dBad, sub: 'Category 26.9% · Rimi LV 50% · Barbora LV 0%' },
+      { label: 'Promo share of voice', value: '16.7%', delta: '▼ 0.5 pp', deltaStyle: dBad, sub: 'LAIMA SKUs among 174 promoted chocolate SKUs' },
+      { label: 'Avg discount depth', value: '30.2%', delta: '▲ 0.5 pp', deltaStyle: dFlat, sub: 'Category 28.5%' },
+      { label: 'Weeks with ≥50% on promo', value: '3 / 11', delta: '', deltaStyle: dFlat, sub: 'LAIMA · Rimi LV · W36–W48' }
+    ];
+
+    const labels = ['W36', 'W37', 'W38', 'W39', 'W40', 'W41', 'W42', 'W43', 'W44', 'W45', 'W46', 'W47', 'W48'];
+    const weeks = labels.map((t, i) => ({ t, style: 'font-size: 11px; text-align: center; color: ' + (i === 12 ? '#14202B; font-weight: 700' : '#5F6B78; font-weight: 600') }));
+    const lerp = (a, b, t) => Math.round(a + (b - a) * t);
+    const col = (v) => {
+      const t = v / 100;
+      return 'rgb(' + lerp(241, 31, t) + ',' + lerp(245, 78, t) + ',' + lerp(249, 121, t) + ')';
+    };
+    const cell = (v, mine) => {
+      if (v === null) return { t: 'n/a', style: 'display: flex; align-items: center; justify-content: center; border-radius: 4px; font-size: 11px; color: #5F6B78; background: repeating-linear-gradient(45deg, #E3E7EC 0 3px, #FFFFFF 3px 6px)' };
+      return {
+        t: Math.round(v) + '%',
+        style: 'display: flex; align-items: center; justify-content: center; border-radius: 4px; font-size: 13px; font-weight: 600; background: ' + col(v) + '; color: ' + (v > 50 ? '#FFFFFF' : '#14202B') + (mine ? '; box-shadow: inset 0 0 0 2px #E8590C' : '')
+      };
+    };
+    const rows = [
+      { brand: 'LAIMA', v: [47.5, 25.4, 57.6, 32.2, 32.2, 31.0, null, null, 37.9, 39.7, 44.1, 51.7, 50.0], mine: true },
+      { brand: 'MILKA', v: [24.0, 76.0, 92.0, 16.7, 13.0, 43.5, null, null, 31.8, 39.1, 55.2, 76.7, 76.7] },
+      { brand: 'PERGALE', v: [28.6, 33.3, 61.9, 50.0, 50.0, 35.0, null, null, 52.2, 30.4, 13.0, 13.0, 15.0] },
+      { brand: 'KARL FAZER', v: [78.6, 28.6, 78.6, 35.7, 35.7, 0.0, null, null, 71.4, 8.3, 15.4, 53.8, 53.8] },
+      { brand: 'Category', v: [30.7, 31.2, 61.8, 25.2, 24.2, 25.7, 25.9, 32.1, 34.0, 27.5, 41.3, 33.7, 34.9] }
+    ];
+    const heat = rows.map((r) => ({
+      brand: r.brand,
+      labelStyle: 'display: flex; align-items: center; font-size: 13px; font-weight: 700; ' + (r.mine ? 'color: #A63E06' : r.brand === 'Category' ? 'color: #5F6B78; font-style: italic' : 'color: #14202B'),
+      cells: r.v.map((v) => cell(v, r.mine))
+    }));
+
+    const seg = (w, c) => 'display: block; height: 22px; width: ' + (w * 3.4).toFixed(1) + 'px; background: ' + c;
+    const mix = [
+      { r: 'Rimi LV', l: 70.8, s: 24.9, m: 4.2 },
+      { r: 'Barbora LV', l: 69.4, s: 30.4, m: 0.2 },
+      { r: 'Rimi LT', l: 96.7, s: 2.6, m: 0.7 },
+      { r: 'Barbora LT', l: 72.4, s: 0, m: 27.6 },
+      { r: 'IKI LT', l: 89.9, s: 0, m: 10.1 }
+    ].map((x) => ({ r: x.r, a: seg(x.l, '#1F4E79'), b: seg(x.s, '#8EB3D6'), c: seg(x.m, '#E8590C'), lbl: Math.round(x.l) + ' / ' + Math.round(x.s) + ' / ' + Math.round(x.m) }));
+
+    const bar = (v, c) => 'display: block; height: 14px; border-radius: 3px; width: ' + (v ? (v * 7.5).toFixed(0) : 2) + 'px; background: ' + c;
+    const depth = [
+      { b: 'LAIMA', r: 30.2, bb: null },
+      { b: 'MILKA', r: 36.0, bb: 26.1 },
+      { b: 'PERGALE', r: 31.8, bb: 31.5 },
+      { b: 'KARL FAZER', r: 38.4, bb: null },
+      { b: 'Category', r: 29.8, bb: 24.5 }
+    ].map((d) => ({
+      b: d.b,
+      nameStyle: 'width: 92px; font-size: 13px; font-weight: 700; ' + (d.b === 'LAIMA' ? 'color: #A63E06' : d.b === 'Category' ? 'color: #5F6B78; font-style: italic' : 'color: #14202B'),
+      r1: bar(d.r, d.b === 'LAIMA' ? '#E8590C' : '#12263A'), rt: d.r.toFixed(1) + '%',
+      r2: bar(d.bb, d.b === 'LAIMA' ? '#F5A06E' : '#8EA1B5'), bt: d.bb ? d.bb.toFixed(1) + '%' : 'no promo'
+    }));
+
+    const sev = {
+      High: 'font-size: 11px; font-weight: 700; color: #8A1C12; background: #FDECEA; border-radius: 4px; padding: 2px 8px',
+      Medium: 'font-size: 11px; font-weight: 700; color: #7A3E00; background: #FFF1DC; border-radius: 4px; padding: 2px 8px',
+      Info: 'font-size: 11px; font-weight: 700; color: #164C7E; background: #E6F0FA; border-radius: 4px; padding: 2px 8px'
+    };
+    const alerts = [
+      { sev: 'High', who: 'MILKA · Barbora LV', text: '21 SKUs started a promotion: €1.99 → €1.49 (−25%). LAIMA has no SKU on promotion at Barbora LV.' },
+      { sev: 'Medium', who: 'MILKA · Rimi LV', text: '23 of 30 SKUs on promotion (77%) for the 2nd week running. LAIMA is at 50%.' },
+      { sev: 'Medium', who: 'KIT KAT · Barbora LV', text: '4 SKUs (99g) on promotion: €1.89 → €1.49 (−21%).' },
+      { sev: 'Info', who: 'KARL FAZER · Barbora LV', text: 'Promotion ended on 8 SKUs (€2.99 → €4.39). Less promo pressure in the premium segment next week.' }
+    ].map((a) => ({ ...a, sevStyle: sev[a.sev] }));
+
+    return { kpis, weeks, heat, mix, depth, alerts };
+  }
+}
+</script>
+</body>
+</html>

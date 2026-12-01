@@ -1,0 +1,11 @@
+EVALUATE
+  CALCULATETABLE(
+    SELECTCOLUMNS(
+      'Product',
+      "SK", 'Product'[Product SK], "Name", 'Product'[Product], "Brand", 'Product'[Brand],
+      "Manufacturer", 'Product'[Manufacturer], "Origin", 'Product'[Origin Country], "Category", 'Product'[Category],
+      "Native", 'Product'[Native Category L2], "Weight", 'Product'[Net Weight], "Image", 'Product'[Image URL],
+      "Url", 'Product'[Product URL], "ID", 'Product'[Product ID], "RetailerKey", 'Product'[Retailer Key]
+    ),
+    'Product'[Product SK] = @@SK@@
+  )

@@ -1,0 +1,122 @@
+/// One row per product per retailer (latest attributes). Brand is normalised; IKI brand is derived from the product name. Category is a standard English category mapped from each retailer's own category path.
+table Product
+
+	/// Number of distinct retailer products (all time).
+	measure Products = COUNTROWS ( 'Product' )
+		formatString: #,##0
+		displayFolder: Product
+
+	column 'Product SK'
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_sk
+
+	/// Retailer key | retailer product id.
+	column 'Product Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: product_key
+
+	column 'Retailer Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: retailer_key
+
+	/// Retailer's own product id (Rimi ids are shared between LV and LT).
+	column 'Product ID'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_id
+
+	/// Product name as shown in the e-shop.
+	column Product
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_name
+
+	/// Normalised brand (upper case, no diacritics).
+	column Brand
+		dataType: string
+		summarizeBy: none
+		sourceColumn: brand
+
+	/// Retailer own brand (RIMI, IKI, MAXIMA …).
+	column 'Private Label'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_private_label
+
+	column Manufacturer
+		dataType: string
+		summarizeBy: none
+		sourceColumn: manufacturer
+
+	column 'Origin Country'
+		dataType: string
+		summarizeBy: none
+		dataCategory: Country
+		sourceColumn: origin_country
+
+	/// Standard category across retailers (Chocolate, Candy & sweets, …).
+	column Category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+
+	/// Retailer's own category path, level 1.
+	column 'Native Category L1'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category_native_l1
+
+	column 'Native Category L2'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category_native_l2
+
+	column 'Native Category L3'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category_native_l3
+
+	column 'Product URL'
+		dataType: string
+		summarizeBy: none
+		dataCategory: WebUrl
+		sourceColumn: product_url
+
+	column 'Image URL'
+		dataType: string
+		summarizeBy: none
+		dataCategory: ImageUrl
+		sourceColumn: image_url
+
+	column 'Net Weight'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: net_weight_text
+
+	column 'Size g'
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: size_g
+
+	column 'Last Seen Week'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: last_seen_week
+
+	partition Product = entity
+		mode: directLake
+		source
+			entityName: dim_product
+			schemaName: sw
+			expressionSource: 'DirectLake - RetailPriceLH'

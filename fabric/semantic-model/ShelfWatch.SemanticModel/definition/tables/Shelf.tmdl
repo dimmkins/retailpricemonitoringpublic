@@ -1,0 +1,386 @@
+/// Weekly shelf snapshot: one row per product, retailer and week (latest scrape of the week).
+table Shelf
+
+	/// Products listed in the e-shop in the selected week(s). Use with one week selected.
+	measure 'Listed SKUs' = COUNTROWS ( 'Shelf' )
+		formatString: #,##0
+		displayFolder: Assortment
+
+	/// Listed products with a promotion (any type).
+	measure 'Promo SKUs' = CALCULATE ( COUNTROWS ( 'Shelf' ), 'Shelf'[Is Promo] = TRUE () )
+		formatString: #,##0
+		displayFolder: Promotion
+
+	/// Share of listed products on promotion.
+	measure 'Promo Share %' = DIVIDE ( [Promo SKUs], [Listed SKUs] )
+		formatString: 0.0%
+		displayFolder: Promotion
+
+	/// Listed products shown as out of stock. IKI lists in-stock products only.
+	measure 'OOS SKUs' = CALCULATE ( COUNTROWS ( 'Shelf' ), 'Shelf'[In Stock] = FALSE () )
+		formatString: #,##0
+		displayFolder: Availability
+
+	/// Out-of-stock products / listed products.
+	measure 'OOS Rate %' = DIVIDE ( [OOS SKUs], [Listed SKUs] )
+		formatString: 0.0%
+		displayFolder: Availability
+
+	/// Average of (1 − promo price / regular price) over promoted products with a promo price.
+	measure 'Avg Discount Depth %' = AVERAGE ( 'Shelf'[Discount Pct] )
+		formatString: 0.0%
+		displayFolder: Promotion
+
+	/// Average regular shelf price.
+	measure 'Avg Shelf Price' = AVERAGE ( 'Shelf'[Regular Price] )
+		formatString: €#,##0.00
+		displayFolder: Price
+
+	/// Average price paid: promo price when on promotion, else regular.
+	measure 'Avg Effective Price' = AVERAGE ( 'Shelf'[Effective Price] )
+		formatString: €#,##0.00
+		displayFolder: Price
+
+	/// Average regular price per kg or litre (retailer comparative unit price).
+	measure 'Avg Regular Price per kg' = AVERAGE ( 'Shelf'[Regular Price per kg] )
+		formatString: €#,##0.00
+		displayFolder: Price
+
+	/// Average effective price per kg or litre.
+	measure 'Avg Effective Price per kg' = AVERAGE ( 'Shelf'[Effective Price per kg] )
+		formatString: €#,##0.00
+		displayFolder: Price
+
+	/// Listed products of all brands in the same category(ies).
+	measure 'Category Listed SKUs' = CALCULATE ( [Listed SKUs], REMOVEFILTERS ( 'Product' ), VALUES ( 'Product'[Category] ) )
+		formatString: #,##0
+		displayFolder: Category
+
+	/// Promoted products of all brands in the same category(ies).
+	measure 'Category Promo SKUs' = CALCULATE ( [Promo SKUs], REMOVEFILTERS ( 'Product' ), VALUES ( 'Product'[Category] ) )
+		formatString: #,##0
+		displayFolder: Category
+
+	/// Promo share of the whole category.
+	measure 'Category Promo Share %' = DIVIDE ( [Category Promo SKUs], [Category Listed SKUs] )
+		formatString: 0.0%
+		displayFolder: Category
+
+	/// Average regular price per kg of all brands in the category.
+	measure 'Category Avg Regular Price per kg' = CALCULATE ( [Avg Regular Price per kg], REMOVEFILTERS ( 'Product' ), VALUES ( 'Product'[Category] ) )
+		formatString: €#,##0.00
+		displayFolder: Category
+
+	/// Average discount depth of all brands in the category.
+	measure 'Category Avg Discount Depth %' = CALCULATE ( [Avg Discount Depth %], REMOVEFILTERS ( 'Product' ), VALUES ( 'Product'[Category] ) )
+		formatString: 0.0%
+		displayFolder: Category
+
+	/// Out-of-stock rate of the whole category.
+	measure 'Category OOS Rate %' = CALCULATE ( [OOS Rate %], REMOVEFILTERS ( 'Product' ), VALUES ( 'Product'[Category] ) )
+		formatString: 0.0%
+		displayFolder: Category
+
+	/// Brand's share of the category's listed products.
+	measure 'Share of Assortment %' = DIVIDE ( [Listed SKUs], [Category Listed SKUs] )
+		formatString: 0.0%
+		displayFolder: Assortment
+
+	/// Brand's share of all promoted products in the category.
+	measure 'Promo Share of Voice %' = DIVIDE ( [Promo SKUs], [Category Promo SKUs] )
+		formatString: 0.0%
+		displayFolder: Promotion
+
+	/// Brand regular €/kg ÷ category regular €/kg × 100 (100 = category average).
+	measure 'Price Index vs Category' = DIVIDE ( [Avg Regular Price per kg], [Category Avg Regular Price per kg] ) * 100
+		formatString: 0
+		displayFolder: Price
+
+	/// Products listed this week that were not listed in the retailer's previous scraped week.
+	measure 'New Listings' = CALCULATE ( COUNTROWS ( 'Shelf' ), 'Shelf'[Is New Listing] = TRUE () )
+		formatString: #,##0
+		displayFolder: Assortment
+
+	/// Products that went on promotion this week.
+	measure 'Promo Starts' = CALCULATE ( COUNTROWS ( 'Shelf' ), 'Shelf'[Promo Started] = TRUE () )
+		formatString: #,##0
+		displayFolder: Promotion
+
+	/// Products whose promotion ended this week.
+	measure 'Promo Ends' = CALCULATE ( COUNTROWS ( 'Shelf' ), 'Shelf'[Promo Ended] = TRUE () )
+		formatString: #,##0
+		displayFolder: Promotion
+
+	/// Products with a higher regular price than in the previous scraped week.
+	measure 'Price Increases' = CALCULATE ( COUNTROWS ( 'Shelf' ), 'Shelf'[Regular Price Change %] > 0 )
+		formatString: #,##0
+		displayFolder: Price
+
+	/// Products with a lower regular price than in the previous scraped week.
+	measure 'Price Decreases' = CALCULATE ( COUNTROWS ( 'Shelf' ), 'Shelf'[Regular Price Change %] < 0 )
+		formatString: #,##0
+		displayFolder: Price
+
+	/// Regular price of a single product (use at product grain).
+	measure 'Shelf Price' = MAX ( 'Shelf'[Regular Price] )
+		formatString: €#,##0.00
+		displayFolder: Product
+
+	/// Promotion price of a single product (blank when not on promotion).
+	measure 'Promo Price Now' = MAX ( 'Shelf'[Promo Price] )
+		formatString: €#,##0.00
+		displayFolder: Product
+
+	/// Regular price in the previous scraped week (product grain).
+	measure 'Previous Shelf Price' = MAX ( 'Shelf'[Previous Regular Price] )
+		formatString: €#,##0.00
+		displayFolder: Product
+
+	/// Price paid this week: promo price when on promotion, else regular (product grain).
+	measure 'Effective Price Now' = MAX ( 'Shelf'[Effective Price] )
+		formatString: €#,##0.00
+		displayFolder: Product
+
+	/// Effective price in the previous scraped week (product grain).
+	measure 'Previous Effective Price' = MAX ( 'Shelf'[Previous Effective Price Value] )
+		formatString: €#,##0.00
+		displayFolder: Product
+
+	/// Change of the price paid vs previous week (promo start/end or regular change), product grain.
+	measure 'Effective Price Change' = DIVIDE ( [Effective Price Now], [Previous Effective Price] ) - 1
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Product
+
+	/// Regular price change vs previous week (product grain).
+	measure 'Regular Price Change' = MAX ( 'Shelf'[Regular Price Change %] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Product
+
+	/// Regular price per kg of a single product.
+	measure 'Price per kg' = MAX ( 'Shelf'[Regular Price per kg] )
+		formatString: €#,##0.00
+		displayFolder: Product
+
+	/// Lowest effective price over the last 30 days (Omnibus reference).
+	measure 'Lowest Price 30d' = MIN ( 'Shelf'[Lowest Effective Price 30d] )
+		formatString: €#,##0.00
+		displayFolder: Product
+
+	/// Number of the product's last 12 scraped weeks with a promotion.
+	measure 'Promo Weeks Last 12' = MAX ( 'Shelf'[Promo Weeks 12] )
+		formatString: 0
+		displayFolder: Product
+
+	/// Listed SKUs in the previous scraped week.
+	measure 'Listed SKUs PW' = ```
+			VAR _wi = MAX ( 'Week'[Week Index] )
+			RETURN
+			    CALCULATE ( [Listed SKUs], REMOVEFILTERS ( 'Week' ), 'Week'[Week Index] = _wi - 1 )
+			```
+		formatString: #,##0
+		displayFolder: Previous week
+
+	/// Promo share in the previous scraped week.
+	measure 'Promo Share % PW' = ```
+			VAR _wi = MAX ( 'Week'[Week Index] )
+			RETURN
+			    CALCULATE ( [Promo Share %], REMOVEFILTERS ( 'Week' ), 'Week'[Week Index] = _wi - 1 )
+			```
+		formatString: 0.0%
+		displayFolder: Previous week
+
+	/// Share of assortment in the previous scraped week.
+	measure 'Share of Assortment % PW' = ```
+			VAR _wi = MAX ( 'Week'[Week Index] )
+			RETURN
+			    CALCULATE ( [Share of Assortment %], REMOVEFILTERS ( 'Week' ), 'Week'[Week Index] = _wi - 1 )
+			```
+		formatString: 0.0%
+		displayFolder: Previous week
+
+	/// Average discount depth in the previous scraped week.
+	measure 'Avg Discount Depth % PW' = ```
+			VAR _wi = MAX ( 'Week'[Week Index] )
+			RETURN
+			    CALCULATE ( [Avg Discount Depth %], REMOVEFILTERS ( 'Week' ), 'Week'[Week Index] = _wi - 1 )
+			```
+		formatString: 0.0%
+		displayFolder: Previous week
+
+	/// Price index in the previous scraped week.
+	measure 'Price Index vs Category PW' = ```
+			VAR _wi = MAX ( 'Week'[Week Index] )
+			RETURN
+			    CALCULATE ( [Price Index vs Category], REMOVEFILTERS ( 'Week' ), 'Week'[Week Index] = _wi - 1 )
+			```
+		formatString: 0
+		displayFolder: Previous week
+
+	/// Out-of-stock rate in the previous scraped week.
+	measure 'OOS Rate % PW' = ```
+			VAR _wi = MAX ( 'Week'[Week Index] )
+			RETURN
+			    CALCULATE ( [OOS Rate %], REMOVEFILTERS ( 'Week' ), 'Week'[Week Index] = _wi - 1 )
+			```
+		formatString: 0.0%
+		displayFolder: Previous week
+
+	/// Promo share of voice in the previous scraped week.
+	measure 'Promo Share of Voice % PW' = ```
+			VAR _wi = MAX ( 'Week'[Week Index] )
+			RETURN
+			    CALCULATE ( [Promo Share of Voice %], REMOVEFILTERS ( 'Week' ), 'Week'[Week Index] = _wi - 1 )
+			```
+		formatString: 0.0%
+		displayFolder: Previous week
+
+	/// Category promo share in the previous scraped week.
+	measure 'Category Promo Share % PW' = ```
+			VAR _wi = MAX ( 'Week'[Week Index] )
+			RETURN
+			    CALCULATE ( [Category Promo Share %], REMOVEFILTERS ( 'Week' ), 'Week'[Week Index] = _wi - 1 )
+			```
+		formatString: 0.0%
+		displayFolder: Previous week
+
+	column 'Product SK'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_sk
+
+	column 'Retailer Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: retailer_key
+
+	column 'Week Start'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: week_start
+
+	column 'Regular Price'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: shelf_price
+
+	column 'Promo Price'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: promo_price
+
+	column 'Effective Price'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: effective_price
+
+	column 'Discount Pct'
+		dataType: decimal
+		isHidden
+		formatString: 0.0%
+		summarizeBy: none
+		sourceColumn: discount_pct
+
+	column 'Regular Price per kg'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: unit_price_regular
+
+	column 'Effective Price per kg'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: unit_price_effective
+
+	column 'Previous Regular Price'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: prev_shelf_price
+
+	column 'Previous Effective Price Value'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: prev_effective_price
+
+	column 'Regular Price Change %'
+		dataType: decimal
+		isHidden
+		formatString: 0.0%
+		summarizeBy: none
+		sourceColumn: regular_price_change_pct
+
+	column 'Lowest Effective Price 30d'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: lowest_price_30d
+
+	column 'Promo Weeks 12'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: promo_weeks_last12
+
+	/// Product is on any promotion this week.
+	column 'Is Promo'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_promo
+
+	/// Loyalty card, Standard discount or Multi-buy.
+	column 'Promo Type'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: promo_type
+
+	/// Retailer's promotion text.
+	column 'Promo Label'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: promo_label
+
+	column 'In Stock'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: in_stock
+
+	column 'Is New Listing'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_new_listing
+
+	column 'Promo Started'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: promo_started
+
+	column 'Promo Ended'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: promo_ended
+
+	partition Shelf = entity
+		mode: directLake
+		source
+			entityName: fact_shelf
+			schemaName: sw
+			expressionSource: 'DirectLake - RetailPriceLH'

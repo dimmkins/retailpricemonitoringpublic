@@ -1,0 +1,116 @@
+- generic [ref=f2e3]:
+  - navigation "Galvenā navigācija" [ref=f2e4]:
+    - generic [ref=f2e17]:
+      - generic [ref=f2e18]: ShelfWatch
+      - generic [ref=f2e19]: Baltics
+    - generic [ref=f2e20]:
+      - generic [ref=f2e21]: Analīze
+      - button "Pārskats" [ref=f2e22]
+      - button "Cenas" [ref=f2e28]
+      - button "Akcijas" [ref=f2e32]
+      - button "Sortiments" [ref=f2e37]
+      - button "LV pret LT" [ref=f2e41]
+      - button "Produkta detaļas" [ref=f2e45]
+    - generic [ref=f2e56]:
+      - generic [ref=f2e57]: Intelekts
+      - button "AI secinājumi" [ref=f2e58]
+    - generic [ref=f2e62]:
+      - generic [ref=f2e63]: Pārklājums
+      - generic [ref=f2e64]: Rimi, Barbora (LV + LT), IKI LT · e-veikalu nolasīšana katru nedēļu
+  - generic [ref=f2e65]:
+    - banner [ref=f2e66]:
+      - generic [ref=f2e67]:
+        - heading "Nedēļas plaukta pulss" [level=1] [ref=f2e68]
+        - generic [ref=f2e69]: Jūsu zīmols pret konkurentiem šonedēļ
+      - group "Filtri" [ref=f2e70]:
+        - generic [ref=f2e71]:
+          - generic [ref=f2e72]: Nedēļa
+          - combobox "Nedēļa" [ref=f2e73]:
+            - option "Ielādē…" [selected]
+        - generic [ref=f2e74]:
+          - generic [ref=f2e75]: Valsts
+          - combobox "Valsts" [ref=f2e76]:
+            - option "Latvija" [selected]
+            - option "Lietuva"
+        - generic [ref=f2e77]:
+          - generic [ref=f2e78]: Kategorija
+          - combobox "Kategorija" [ref=f2e79]:
+            - option "Šokolāde" [selected]
+        - generic [ref=f2e80]:
+          - generic [ref=f2e81]: Mans zīmols
+          - combobox "Mans zīmols" [ref=f2e82]:
+            - option "LAIMA" [selected]
+        - generic [ref=f2e83]:
+          - generic [ref=f2e84]: Konkurenti
+          - combobox "Pievienot vai noņemt konkurentu" [ref=f2e85]:
+            - option "MILKA, PERGALE, KARL FAZER" [selected]
+      - button "Pārslēgt uz tumšo režīmu" [ref=f2e86]
+    - main [ref=f2e89]:
+      - generic [ref=f2e90]:
+        - region "Šī nedēļa 30 sekundēs" [ref=f2e91]:
+          - generic [ref=f2e92]:
+            - heading "Šī nedēļa 30 sekundēs" [level=2] [ref=f2e93]
+            - generic [ref=f2e94]: "AI kopsavilkums par jaunāko nolasīšanu: jūsu zīmols, konkurenti un kategorija"
+            - button "Visi secinājumi (0) →" [ref=f2e96]
+          - paragraph [ref=f2e97]: Šai atlasei datu nav
+        - region "Galvenie rādītāji" [ref=f2e98]:
+          - region "SKU sarakstā · LAIMA" [ref=f2e100]:
+            - generic [ref=f2e101]:
+              - heading "SKU sarakstā · LAIMA" [level=4] [ref=f2e104]
+              - group "—. no — kategorijā" [ref=f2e106]:
+                - generic [ref=f2e107]:
+                  - generic [ref=f2e108]: —
+                  - generic [ref=f2e109]: no — kategorijā
+          - region "Daļa sortimentā" [ref=f2e112]:
+            - generic [ref=f2e113]:
+              - heading "Daļa sortimentā" [level=4] [ref=f2e116]
+              - group "—. jūsu SKU / kategorijas SKU" [ref=f2e118]:
+                - generic [ref=f2e119]:
+                  - generic [ref=f2e120]: —
+                  - generic [ref=f2e121]: jūsu SKU / kategorijas SKU
+          - region "Akciju īpatsvars" [ref=f2e124]:
+            - generic [ref=f2e125]:
+              - heading "Akciju īpatsvars" [level=4] [ref=f2e128]
+              - group "0,0 %. ± 0,0 pp pret iepriekšējo nedēļu. Kategorijā —" [ref=f2e130]:
+                - generic [ref=f2e131]:
+                  - generic [ref=f2e132]: 0,0 %
+                  - generic [ref=f2e133]:
+                    - generic [ref=f2e134]: ± 0,0 pp
+                    - generic [ref=f2e136]: pret iepriekšējo nedēļu
+                  - generic [ref=f2e137]: Kategorijā —
+          - region "Vid. atlaides dziļums" [ref=f2e140]:
+            - generic [ref=f2e141]:
+              - heading "Vid. atlaides dziļums" [level=4] [ref=f2e144]
+              - group "—. Kategorijā —" [ref=f2e146]:
+                - generic [ref=f2e147]:
+                  - generic [ref=f2e148]: —
+                  - generic [ref=f2e149]: Kategorijā —
+          - region "Cenu indekss pret kategoriju" [ref=f2e152]:
+            - generic [ref=f2e153]:
+              - heading "Cenu indekss pret kategoriju" [level=4] [ref=f2e156]
+              - group "—. —/kg pret —/kg" [ref=f2e158]:
+                - generic [ref=f2e159]:
+                  - generic [ref=f2e160]: —
+                  - generic [ref=f2e161]: —/kg pret —/kg
+          - region "Nav pieejami" [ref=f2e164]:
+            - generic [ref=f2e165]:
+              - heading "Nav pieejami" [level=4] [ref=f2e168]
+              - group "0,0 %. ± 0,0 pp pret iepriekšējo nedēļu. Kategorijā —" [ref=f2e170]:
+                - generic [ref=f2e171]:
+                  - generic [ref=f2e172]: 0,0 %
+                  - generic [ref=f2e173]:
+                    - generic [ref=f2e174]: ± 0,0 pp
+                    - generic [ref=f2e176]: pret iepriekšējo nedēļu
+                  - generic [ref=f2e177]: Kategorijā —
+        - generic [ref=f2e179]:
+          - paragraph [ref=f2e180]: Šai atlasei datu nav
+          - region "LAIMA visos 5 tīklos" [ref=f2e181]:
+            - generic [ref=f2e182]:
+              - heading "LAIMA visos 5 tīklos" [level=2] [ref=f2e183]
+              - generic [ref=f2e184]: Visas monitorētās kategorijas · izvēlētā nedēļa
+            - paragraph [ref=f2e185]: Šai atlasei datu nav
+        - region "Lielākās izmaiņas šonedēļ" [ref=f2e186]:
+          - generic [ref=f2e187]:
+            - heading "Lielākās izmaiņas šonedēļ" [level=2] [ref=f2e188]
+            - generic [ref=f2e189]: Maksātā cena pret iepriekšējo nedēļu (akcijas sākums/beigas vai regulārās cenas maiņa) · jūsu zīmols un konkurenti · klikšķiniet, lai atvērtu produktu
+          - paragraph [ref=f2e190]: Šai atlasei datu nav

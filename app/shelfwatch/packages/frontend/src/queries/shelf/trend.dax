@@ -1,0 +1,13 @@
+DEFINE
+  VAR _wk = FILTER(ALL('Week'[Week Start]), 'Week'[Week Start] > @@WEEK@@ - 91 && 'Week'[Week Start] <= @@WEEK@@)
+  VAR _ret = TREATAS(@@RKEYS@@, 'Retailer'[Retailer Key])
+  VAR _cat = TREATAS({@@CAT@@}, 'Product'[Category])
+  VAR _set = TREATAS(@@SET@@, 'Product'[Brand])
+EVALUATE
+  SUMMARIZECOLUMNS(
+    'Week'[Week Start], 'Week'[Week Label], 'Product'[Brand], _wk, _ret, _cat, _set,
+    "Listed", [Listed SKUs], "Promo", [Promo Share %], "CatPromo", [Category Promo Share %],
+    "Ppkg", [Avg Regular Price per kg], "CatPpkg", [Category Avg Regular Price per kg],
+    "OOS", [OOS Rate %], "CatOOS", [Category OOS Rate %], "Disc", [Avg Discount Depth %]
+  )
+ORDER BY 'Week'[Week Start], 'Product'[Brand]

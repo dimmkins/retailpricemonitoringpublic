@@ -1,0 +1,116 @@
+- generic [ref=e5]:
+  - navigation "Main" [ref=e6]:
+    - generic [ref=e19]:
+      - generic [ref=e20]: ShelfWatch
+      - generic [ref=e21]: Baltics
+    - generic [ref=e22]:
+      - generic [ref=e23]: Analyse
+      - button "Overview" [ref=e24]
+      - button "Price" [ref=e30]
+      - button "Promotions" [ref=e34]
+      - button "Assortment" [ref=e39]
+      - button "LV vs LT" [ref=e43]
+      - button "Product detail" [ref=e47]
+    - generic [ref=e58]:
+      - generic [ref=e59]: Intelligence
+      - button "AI insights" [ref=e60]
+    - generic [ref=e64]:
+      - generic [ref=e65]: Coverage
+      - generic [ref=e66]: Rimi, Barbora (LV + LT), IKI LT · weekly e-shop scrape
+  - generic [ref=e67]:
+    - banner [ref=e68]:
+      - generic [ref=e69]:
+        - heading "Weekly Shelf Pulse" [level=1] [ref=e70]
+        - generic [ref=e71]: Your brand vs competitors, this week
+      - group "Filters" [ref=e72]:
+        - generic [ref=e73]:
+          - generic [ref=e74]: Week
+          - combobox "Week" [ref=e75]:
+            - option "Loading…" [selected]
+        - generic [ref=e76]:
+          - generic [ref=e77]: Country
+          - combobox "Country" [ref=e78]:
+            - option "Latvia" [selected]
+            - option "Lithuania"
+        - generic [ref=e79]:
+          - generic [ref=e80]: Category
+          - combobox "Category" [ref=e81]:
+            - option "Chocolate" [selected]
+        - generic [ref=e82]:
+          - generic [ref=e83]: My brand
+          - combobox "My brand" [ref=e84]:
+            - option "LAIMA" [selected]
+        - generic [ref=e85]:
+          - generic [ref=e86]: Competitors
+          - combobox "Add or remove competitor" [ref=e87]:
+            - option "MILKA, PERGALE, KARL FAZER" [selected]
+      - button "Switch to dark mode" [ref=e88]
+    - main [ref=e91]:
+      - generic [ref=e92]:
+        - region "This week in 30 seconds" [ref=e93]:
+          - generic [ref=e94]:
+            - heading "This week in 30 seconds" [level=2] [ref=e95]
+            - generic [ref=e96]: AI summary of the latest scrape for your brand, competitors and category
+            - button "See all insights →" [ref=e98]
+          - paragraph [ref=e99]: No data for this selection
+        - region "Key indicators" [ref=e100]:
+          - region "Listed SKUs · LAIMA" [ref=e102]:
+            - generic [ref=e103]:
+              - heading "Listed SKUs · LAIMA" [level=4] [ref=e106]
+              - group "—. of — in category" [ref=e108]:
+                - generic [ref=e109]:
+                  - generic [ref=e110]: —
+                  - generic [ref=e111]: of — in category
+          - region "Share of assortment" [ref=e114]:
+            - generic [ref=e115]:
+              - heading "Share of assortment" [level=4] [ref=e118]
+              - group "—. your SKUs / category SKUs" [ref=e120]:
+                - generic [ref=e121]:
+                  - generic [ref=e122]: —
+                  - generic [ref=e123]: your SKUs / category SKUs
+          - region "Promo share" [ref=e126]:
+            - generic [ref=e127]:
+              - heading "Promo share" [level=4] [ref=e130]
+              - group "0.0%. ± 0.0 pp vs previous week. Category —" [ref=e132]:
+                - generic [ref=e133]:
+                  - generic [ref=e134]: 0.0%
+                  - generic [ref=e135]:
+                    - generic [ref=e136]: ± 0.0 pp
+                    - generic [ref=e138]: vs previous week
+                  - generic [ref=e139]: Category —
+          - region "Avg discount depth" [ref=e142]:
+            - generic [ref=e143]:
+              - heading "Avg discount depth" [level=4] [ref=e146]
+              - group "—. Category —" [ref=e148]:
+                - generic [ref=e149]:
+                  - generic [ref=e150]: —
+                  - generic [ref=e151]: Category —
+          - region "Price index vs category" [ref=e154]:
+            - generic [ref=e155]:
+              - heading "Price index vs category" [level=4] [ref=e158]
+              - group "—. —/kg vs —/kg" [ref=e160]:
+                - generic [ref=e161]:
+                  - generic [ref=e162]: —
+                  - generic [ref=e163]: —/kg vs —/kg
+          - region "Out-of-stock rate" [ref=e166]:
+            - generic [ref=e167]:
+              - heading "Out-of-stock rate" [level=4] [ref=e170]
+              - group "0.0%. ± 0.0 pp vs previous week. Category —" [ref=e172]:
+                - generic [ref=e173]:
+                  - generic [ref=e174]: 0.0%
+                  - generic [ref=e175]:
+                    - generic [ref=e176]: ± 0.0 pp
+                    - generic [ref=e178]: vs previous week
+                  - generic [ref=e179]: Category —
+        - generic [ref=e181]:
+          - paragraph [ref=e182]: No data for this selection
+          - region "LAIMA across all 5 retailers" [ref=e183]:
+            - generic [ref=e184]:
+              - heading "LAIMA across all 5 retailers" [level=2] [ref=e185]
+              - generic [ref=e186]: All monitored categories · selected week
+            - paragraph [ref=e187]: No data for this selection
+        - region "Biggest moves this week" [ref=e188]:
+          - generic [ref=e189]:
+            - heading "Biggest moves this week" [level=2] [ref=e190]
+            - generic [ref=e191]: Price paid vs previous week (promo start/end or regular price change) · your brand and competitors · click to drill through
+          - paragraph [ref=e192]: No data for this selection

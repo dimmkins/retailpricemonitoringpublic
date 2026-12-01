@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Assortment and availability</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1C5D99}a:hover{color:#12263A}
+</style>
+</helmet>
+<div style="width: 1920px; height: 1080px; display: flex; background: #F4F6F8; font-family: 'Segoe UI', Inter, system-ui, sans-serif; color: #14202B; overflow: hidden">
+<dc-import name="Nav" active="assort" hint-size="232px,1080px"></dc-import>
+<div style="width: 1688px; height: 1080px; display: flex; flex-direction: column">
+<dc-import name="TopBar" heading="Assortment &amp; Availability" sub="Chocolate · Latvia · listings, delistings, out of stock" country="Latvia" retailer="Rimi, Barbora" category="Chocolate" hint-size="1688px,72px"></dc-import>
+<main style="flex: 1; box-sizing: border-box; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+
+<section aria-label="Assortment indicators" style="height: 120px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+<sc-for list="{{kpis}}" as="k" hint-placeholder-count="4">
+<div style="box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 14px 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; color: #5F6B78">{{k.label}}</span>
+<div style="display: flex; align-items: baseline; gap: 10px">
+<span style="font-size: 32px; font-weight: 700; letter-spacing: -0.02em">{{k.value}}</span>
+<span style="{{k.deltaStyle}}">{{k.delta}}</span>
+</div>
+<span style="font-size: 12px; color: #5F6B78">{{k.sub}}</span>
+</div>
+</sc-for>
+</section>
+
+<div style="height: 372px; display: flex; gap: 16px">
+<section aria-label="Listed SKUs by brand" style="width: 600px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Listed SKUs by brand</h2>
+<span style="font-size: 12px; color: #5F6B78">Chocolate · W48 · change vs W47</span>
+</div>
+<div style="display: flex; gap: 14px; font-size: 12px; color: #4A5866">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #12263A"></span>Rimi LV</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #8EA1B5"></span>Barbora LV</span>
+</div>
+<sc-for list="{{listed}}" as="b" hint-placeholder-count="4">
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="{{b.nameStyle}}">{{b.brand}}</span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="{{b.r1}}"></span><span style="font-size: 12px; font-weight: 700">{{b.rimi}}</span><span style="{{b.dStyle}}">{{b.d}}</span></div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="{{b.r2}}"></span><span style="font-size: 12px; font-weight: 700; color: #4A5866">{{b.barb}}</span></div>
+</div>
+</div>
+</sc-for>
+</section>
+
+<section aria-label="Where LAIMA product lines are listed" style="flex: 1; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: baseline; gap: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Where LAIMA product lines are listed</h2>
+<span style="font-size: 12px; color: #5F6B78">SKUs per product line × retailer · all monitored categories · W48</span>
+</div>
+<table style="width: 100%; border-collapse: separate; border-spacing: 4px; font-size: 13px">
+<thead>
+<tr style="color: #5F6B78; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em">
+<th scope="col" style="text-align: left; padding: 6px 8px; font-weight: 600">Product line</th>
+<th scope="col" style="padding: 6px 8px; font-weight: 600">Rimi LV</th>
+<th scope="col" style="padding: 6px 8px; font-weight: 600">Barbora LV</th>
+<th scope="col" style="padding: 6px 8px; font-weight: 600">Rimi LT</th>
+<th scope="col" style="padding: 6px 8px; font-weight: 600">Barbora LT</th>
+<th scope="col" style="padding: 6px 8px; font-weight: 600">IKI LT</th>
+</tr>
+</thead>
+<tbody>
+<sc-for list="{{lines}}" as="l" hint-placeholder-count="6">
+<tr>
+<th scope="row" style="text-align: left; padding: 8px; font-weight: 700">{{l.name}}</th>
+<sc-for list="{{l.cells}}" as="c" hint-placeholder-count="5">
+<td style="{{c.style}}">{{c.t}}</td>
+</sc-for>
+</tr>
+</sc-for>
+</tbody>
+</table>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: #164C7E; background: #E6F0FA; border-radius: 6px; padding: 8px 10px; margin-top: auto">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"></path></svg>
+In Lithuania only the Maigums line is listed (Rimi LT 2, Barbora LT 4). Serenāde and Vāverīte — 17 SKUs each in Latvia — are absent from all three LT retailers.
+</div>
+</section>
+</div>
+
+<div style="flex: 1; display: flex; gap: 16px">
+<section aria-label="New listings" style="width: 400px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">New listings</h2>
+<span style="font-size: 12px; font-weight: 700; color: #164C7E; background: #E6F0FA; border-radius: 10px; padding: 1px 8px">6</span>
+</div>
+<sc-for list="{{news}}" as="n" hint-placeholder-count="6">
+<div style="display: flex; align-items: center; gap: 10px; padding: 4px 0; border-bottom: 1px solid #EEF1F4">
+<span style="width: 32px; height: 32px; flex: none; border-radius: 6px; background: #EEF1F4"></span>
+<div style="display: flex; flex-direction: column; min-width: 0; flex: 1">
+<span style="font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{n.name}}</span>
+<span style="font-size: 11px; color: #5F6B78">{{n.r}}</span>
+</div>
+<span style="font-size: 13px; font-weight: 700">{{n.p}}</span>
+</div>
+</sc-for>
+</section>
+
+<section aria-label="Delistings" style="width: 400px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Delistings</h2>
+<span style="font-size: 12px; font-weight: 700; color: #8A1C12; background: #FDECEA; border-radius: 10px; padding: 1px 8px">5</span>
+</div>
+<sc-for list="{{gone}}" as="n" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 10px; padding: 4px 0; border-bottom: 1px solid #EEF1F4">
+<span style="width: 32px; height: 32px; flex: none; border-radius: 6px; background: #EEF1F4"></span>
+<div style="display: flex; flex-direction: column; min-width: 0; flex: 1">
+<span style="font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{n.name}}</span>
+<span style="font-size: 11px; color: #5F6B78">{{n.r}}</span>
+</div>
+<span style="font-size: 13px; font-weight: 700; color: #5F6B78">{{n.p}}</span>
+</div>
+</sc-for>
+<span style="font-size: 12px; color: #4A5866; margin-top: auto">3 of 5 delistings are PERGALE at Rimi LV.</span>
+</section>
+
+<section aria-label="Out of stock" style="flex: 1; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; gap: 20px">
+<div style="width: 420px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Out-of-stock rate</h2>
+<span style="font-size: 12px; color: #5F6B78">Rimi LV · W36–W48</span>
+</div>
+<div style="display: flex; gap: 14px; font-size: 12px; color: #4A5866">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 3px; background: #E8590C"></span><b style="color: #A63E06">LAIMA</b></span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 0; border-top: 2px dashed #7B8794"></span>Category</span>
+</div>
+<svg width="420" height="220" viewBox="0 0 420 220" role="img" aria-label="Line chart of out-of-stock rate, LAIMA versus category">
+<g font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#5F6B78">
+<line x1="36" y1="16" x2="404" y2="16" stroke="#EEF1F4"></line>
+<line x1="36" y1="96" x2="404" y2="96" stroke="#EEF1F4"></line>
+<line x1="36" y1="176" x2="404" y2="176" stroke="#D5DBE2"></line>
+<text x="28" y="20" text-anchor="end">8%</text>
+<text x="28" y="100" text-anchor="end">4%</text>
+<text x="28" y="180" text-anchor="end">0%</text>
+<text x="36" y="198" text-anchor="middle">W36</text>
+<text x="220" y="198" text-anchor="middle">W42</text>
+<text x="404" y="198" text-anchor="middle" font-weight="700" fill="#14202B">W48</text>
+</g>
+<polyline points="{{oos.cat}}" fill="none" stroke="#7B8794" stroke-width="2" stroke-dasharray="5 4"></polyline>
+<polyline points="{{oos.a}}" fill="none" stroke="#E8590C" stroke-width="3"></polyline>
+<polyline points="{{oos.b}}" fill="none" stroke="#E8590C" stroke-width="3"></polyline>
+</svg>
+</div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<h3 style="margin: 0; font-size: 13px; font-weight: 700">Out of stock now</h3>
+<sc-for list="{{oosList}}" as="o" hint-placeholder-count="6">
+<div style="{{o.row}}">
+<span style="font-size: 13px; font-weight: 600; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{o.name}}</span>
+<span style="font-size: 11px; color: #5F6B78">{{o.r}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+</div>
+
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const dBad = 'font-size: 13px; font-weight: 700; color: #B42318';
+    const dFlat = 'font-size: 13px; font-weight: 700; color: #5F6B78';
+    const kpis = [
+      { label: 'Listed SKUs · LAIMA', value: '88', delta: '± 0', deltaStyle: dFlat, sub: 'Rimi LV 58 · Barbora LV 30' },
+      { label: 'Share of assortment', value: '13.6%', delta: '± 0.0 pp', deltaStyle: dFlat, sub: 'Category: 647 SKUs (+1)' },
+      { label: 'Category movement', value: '6 / 5', delta: '', deltaStyle: dFlat, sub: 'new listings / delistings this week' },
+      { label: 'Out-of-stock rate · LAIMA', value: '1.1%', delta: '▲ 1.1 pp', deltaStyle: dBad, sub: 'Category 2.0% · 1 SKU (Trifele 1kg)' }
+    ];
+
+    const bar = (v, c) => 'display: block; height: 16px; border-radius: 3px; width: ' + (v * 9).toFixed(0) + 'px; background: ' + c;
+    const listed = [
+      { brand: 'LAIMA', rimi: 58, barb: 30, d: '± 0' },
+      { brand: 'MILKA', rimi: 30, barb: 35, d: '± 0' },
+      { brand: 'PERGALE', rimi: 20, barb: 33, d: '−3' },
+      { brand: 'KARL FAZER', rimi: 13, barb: 12, d: '± 0' }
+    ].map((b) => ({
+      ...b,
+      nameStyle: 'width: 96px; font-size: 13px; font-weight: 700; ' + (b.brand === 'LAIMA' ? 'color: #A63E06' : 'color: #14202B'),
+      r1: bar(b.rimi, b.brand === 'LAIMA' ? '#E8590C' : '#12263A'),
+      r2: bar(b.barb, b.brand === 'LAIMA' ? '#F5A06E' : '#8EA1B5'),
+      dStyle: 'font-size: 11px; font-weight: 700; color: ' + (b.d === '−3' ? '#B42318' : '#5F6B78')
+    }));
+
+    const cell = (n) => n
+      ? { t: String(n), style: 'text-align: center; padding: 8px; border-radius: 6px; font-weight: 700; background: ' + (n >= 8 ? '#1F4E79; color: #FFFFFF' : n >= 4 ? '#5B8DB8; color: #FFFFFF' : '#C9DAEA; color: #14202B') }
+      : { t: '—', style: 'text-align: center; padding: 8px; border-radius: 6px; color: #5F6B78; background: #F4F6F8' };
+    const lines = [
+      { name: 'Serenāde', v: [8, 9, 0, 0, 0] },
+      { name: 'Vāverīte', v: [9, 8, 0, 0, 0] },
+      { name: 'Maigums', v: [9, 9, 2, 4, 0] },
+      { name: 'Prozit', v: [2, 2, 0, 0, 0] },
+      { name: 'Rudzupuķe', v: [2, 2, 0, 0, 0] },
+      { name: 'Sarkanā magone', v: [1, 0, 0, 0, 0] }
+    ].map((l) => ({ name: l.name, cells: l.v.map(cell) }));
+
+    const news = [
+      { name: 'Šokolādes batoniņš Trio BOUNTY 85g', r: 'BOUNTY · Barbora LV', p: '€2.69' },
+      { name: 'Glazēts vafeļu batoniņš zemeņu CHUVS 30g', r: 'CHUVS · Barbora LV', p: '€0.35' },
+      { name: 'Glazēts vafeļu batoniņš aveņu CHUVS 30g', r: 'CHUVS · Barbora LV', p: '€0.35' },
+      { name: 'Glazēts vafeļu batoniņš upeņu CHUVS 30g', r: 'CHUVS · Barbora LV', p: '€0.35' },
+      { name: 'Šokolādes batoniņi Snickers 10x50g', r: 'SNICKERS · Rimi LV · promo €5.29', p: '€7.99' },
+      { name: 'Konfektes Mercury plus apelsīnu, ķiršu, citr. kg', r: 'MERCURY PLUS · Rimi LV', p: '€8.49' }
+    ];
+    const gone = [
+      { name: 'Konfektes Pergale Pupa 160g', r: 'PERGALE · Rimi LV', p: '€2.29' },
+      { name: 'Vafeļu konfektes Pergale Fortuna 130g', r: 'PERGALE · Rimi LV', p: '€2.29' },
+      { name: 'Vafeļu konfektes Pergale Ananasiniai 130g', r: 'PERGALE · Rimi LV', p: '€2.29' },
+      { name: 'Marcipāna bumbiņas Zentis ar garšvielām 100g', r: 'ZENTIS · Rimi LV', p: '€1.85' },
+      { name: 'Šokolādes batoniņš ar zemesriekstiem MANIJA 49g', r: 'MANIJA · Barbora LV', p: '€0.69' }
+    ];
+
+    const X0 = 36, DX = 368 / 12, Y0 = 176, K = 20;
+    const pts = (arr, from, to) => arr.slice(from, to).map((v, i) => (X0 + (from + i) * DX).toFixed(1) + ',' + (Y0 - v * K).toFixed(1)).join(' ');
+    const lai = [3.4, 1.7, 1.7, 1.7, 3.4, 5.2, 0, 0, 3.4, 3.4, 0, 0, 1.7];
+    const cat = [4.6, 4.3, 5.1, 5.6, 5.9, 6.1, 4.3, 3.8, 3.7, 5.9, 5.5, 5.3, 2.6];
+    const oos = { a: pts(lai, 0, 6), b: pts(lai, 8, 13), cat: pts(cat, 0, 13) };
+
+    const rowBase = 'display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 6px; ';
+    const oosList = [
+      { name: 'Konfektes Trifele 1kg', r: 'LAIMA · Rimi LV', mine: true },
+      { name: 'Batoniņš Twix Extra šokolādes 75g', r: 'TWIX · Rimi LV' },
+      { name: 'Šokolādes konfektes Kinder Schoko-Bons 200g', r: 'KINDER · Rimi LV' },
+      { name: 'Piena šokol. Pergale laims, Himalaju sāls 85g', r: 'PERGALE · Rimi LV' },
+      { name: 'Šokolādes batoniņš KIT KAT Chunky Peanut Butter 42g', r: 'KIT KAT · Barbora LV' },
+      { name: 'Āboli piena šokolādē SKRĪVERU 100g', r: 'SKRĪVERU · Barbora LV' }
+    ].map((o) => ({ ...o, row: rowBase + (o.mine ? 'background: #FFF4EC; border: 1px solid #F3B48C' : 'background: #F8FAFB; border: 1px solid #EEF1F4') }));
+
+    return { kpis, listed, lines, news, gone, oos, oosList };
+  }
+}
+</script>
+</body>
+</html>

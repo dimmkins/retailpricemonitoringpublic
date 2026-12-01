@@ -1,0 +1,13 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _ret = TREATAS(@@RKEYS@@, 'Retailer'[Retailer Key])
+  VAR _cat = TREATAS({@@CAT@@}, 'Product'[Category])
+EVALUATE
+  SUMMARIZECOLUMNS(
+    'Retailer'[Retailer], 'Retailer'[Retailer Key], 'Product'[Brand], _week, _ret, _cat,
+    "Listed", [Listed SKUs], "ListedPW", [Listed SKUs PW], "Promo", [Promo SKUs], "Disc", [Avg Discount Depth %],
+    "Ppkg", [Avg Regular Price per kg], "CatPpkg", [Category Avg Regular Price per kg],
+    "CatListed", [Category Listed SKUs], "CatPromo", [Category Promo SKUs], "CatDisc", [Category Avg Discount Depth %],
+    "OOS", [OOS SKUs]
+  )
+ORDER BY 'Retailer'[Retailer], [Listed] DESC

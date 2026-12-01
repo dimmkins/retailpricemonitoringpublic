@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Price positioning</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1C5D99}a:hover{color:#12263A}
+</style>
+</helmet>
+<div style="width: 1920px; height: 1080px; display: flex; background: #F4F6F8; font-family: 'Segoe UI', Inter, system-ui, sans-serif; color: #14202B; overflow: hidden">
+<dc-import name="Nav" active="price" hint-size="232px,1080px"></dc-import>
+<div style="width: 1688px; height: 1080px; display: flex; flex-direction: column">
+<dc-import name="TopBar" heading="Price positioning" sub="Chocolate · Latvia · regular shelf prices" country="Latvia" retailer="Rimi, Barbora" category="Chocolate" hint-size="1688px,72px"></dc-import>
+<main style="flex: 1; box-sizing: border-box; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+
+<section aria-label="Price indicators" style="height: 120px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+<sc-for list="{{kpis}}" as="k" hint-placeholder-count="4">
+<div style="box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 14px 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; color: #5F6B78">{{k.label}}</span>
+<div style="display: flex; align-items: baseline; gap: 10px">
+<span style="font-size: 32px; font-weight: 700; letter-spacing: -0.02em">{{k.value}}</span>
+<span style="{{k.deltaStyle}}">{{k.delta}}</span>
+</div>
+<span style="font-size: 12px; color: #5F6B78">{{k.sub}}</span>
+</div>
+</sc-for>
+</section>
+
+<div style="height: 392px; display: flex; gap: 16px">
+<section aria-label="Price ladder" style="width: 1000px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: baseline; gap: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Price ladder</h2>
+<span style="font-size: 12px; color: #5F6B78">Average price per kg by brand · W48 · vertical line = category average</span>
+</div>
+<sc-for list="{{ladder}}" as="row" hint-placeholder-count="2">
+<div style="display: flex; align-items: center; gap: 16px; height: 128px">
+<span style="width: 72px; font-size: 13px; font-weight: 700">{{row.retailer}}</span>
+<div style="position: relative; width: 880px; height: 128px">
+<div style="position: absolute; left: 0; right: 0; top: 63px; height: 2px; background: #E3E7EC"></div>
+<div style="{{row.catLine}}"></div>
+<span style="{{row.catLabel}}">Category {{row.cat}}</span>
+<sc-for list="{{row.dots}}" as="d" hint-placeholder-count="6">
+<div style="{{d.wrap}}">
+<span style="{{d.label}}">{{d.brand}} · {{d.v}}</span>
+<span style="{{d.dot}}"></span>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-for>
+<div style="display: flex; gap: 16px; padding-left: 88px">
+<div style="position: relative; width: 880px; height: 16px; font-size: 11px; color: #5F6B78">
+<sc-for list="{{axis}}" as="a" hint-placeholder-count="8">
+<span style="{{a.style}}">{{a.t}}</span>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section aria-label="Price index by brand" style="width: 624px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Price index vs category</h2>
+<span style="font-size: 12px; color: #5F6B78">Brand €/kg ÷ category €/kg × 100 · W48</span>
+</div>
+<div style="display: flex; gap: 16px; font-size: 12px; color: #4A5866">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #12263A"></span>Rimi LV</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #8EA1B5"></span>Barbora LV</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{index}}" as="b" hint-placeholder-count="4">
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="{{b.nameStyle}}">{{b.brand}}</span>
+<div style="position: relative; width: 380px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 8px"><div style="{{b.r1}}"></div><span style="font-size: 12px; font-weight: 700">{{b.rimi}}</span></div>
+<div style="display: flex; align-items: center; gap: 8px"><div style="{{b.r2}}"></div><span style="font-size: 12px; font-weight: 700; color: #4A5866">{{b.barb}}</span></div>
+<div style="position: absolute; left: 253px; top: -4px; bottom: -4px; width: 0; border-left: 2px dashed #7B8794"></div>
+</div>
+</div>
+</sc-for>
+</div>
+<span style="font-size: 11px; color: #5F6B78; line-height: 1.4; margin-top: auto">Dashed line = 100. Barbora publishes unit price at the current (promo) price — MILKA's 76 reflects its −25% promotion.</span>
+</section>
+</div>
+
+<div style="flex: 1; display: flex; gap: 16px">
+<section aria-label="Price per kg trend" style="width: 760px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: baseline; gap: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Regular price per kg</h2>
+<span style="font-size: 12px; color: #5F6B78">Rimi LV · W36–W48</span>
+</div>
+<div style="display: flex; gap: 14px; font-size: 12px; color: #4A5866">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 3px; background: #E8590C"></span><b style="color: #A63E06">LAIMA</b></span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 3px; background: #1F4E79"></span>MILKA</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 3px; background: #5B8DB8"></span>PERGALE</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 3px; background: #9DB4CC"></span>KARL FAZER</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 0; border-top: 2px dashed #7B8794"></span>Category</span>
+</div>
+<svg width="718" height="300" viewBox="0 0 718 300" role="img" aria-label="Line chart of regular price per kg by brand at Rimi LV">
+<g font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#5F6B78">
+<line x1="44" y1="16" x2="680" y2="16" stroke="#EEF1F4"></line>
+<line x1="44" y1="76" x2="680" y2="76" stroke="#EEF1F4"></line>
+<line x1="44" y1="136" x2="680" y2="136" stroke="#EEF1F4"></line>
+<line x1="44" y1="196" x2="680" y2="196" stroke="#EEF1F4"></line>
+<line x1="44" y1="256" x2="680" y2="256" stroke="#D5DBE2"></line>
+<text x="36" y="20" text-anchor="end">€40</text>
+<text x="36" y="80" text-anchor="end">€35</text>
+<text x="36" y="140" text-anchor="end">€30</text>
+<text x="36" y="200" text-anchor="end">€25</text>
+<text x="36" y="260" text-anchor="end">€20</text>
+<text x="44" y="278" text-anchor="middle">W36</text>
+<text x="203" y="278" text-anchor="middle">W39</text>
+<text x="362" y="278" text-anchor="middle">W42</text>
+<text x="521" y="278" text-anchor="middle">W45</text>
+<text x="680" y="278" text-anchor="middle" font-weight="700" fill="#14202B">W48</text>
+</g>
+<polyline points="{{t.cat}}" fill="none" stroke="#7B8794" stroke-width="2" stroke-dasharray="5 4"></polyline>
+<polyline points="{{t.fazA}}" fill="none" stroke="#9DB4CC" stroke-width="2"></polyline>
+<polyline points="{{t.fazB}}" fill="none" stroke="#9DB4CC" stroke-width="2"></polyline>
+<polyline points="{{t.milA}}" fill="none" stroke="#1F4E79" stroke-width="2.5"></polyline>
+<polyline points="{{t.milB}}" fill="none" stroke="#1F4E79" stroke-width="2.5"></polyline>
+<polyline points="{{t.laiA}}" fill="none" stroke="#E8590C" stroke-width="3.5"></polyline>
+<polyline points="{{t.laiB}}" fill="none" stroke="#E8590C" stroke-width="3.5"></polyline>
+<text x="686" y="164" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="700" fill="#A63E06">27.33</text>
+<text x="686" y="80" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="700" fill="#4A5866">35.00</text>
+<text x="686" y="178" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="700" fill="#1F4E79">26.89</text>
+<text x="686" y="193" font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#4A5866">25.73</text>
+</svg>
+<span style="font-size: 11px; color: #5F6B78">PERGALE (17.6–19.8 €/kg) sits below the axis range. Brand field missing in source for W42–43.</span>
+</section>
+
+<section aria-label="Price changes this week" style="flex: 1; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E7EC; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: baseline; gap: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700">Regular price changes this week</h2>
+<span style="font-size: 12px; color: #5F6B78">Rimi LV · W47 → W48 · Barbora LV had none</span>
+</div>
+<table style="width: 100%; border-collapse: collapse; font-size: 13px">
+<thead>
+<tr style="color: #5F6B78; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em">
+<th scope="col" style="text-align: left; padding: 7px 6px; font-weight: 600; border-bottom: 1px solid #E3E7EC">Product</th>
+<th scope="col" style="text-align: right; padding: 7px 6px; font-weight: 600; border-bottom: 1px solid #E3E7EC">W47</th>
+<th scope="col" style="text-align: right; padding: 7px 6px; font-weight: 600; border-bottom: 1px solid #E3E7EC">W48</th>
+<th scope="col" style="text-align: right; padding: 7px 6px; font-weight: 600; border-bottom: 1px solid #E3E7EC">Change</th>
+<th scope="col" style="text-align: left; padding: 7px 6px; font-weight: 600; border-bottom: 1px solid #E3E7EC">Promo now</th>
+</tr>
+</thead>
+<tbody>
+<sc-for list="{{changes}}" as="c" hint-placeholder-count="9">
+<tr style="{{c.row}}">
+<td style="padding: 7px 6px; border-bottom: 1px solid #EEF1F4"><a href="Product.dc.html" style="color: #14202B; text-decoration: none"><b>{{c.brand}}</b> · {{c.name}}</a></td>
+<td style="padding: 7px 6px; border-bottom: 1px solid #EEF1F4; text-align: right; color: #5F6B78">{{c.from}}</td>
+<td style="padding: 7px 6px; border-bottom: 1px solid #EEF1F4; text-align: right; font-weight: 700">{{c.to}}</td>
+<td style="padding: 7px 6px; border-bottom: 1px solid #EEF1F4; text-align: right"><span style="{{c.chip}}">{{c.pct}}</span></td>
+<td style="padding: 7px 6px; border-bottom: 1px solid #EEF1F4; font-size: 12px; color: #4A5866">{{c.promo}}</td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: #7A3E00; background: #FFF1DC; border-radius: 6px; padding: 6px 10px; margin-top: auto">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"></path><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg>
+4 products raised the regular price and launched a promotion in the same week. 1 change (Trifele 1kg) flagged for review: unit change suspected.
+</div>
+</section>
+</div>
+
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const dGood = 'font-size: 13px; font-weight: 700; color: #1E6B34';
+    const dFlat = 'font-size: 13px; font-weight: 700; color: #5F6B78';
+    const kpis = [
+      { label: 'Price index vs category', value: '107', delta: '▼ 1.0', deltaStyle: dGood, sub: 'LAIMA · Rimi LV + Barbora LV · €/kg' },
+      { label: 'LAIMA avg price per kg', value: '€25.84', delta: '▼ €0.03', deltaStyle: dFlat, sub: 'Category €24.10' },
+      { label: 'Gap vs MILKA (Rimi LV)', value: '+1.6%', delta: '', deltaStyle: dFlat, sub: '27.33 vs 26.89 €/kg' },
+      { label: 'Regular price changes', value: '10', delta: '4 ▲ · 6 ▼', deltaStyle: dFlat, sub: 'Rimi LV · Barbora LV: none' }
+    ];
+
+    const W = 880, MIN = 10, MAX = 45;
+    const px = (v) => (v - MIN) / (MAX - MIN) * W;
+    const mk = (retailer, cat, list) => ({
+      retailer, cat: cat.toFixed(2),
+      catLine: 'position: absolute; top: 18px; height: 92px; width: 0; border-left: 2px dashed #7B8794; left: ' + px(cat).toFixed(0) + 'px',
+      catLabel: 'position: absolute; top: 112px; font-size: 11px; color: #4A5866; white-space: nowrap; transform: translateX(-50%); left: ' + px(cat).toFixed(0) + 'px',
+      dots: list.map((d, i) => {
+        const mine = d.b === 'LAIMA';
+        const above = d.pos === 'up';
+        return {
+          brand: d.b, v: d.v.toFixed(2),
+          wrap: 'position: absolute; top: ' + (above ? 64 - (mine ? 9 : 6) - 4 - 15 : 64 - (mine ? 9 : 6)) + 'px; left: ' + px(d.v).toFixed(0) + 'px; transform: translateX(-50%); display: flex; flex-direction: ' + (above ? 'column' : 'column-reverse') + '; align-items: center; gap: 4px',
+          label: 'font-size: 11px; white-space: nowrap; font-weight: ' + (mine ? '700; color: #A63E06' : '600; color: #4A5866'),
+          dot: 'display: block; border-radius: 50%; ' + (mine ? 'width: 18px; height: 18px; background: #E8590C; box-shadow: 0 0 0 3px #FFE3D1' : 'width: 12px; height: 12px; background: ' + d.c)
+        };
+      })
+    });
+    const ladder = [
+      mk('Rimi LV', 25.73, [
+        { b: 'ROSHEN', v: 14.85, c: '#B7C1CC', pos: 'up' }, { b: 'PERGALE', v: 17.99, c: '#5B8DB8', pos: 'dn' },
+        { b: 'RIMI', v: 20.87, c: '#B7C1CC', pos: 'up' }, { b: 'MILKA', v: 26.89, c: '#1F4E79', pos: 'dn' },
+        { b: 'LAIMA', v: 27.33, c: '#E8590C', pos: 'up' }, { b: 'KARL FAZER', v: 35.00, c: '#9DB4CC', pos: 'up' },
+        { b: 'KINDER', v: 42.69, c: '#B7C1CC', pos: 'dn' }
+      ]),
+      mk('Barbora LV', 21.81, [
+        { b: 'ROSHEN', v: 15.14, c: '#B7C1CC', pos: 'up' }, { b: 'MILKA', v: 16.60, c: '#1F4E79', pos: 'dn' },
+        { b: 'PERGALE', v: 22.63, c: '#5B8DB8', pos: 'dn' }, { b: 'LAIMA', v: 22.96, c: '#E8590C', pos: 'up' },
+        { b: 'KARL FAZER', v: 24.05, c: '#9DB4CC', pos: 'dn' }, { b: 'KINDER', v: 26.27, c: '#B7C1CC', pos: 'up' }
+      ])
+    ];
+    const axis = [10, 15, 20, 25, 30, 35, 40, 45].map((t) => ({ t: '€' + t, style: 'position: absolute; transform: translateX(-50%); left: ' + px(t).toFixed(0) + 'px' }));
+
+    const bw = (v) => (v * 2.53).toFixed(0);
+    const index = [
+      { brand: 'LAIMA', rimi: 106, barb: 105 }, { brand: 'MILKA', rimi: 105, barb: 76 },
+      { brand: 'PERGALE', rimi: 70, barb: 104 }, { brand: 'KARL FAZER', rimi: 136, barb: 110 }
+    ].map((b) => ({
+      ...b,
+      nameStyle: 'width: 96px; font-size: 13px; font-weight: 700; ' + (b.brand === 'LAIMA' ? 'color: #A63E06' : 'color: #14202B'),
+      r1: 'height: 14px; border-radius: 3px; width: ' + bw(b.rimi) + 'px; background: ' + (b.brand === 'LAIMA' ? '#E8590C' : '#12263A'),
+      r2: 'height: 14px; border-radius: 3px; width: ' + bw(b.barb) + 'px; background: ' + (b.brand === 'LAIMA' ? '#F5A06E' : '#8EA1B5')
+    }));
+
+    const X0 = 44, DX = 636 / 12, Y0 = 256, YMIN = 20, K = 12;
+    const pts = (arr, from, to) => arr.slice(from, to).map((v, i) => (X0 + (from + i) * DX).toFixed(1) + ',' + (Y0 - (v - YMIN) * K).toFixed(1)).join(' ');
+    const lai = [28.02, 28.07, 28.34, 28.34, 28.29, 27.85, 0, 0, 27.56, 27.11, 27.24, 27.38, 27.33];
+    const mil = [26.48, 26.57, 26.57, 26.51, 26.72, 26.03, 0, 0, 25.90, 24.88, 28.07, 27.91, 26.89];
+    const faz = [36.14, 34.55, 36.14, 36.14, 36.14, 36.00, 0, 0, 36.14, 35.84, 34.62, 35.00, 35.00];
+    const cat = [25.00, 24.83, 25.17, 25.25, 24.99, 24.71, 24.66, 24.94, 24.84, 25.04, 25.49, 25.55, 25.73];
+    const t = {
+      laiA: pts(lai, 0, 6), laiB: pts(lai, 8, 13), milA: pts(mil, 0, 6), milB: pts(mil, 8, 13),
+      fazA: pts(faz, 0, 6), fazB: pts(faz, 8, 13), cat: pts(cat, 0, 13)
+    };
+
+    const up = 'font-size: 12px; font-weight: 700; border-radius: 4px; padding: 2px 6px; background: #FDECEA; color: #8A1C12';
+    const dn = 'font-size: 12px; font-weight: 700; border-radius: 4px; padding: 2px 6px; background: #E6F0FA; color: #164C7E';
+    const changes = [
+      { brand: 'LAIMA', name: 'Laima asorti 470g', from: '€14.99', to: '€13.59', pct: '−9.3%', promo: '—', mine: true },
+      { brand: 'POESIA', name: 'Tumšā šokolāde 100g', from: '€1.19', to: '€1.09', pct: '−8.4%', promo: '—' },
+      { brand: 'POESIA', name: 'Piena šokolāde 100g', from: '€1.09', to: '€0.99', pct: '−9.2%', promo: '—' },
+      { brand: 'RIMI', name: 'Cepumi ar šokolādes gabaliņiem 150g', from: '€1.99', to: '€1.85', pct: '−7.0%', promo: '—' },
+      { brand: 'RIMI SMART', name: 'Prjaņiki ar šokolādes garšu 200g', from: '€0.74', to: '€0.69', pct: '−6.8%', promo: '—' },
+      { brand: 'SELGA', name: 'Piparkūku bumbiņas piena šokolādē 150g', from: '€2.79', to: '€3.49', pct: '+25.1%', promo: '⚑ €2.45 same week' },
+      { brand: 'SELGA', name: 'Piparkūku bumbiņas baltajā šokolādē 150g', from: '€2.79', to: '€3.49', pct: '+25.1%', promo: '⚑ €2.45 same week' },
+      { brand: 'LATVIJAS MAIZNIEKS', name: 'Šokolādes kūka Vīnes 1,1kg', from: '€9.99', to: '€11.59', pct: '+16.0%', promo: '⚑ €9.99 same week' },
+      { brand: 'TORTĪNE', name: 'Šokolādes torte Dubaijas stilā 510g', from: '€10.99', to: '€14.29', pct: '+30.0%', promo: '⚑ €10.99 same week' }
+    ].map((c) => ({ ...c, chip: c.pct.charAt(0) === '+' ? up : dn, row: c.mine ? 'background: #FFF4EC' : '' }));
+
+    return { kpis, ladder, axis, index, t, changes };
+  }
+}
+</script>
+</body>
+</html>

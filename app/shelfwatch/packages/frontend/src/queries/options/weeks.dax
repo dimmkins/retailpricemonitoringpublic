@@ -1,0 +1,3 @@
+EVALUATE
+  SUMMARIZECOLUMNS('Week'[Week Start], 'Week'[Week Label])
+ORDER BY 'Week'[Week Start] DESC

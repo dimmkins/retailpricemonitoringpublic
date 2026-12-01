@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ShelfWatch top bar</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1C5D99}a:hover{color:#12263A}
+</style>
+</helmet>
+<header style="width: 1688px; height: 72px; box-sizing: border-box; background: #FFFFFF; border-bottom: 1px solid #E3E7EC; font-family: 'Segoe UI', Inter, system-ui, sans-serif; color: #14202B; display: flex; align-items: center; gap: 16px; padding: 0 24px">
+<div style="display: flex; flex-direction: column; min-width: 236px">
+<h1 style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.01em">{{heading}}</h1>
+<span style="font-size: 12px; color: #5F6B78">{{sub}}</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 8px; flex: 1">
+<button type="button" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center; height: 44px; padding: 0 12px; border: 1px solid #D5DBE2; border-radius: 8px; background: #FFFFFF; font-family: inherit; cursor: pointer; min-width: 132px">
+<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5F6B78">Week</span>
+<span style="font-size: 13px; font-weight: 600; color: #14202B">W48 · 26 Nov 2026 ▾</span>
+</button>
+<button type="button" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center; height: 44px; padding: 0 12px; border: 1px solid #D5DBE2; border-radius: 8px; background: #FFFFFF; font-family: inherit; cursor: pointer; min-width: 96px">
+<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5F6B78">Country</span>
+<span style="font-size: 13px; font-weight: 600; color: #14202B">{{country}} ▾</span>
+</button>
+<button type="button" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center; height: 44px; padding: 0 12px; border: 1px solid #D5DBE2; border-radius: 8px; background: #FFFFFF; font-family: inherit; cursor: pointer; min-width: 150px">
+<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5F6B78">Retailer</span>
+<span style="font-size: 13px; font-weight: 600; color: #14202B">{{retailer}} ▾</span>
+</button>
+<button type="button" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center; height: 44px; padding: 0 12px; border: 1px solid #D5DBE2; border-radius: 8px; background: #FFFFFF; font-family: inherit; cursor: pointer; min-width: 150px">
+<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5F6B78">Category</span>
+<span style="font-size: 13px; font-weight: 600; color: #14202B">{{category}} ▾</span>
+</button>
+<button type="button" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center; height: 44px; padding: 0 12px; border: 1px solid #F3B48C; border-radius: 8px; background: #FFF4EC; font-family: inherit; cursor: pointer; min-width: 110px">
+<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #A63E06">My brand</span>
+<span style="font-size: 13px; font-weight: 700; color: #A63E06">LAIMA ▾</span>
+</button>
+<button type="button" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center; height: 44px; padding: 0 12px; border: 1px solid #D5DBE2; border-radius: 8px; background: #FFFFFF; font-family: inherit; cursor: pointer; min-width: 196px">
+<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5F6B78">Competitor set</span>
+<span style="font-size: 13px; font-weight: 600; color: #14202B">Milka, Pergale, Karl Fazer ▾</span>
+</button>
+</div>
+
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="display: flex; flex-direction: column; align-items: flex-end">
+<span style="font-size: 11px; color: #5F6B78">Last update</span>
+<span style="font-size: 12px; font-weight: 600; color: #14202B">26 Nov 2026 22:03</span>
+</div>
+<div style="width: 88px; height: 36px; border: 1px dashed #B7C1CC; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #5F6B78">Client logo</div>
+<button type="button" style="display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: #12263A; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"></path></svg>Ask AI</button>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"heading":{"editor":"text","default":"Weekly Shelf Pulse"},"sub":{"editor":"text","default":"Chocolate · Latvia"},"country":{"editor":"text","default":"Latvia"},"retailer":{"editor":"text","default":"Rimi, Barbora"},"category":{"editor":"text","default":"Chocolate"},"$preview":{"width":1688,"height":72}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      heading: this.props.heading ?? 'Weekly Shelf Pulse',
+      sub: this.props.sub ?? 'Chocolate · Latvia',
+      country: this.props.country ?? 'Latvia',
+      retailer: this.props.retailer ?? 'Rimi, Barbora',
+      category: this.props.category ?? 'Chocolate'
+    };
+  }
+}
+</script>
+</body>
+</html>

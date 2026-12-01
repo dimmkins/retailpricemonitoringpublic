@@ -1,0 +1,5 @@
+expression 'DirectLake - RetailPriceLH' =
+			let
+				Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/973cf956-bde2-4558-a6ce-d87e89f17c5e/aa1781d4-7888-47fd-827a-130f1b8236d9", [HierarchicalNavigation=true])
+			in
+				Source

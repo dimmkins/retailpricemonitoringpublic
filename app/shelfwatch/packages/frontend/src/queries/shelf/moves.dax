@@ -1,0 +1,13 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _ret = TREATAS(@@RKEYS@@, 'Retailer'[Retailer Key])
+  VAR _cat = TREATAS({@@CAT@@}, 'Product'[Category])
+  VAR _set = TREATAS(@@SET@@, 'Product'[Brand])
+  VAR _rows =
+    SUMMARIZECOLUMNS(
+      'Product'[Product SK], 'Product'[Product], 'Product'[Brand], 'Retailer'[Retailer], _week, _ret, _cat, _set,
+      "Prev", [Previous Effective Price], "Now", [Effective Price Now], "Reg", [Regular Price Change],
+      "Start", [Promo Starts], "End", [Promo Ends]
+    )
+EVALUATE
+  TOPN(10, FILTER(_rows, NOT ISBLANK([Prev]) && [Prev] > 0 && [Now] <> [Prev]), ABS(DIVIDE([Now], [Prev]) - 1), DESC)

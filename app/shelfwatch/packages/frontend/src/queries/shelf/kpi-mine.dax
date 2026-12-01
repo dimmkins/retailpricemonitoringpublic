@@ -1,0 +1,19 @@
+DEFINE
+  VAR _week = TREATAS({@@WEEK@@}, 'Week'[Week Start])
+  VAR _ret = TREATAS(@@RKEYS@@, 'Retailer'[Retailer Key])
+  VAR _cat = TREATAS({@@CAT@@}, 'Product'[Category])
+  VAR _mine = TREATAS({@@MINE@@}, 'Product'[Brand])
+EVALUATE
+  CALCULATETABLE(
+    ROW(
+      "Listed", [Listed SKUs], "ListedPW", [Listed SKUs PW],
+      "Share", [Share of Assortment %], "SharePW", [Share of Assortment % PW], "CatListed", [Category Listed SKUs],
+      "Promo", [Promo Share %], "PromoPW", [Promo Share % PW], "CatPromo", [Category Promo Share %],
+      "SoV", [Promo Share of Voice %], "SoVPW", [Promo Share of Voice % PW], "CatPromoSKUs", [Category Promo SKUs],
+      "Disc", [Avg Discount Depth %], "DiscPW", [Avg Discount Depth % PW], "CatDisc", [Category Avg Discount Depth %],
+      "Idx", [Price Index vs Category], "IdxPW", [Price Index vs Category PW],
+      "Ppkg", [Avg Regular Price per kg], "CatPpkg", [Category Avg Regular Price per kg],
+      "OOS", [OOS Rate %], "OOSPW", [OOS Rate % PW], "CatOOS", [Category OOS Rate %], "OOSSKUs", [OOS SKUs]
+    ),
+    _week, _ret, _cat, _mine
+  )

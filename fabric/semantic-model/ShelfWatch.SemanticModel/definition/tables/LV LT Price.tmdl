@@ -1,0 +1,112 @@
+/// Rimi products sold in both Latvia and Lithuania (same Rimi product id), per week. Related to Product through the Latvian product.
+table 'LV LT Price'
+
+	/// Rimi products listed in both countries.
+	measure 'Shared SKUs' = COUNTROWS ( 'LV LT Price' )
+		formatString: #,##0
+		displayFolder: Cross-market
+
+	/// Average of (LV regular price ÷ LT regular price − 1).
+	measure 'Avg LV Price Gap %' = AVERAGE ( 'LV LT Price'[Gap Pct] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Cross-market
+
+	/// Shared products more expensive in Latvia.
+	measure 'LV Dearer SKUs' = CALCULATE ( COUNTROWS ( 'LV LT Price' ), 'LV LT Price'[Gap Flag] = "LV dearer" )
+		formatString: #,##0
+		displayFolder: Cross-market
+
+	/// Shared products more expensive in Lithuania.
+	measure 'LT Dearer SKUs' = CALCULATE ( COUNTROWS ( 'LV LT Price' ), 'LV LT Price'[Gap Flag] = "LT dearer" )
+		formatString: #,##0
+		displayFolder: Cross-market
+
+	/// Shared products with the same price (±0.5%).
+	measure 'Same Price SKUs' = CALCULATE ( COUNTROWS ( 'LV LT Price' ), 'LV LT Price'[Gap Flag] = "Same price" )
+		formatString: #,##0
+		displayFolder: Cross-market
+
+	/// Share of shared products on promotion in Latvia.
+	measure 'LV Promo Share %' = DIVIDE ( CALCULATE ( COUNTROWS ( 'LV LT Price' ), 'LV LT Price'[LV Is Promo] = TRUE () ), [Shared SKUs] )
+		formatString: 0.0%
+		displayFolder: Cross-market
+
+	/// Share of shared products on promotion in Lithuania.
+	measure 'LT Promo Share %' = DIVIDE ( CALCULATE ( COUNTROWS ( 'LV LT Price' ), 'LV LT Price'[LT Is Promo] = TRUE () ), [Shared SKUs] )
+		formatString: 0.0%
+		displayFolder: Cross-market
+
+	/// Latvian regular price (product grain).
+	measure 'LV Price' = MAX ( 'LV LT Price'[LV Regular Price] )
+		formatString: €#,##0.00
+		displayFolder: Cross-market
+
+	/// Lithuanian regular price (product grain).
+	measure 'LT Price' = MAX ( 'LV LT Price'[LT Regular Price] )
+		formatString: €#,##0.00
+		displayFolder: Cross-market
+
+	column 'Product SK LV'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_sk_lv
+
+	column 'Product SK LT'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_sk_lt
+
+	column 'Week Start'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: week_start
+
+	column 'LV Regular Price'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: lv_shelf_price
+
+	column 'LT Regular Price'
+		dataType: decimal
+		isHidden
+		formatString: €#,##0.00
+		summarizeBy: none
+		sourceColumn: lt_shelf_price
+
+	column 'LV Is Promo'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: lv_is_promo
+
+	column 'LT Is Promo'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: lt_is_promo
+
+	column 'Gap Pct'
+		dataType: decimal
+		isHidden
+		formatString: +0.0%;-0.0%;0.0%
+		summarizeBy: none
+		sourceColumn: gap_pct
+
+	/// LV dearer, LT dearer or Same price.
+	column 'Gap Flag'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: gap_flag
+
+	partition 'LV LT Price' = entity
+		mode: directLake
+		source
+			entityName: fact_lvlt
+			schemaName: sw
+			expressionSource: 'DirectLake - RetailPriceLH'

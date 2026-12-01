@@ -1,0 +1,607 @@
+- generic [ref=f2e3]:
+  - navigation "Galvenā navigācija" [ref=f2e4]:
+    - generic [ref=f2e17]:
+      - generic [ref=f2e18]: ShelfWatch
+      - generic [ref=f2e19]: Baltics
+    - generic [ref=f2e20]:
+      - generic [ref=f2e21]: Analīze
+      - button "Pārskats" [ref=f2e22]
+      - button "Cenas" [ref=f2e28]
+      - button "Akcijas" [active] [ref=f2e32]
+      - button "Sortiments" [ref=f2e37]
+      - button "LV pret LT" [ref=f2e41]
+      - button "Produkta detaļas" [ref=f2e45]
+    - generic [ref=f2e56]:
+      - generic [ref=f2e57]: Intelekts
+      - button "AI secinājumi" [ref=f2e58]
+    - generic [ref=f2e62]:
+      - generic [ref=f2e63]: Pārklājums
+      - generic [ref=f2e64]: Rimi, Barbora (LV + LT), IKI LT · e-veikalu nolasīšana katru nedēļu
+  - generic [ref=f2e65]:
+    - banner [ref=f2e66]:
+      - generic [ref=f2e67]:
+        - heading "Akcijas" [level=1] [ref=f2e615]
+        - generic [ref=f2e69]: Kas ir akcijā, cik dziļi un cik bieži
+      - group "Filtri" [ref=f2e70]:
+        - generic [ref=f2e71]:
+          - generic [ref=f2e72]: Nedēļa
+          - combobox "Nedēļa" [ref=f2e73]:
+            - option "2026. g. 48. nedēļa · 2026-11-23" [selected]
+            - option "2026. g. 47. nedēļa · 2026-11-16"
+            - option "2026. g. 46. nedēļa · 2026-11-09"
+            - option "2026. g. 45. nedēļa · 2026-11-02"
+            - option "2026. g. 44. nedēļa · 2026-10-26"
+            - option "2026. g. 43. nedēļa · 2026-10-19"
+            - option "2026. g. 42. nedēļa · 2026-10-12"
+            - option "2026. g. 41. nedēļa · 2026-10-05"
+            - option "2026. g. 40. nedēļa · 2026-09-28"
+            - option "2026. g. 39. nedēļa · 2026-09-21"
+            - option "2026. g. 38. nedēļa · 2026-09-14"
+            - option "2026. g. 37. nedēļa · 2026-09-07"
+            - option "2026. g. 36. nedēļa · 2026-08-31"
+            - option "2026. g. 35. nedēļa · 2026-08-24"
+            - option "2026. g. 34. nedēļa · 2026-08-17"
+            - option "2026. g. 33. nedēļa · 2026-08-10"
+            - option "2026. g. 32. nedēļa · 2026-08-03"
+            - option "2026. g. 31. nedēļa · 2026-07-27"
+            - option "2026. g. 30. nedēļa · 2026-07-20"
+            - option "2026. g. 29. nedēļa · 2026-07-13"
+            - option "2026. g. 28. nedēļa · 2026-07-06"
+            - option "2026. g. 27. nedēļa · 2026-06-29"
+            - option "2026. g. 26. nedēļa · 2026-06-22"
+            - option "2026. g. 25. nedēļa · 2026-06-15"
+            - option "2026. g. 24. nedēļa · 2026-06-08"
+            - option "2026. g. 23. nedēļa · 2026-06-01"
+            - option "2026. g. 22. nedēļa · 2026-05-25"
+            - option "2026. g. 21. nedēļa · 2026-05-18"
+            - option "2026. g. 20. nedēļa · 2026-05-11"
+            - option "2026. g. 19. nedēļa · 2026-05-04"
+            - option "2026. g. 18. nedēļa · 2026-04-27"
+            - option "2026. g. 17. nedēļa · 2026-04-20"
+            - option "2026. g. 16. nedēļa · 2026-04-13"
+            - option "2026. g. 15. nedēļa · 2026-04-06"
+            - option "2026. g. 14. nedēļa · 2026-03-30"
+            - option "2026. g. 13. nedēļa · 2026-03-23"
+            - option "2026. g. 12. nedēļa · 2026-03-16"
+            - option "2026. g. 11. nedēļa · 2026-03-09"
+            - option "2026. g. 10. nedēļa · 2026-03-02"
+            - option "2026. g. 9. nedēļa · 2026-02-23"
+            - option "2026. g. 8. nedēļa · 2026-02-16"
+            - option "2026. g. 7. nedēļa · 2026-02-09"
+            - option "2026. g. 6. nedēļa · 2026-02-02"
+            - option "2026. g. 5. nedēļa · 2026-01-26"
+            - option "2026. g. 4. nedēļa · 2026-01-19"
+            - option "2026. g. 3. nedēļa · 2026-01-12"
+            - option "2026. g. 2. nedēļa · 2026-01-05"
+            - option "2026. g. 1. nedēļa · 2025-12-29"
+            - option "2025. g. 52. nedēļa · 2025-12-22"
+            - option "2025. g. 51. nedēļa · 2025-12-15"
+            - option "2025. g. 50. nedēļa · 2025-12-08"
+            - option "2025. g. 49. nedēļa · 2025-12-01"
+            - option "2025. g. 48. nedēļa · 2025-11-24"
+            - option "2025. g. 47. nedēļa · 2025-11-17"
+            - option "2025. g. 46. nedēļa · 2025-11-10"
+            - option "2025. g. 45. nedēļa · 2025-11-03"
+            - option "2025. g. 44. nedēļa · 2025-10-27"
+            - option "2025. g. 43. nedēļa · 2025-10-20"
+            - option "2025. g. 42. nedēļa · 2025-10-13"
+            - option "2025. g. 41. nedēļa · 2025-10-06"
+            - option "2025. g. 40. nedēļa · 2025-09-29"
+            - option "2025. g. 39. nedēļa · 2025-09-22"
+            - option "2025. g. 38. nedēļa · 2025-09-15"
+            - option "2025. g. 37. nedēļa · 2025-09-08"
+            - option "2025. g. 36. nedēļa · 2025-09-01"
+            - option "2025. g. 35. nedēļa · 2025-08-25"
+            - option "2025. g. 34. nedēļa · 2025-08-18"
+            - option "2025. g. 33. nedēļa · 2025-08-11"
+            - option "2025. g. 32. nedēļa · 2025-08-04"
+            - option "2025. g. 31. nedēļa · 2025-07-28"
+            - option "2025. g. 30. nedēļa · 2025-07-21"
+            - option "2025. g. 29. nedēļa · 2025-07-14"
+            - option "2025. g. 28. nedēļa · 2025-07-07"
+            - option "2025. g. 27. nedēļa · 2025-06-30"
+            - option "2025. g. 26. nedēļa · 2025-06-23"
+            - option "2025. g. 25. nedēļa · 2025-06-16"
+            - option "2025. g. 24. nedēļa · 2025-06-09"
+            - option "2025. g. 23. nedēļa · 2025-06-02"
+            - option "2025. g. 22. nedēļa · 2025-05-26"
+            - option "2025. g. 21. nedēļa · 2025-05-19"
+            - option "2025. g. 19. nedēļa · 2025-05-05"
+        - generic [ref=f2e74]:
+          - generic [ref=f2e75]: Valsts
+          - combobox "Valsts" [ref=f2e76]:
+            - option "Latvija" [selected]
+            - option "Lietuva"
+        - generic [ref=f2e77]:
+          - generic [ref=f2e78]: Kategorija
+          - combobox "Kategorija" [ref=f2e79]:
+            - option "Konfektes un saldumi"
+            - option "Garšvielas un mērces"
+            - option "Cepumi un vafeles"
+            - option "Konservi"
+            - option "Maize un konditoreja"
+            - option "Šokolāde" [selected]
+            - option "Pasaules virtuve"
+            - option "Rieksti un žāvēti augļi"
+            - option "Sulas un dzērieni"
+            - option "Sāļās uzkodas"
+        - generic [ref=f2e80]:
+          - generic [ref=f2e81]: Mans zīmols
+          - combobox "Mans zīmols" [ref=f2e82]:
+            - option "LAIMA" [selected]
+            - option "MILKA"
+            - option "PERGALE"
+            - option "ROSHEN"
+            - option "KARL FAZER"
+            - option "KITKAT"
+            - option "KINDER"
+            - option "SKRIVERU"
+            - option "SCHOGETTEN"
+            - option "SNICKERS"
+            - option "RIMI"
+            - option "GEISHA"
+            - option "RITTER SPORT"
+            - option "TWIX"
+            - option "TUPLA"
+            - option "WELL DONE PREMIUM"
+            - option "LION"
+            - option "PRINCE POLO"
+            - option "MIO&RIO"
+            - option "MILLENNIUM"
+            - option "POESIA"
+            - option "CHUVS"
+            - option "LINDT"
+            - option "TOBLERONE"
+            - option "NESTLE"
+            - option "BLUM BACKERS"
+            - option "TOFFIFEE"
+            - option "MERCURY PLUS"
+            - option "SALLING"
+            - option "3 BIT"
+            - option "BOUNTY"
+            - option "RIMI SMART"
+            - option "MERCI"
+            - option "SELECTION BY RIMI"
+            - option "ALPINELLA"
+            - option "NUTELLA"
+            - option "MARABOU"
+            - option "KALEV"
+            - option "MARS"
+            - option "NUTEGO"
+            - option "RIF"
+            - option "DAIM"
+            - option "APP'LITE"
+            - option "LILVA"
+            - option "CEMOI"
+            - option "GO ON"
+            - option "DIOREL"
+            - option "PURE CHOCOLATE"
+            - option "LOTUS BISCOFF"
+            - option "JACO"
+            - option "KARUNA MIGLE"
+            - option "RIMI GREATLIFE"
+            - option "HEMATOGENAS"
+            - option "CADBURY"
+            - option "DUMLE"
+            - option "RIKOND"
+            - option "ZENTIS"
+            - option "MILKY WAY"
+            - option "MANIJA"
+            - option "JAUNVITA"
+            - option "PAW PATROL"
+        - generic [ref=f2e83]:
+          - generic [ref=f2e84]: Konkurenti
+          - combobox "Pievienot vai noņemt konkurentu" [ref=f2e85]:
+            - option "MILKA, PERGALE, KARL FAZER" [selected]
+            - option "✓ MILKA"
+            - option "✓ PERGALE"
+            - option "ROSHEN"
+            - option "✓ KARL FAZER"
+            - option "KITKAT"
+            - option "KINDER"
+            - option "SKRIVERU"
+            - option "SCHOGETTEN"
+            - option "SNICKERS"
+            - option "RIMI"
+            - option "GEISHA"
+            - option "RITTER SPORT"
+            - option "TWIX"
+            - option "TUPLA"
+            - option "WELL DONE PREMIUM"
+            - option "LION"
+            - option "PRINCE POLO"
+            - option "MIO&RIO"
+            - option "MILLENNIUM"
+            - option "POESIA"
+            - option "CHUVS"
+            - option "LINDT"
+            - option "TOBLERONE"
+            - option "NESTLE"
+            - option "BLUM BACKERS"
+            - option "TOFFIFEE"
+            - option "MERCURY PLUS"
+            - option "SALLING"
+            - option "3 BIT"
+            - option "BOUNTY"
+            - option "RIMI SMART"
+            - option "MERCI"
+            - option "SELECTION BY RIMI"
+            - option "ALPINELLA"
+            - option "NUTELLA"
+            - option "MARABOU"
+            - option "KALEV"
+            - option "MARS"
+            - option "NUTEGO"
+            - option "RIF"
+            - option "DAIM"
+            - option "APP'LITE"
+            - option "LILVA"
+            - option "CEMOI"
+            - option "GO ON"
+            - option "DIOREL"
+            - option "PURE CHOCOLATE"
+            - option "LOTUS BISCOFF"
+            - option "JACO"
+            - option "KARUNA MIGLE"
+            - option "RIMI GREATLIFE"
+            - option "HEMATOGENAS"
+            - option "CADBURY"
+            - option "DUMLE"
+            - option "RIKOND"
+            - option "ZENTIS"
+            - option "MILKY WAY"
+            - option "MANIJA"
+            - option "JAUNVITA"
+            - option "PAW PATROL"
+      - button "Pārslēgt uz tumšo režīmu" [ref=f2e86]
+    - main [ref=f2e89]:
+      - generic [ref=f2e616]:
+        - region "Akciju rādītāji" [ref=f2e617]:
+          - region "Akciju īpatsvars · LAIMA" [ref=f2e619]:
+            - generic [ref=f2e620]:
+              - heading "Akciju īpatsvars · LAIMA" [level=4] [ref=f2e623]
+              - group "28,6 %. ▼ 1,3 pp pret iepriekšējo nedēļu. Kategorijā 21,2 %" [ref=f2e625]:
+                - generic [ref=f2e626]:
+                  - generic [ref=f2e627]: 28,6 %
+                  - generic [ref=f2e628]:
+                    - generic [ref=f2e629]: ▼ 1,3 pp
+                    - generic [ref=f2e631]: pret iepriekšējo nedēļu
+                  - generic [ref=f2e632]: Kategorijā 21,2 %
+          - region "Daļa no kategorijas akcijām" [ref=f2e635]:
+            - generic [ref=f2e636]:
+              - heading "Daļa no kategorijas akcijām" [level=4] [ref=f2e639]
+              - group "19,5 %. ▼ 0,2 pp pret iepriekšējo nedēļu. jūsu SKU no 113 akcijas SKU kategorijā" [ref=f2e641]:
+                - generic [ref=f2e642]:
+                  - generic [ref=f2e643]: 19,5 %
+                  - generic [ref=f2e644]:
+                    - generic [ref=f2e645]: ▼ 0,2 pp
+                    - generic [ref=f2e647]: pret iepriekšējo nedēļu
+                  - generic [ref=f2e648]: jūsu SKU no 113 akcijas SKU kategorijā
+          - region "Vid. atlaides dziļums" [ref=f2e651]:
+            - generic [ref=f2e652]:
+              - heading "Vid. atlaides dziļums" [level=4] [ref=f2e655]
+              - group "30,8 %. ± 0,0 pp pret iepriekšējo nedēļu. Kategorijā 28,7 %" [ref=f2e657]:
+                - generic [ref=f2e658]:
+                  - generic [ref=f2e659]: 30,8 %
+                  - generic [ref=f2e660]:
+                    - generic [ref=f2e661]: ± 0,0 pp
+                    - generic [ref=f2e663]: pret iepriekšējo nedēļu
+                  - generic [ref=f2e664]: Kategorijā 28,7 %
+          - region "Nedēļas ar ≥50 % akcijā" [ref=f2e667]:
+            - generic [ref=f2e668]:
+              - heading "Nedēļas ar ≥50 % akcijā" [level=4] [ref=f2e671]
+              - group "4 / 13. jūsu zīmols · pēdējās 13 nedēļas" [ref=f2e673]:
+                - generic [ref=f2e674]:
+                  - generic [ref=f2e675]: 4 / 13
+                  - generic [ref=f2e676]: jūsu zīmols · pēdējās 13 nedēļas
+        - region "Akciju kalendārs" [ref=f2e678]:
+          - generic [ref=f2e679]:
+            - heading "Akciju kalendārs" [level=2] [ref=f2e680]
+            - generic [ref=f2e681]: "% zīmola SKU akcijā pa nedēļām · Šokolāde"
+            - group "Tīkls" [ref=f2e683]:
+              - button "Visi LV" [pressed] [ref=f2e684]
+              - button "Rimi LV" [ref=f2e685]
+              - button "Barbora LV" [ref=f2e686]
+          - group "Visual" [ref=f2e687]:
+            - generic "Vega visualization" [ref=f2e689]:
+              - img [ref=f2e1051]:
+                - generic [ref=f2e1056]:
+                  - generic [ref=f2e1059]:
+                    - 'generic "week: 36. ned.; series: KARL FAZER; % SKU akcijā: 88%; Zīmols: KARL FAZER; Nedēļa: 36. ned.; Akciju īpatsvars: 88%" [ref=f2e1060]'
+                    - 'generic "week: 36. ned.; series: LAIMA; % SKU akcijā: 59%; Zīmols: LAIMA; Nedēļa: 36. ned.; Akciju īpatsvars: 59%" [ref=f2e1061]'
+                    - 'generic "week: 36. ned.; series: MILKA; % SKU akcijā: 11%; Zīmols: MILKA; Nedēļa: 36. ned.; Akciju īpatsvars: 11%" [ref=f2e1062]'
+                    - 'generic "week: 36. ned.; series: PERGALE; % SKU akcijā: 12%; Zīmols: PERGALE; Nedēļa: 36. ned.; Akciju īpatsvars: 12%" [ref=f2e1063]'
+                    - 'generic "week: 37. ned.; series: KARL FAZER; % SKU akcijā: 52%; Zīmols: KARL FAZER; Nedēļa: 37. ned.; Akciju īpatsvars: 52%" [ref=f2e1064]'
+                    - 'generic "week: 37. ned.; series: LAIMA; % SKU akcijā: 39%; Zīmols: LAIMA; Nedēļa: 37. ned.; Akciju īpatsvars: 39%" [ref=f2e1065]'
+                    - 'generic "week: 37. ned.; series: MILKA; % SKU akcijā: 32%; Zīmols: MILKA; Nedēļa: 37. ned.; Akciju īpatsvars: 32%" [ref=f2e1066]'
+                    - 'generic "week: 37. ned.; series: PERGALE; % SKU akcijā: 14%; Zīmols: PERGALE; Nedēļa: 37. ned.; Akciju īpatsvars: 14%" [ref=f2e1067]'
+                    - 'generic "week: 38. ned.; series: KARL FAZER; % SKU akcijā: 44%; Zīmols: KARL FAZER; Nedēļa: 38. ned.; Akciju īpatsvars: 44%" [ref=f2e1068]'
+                    - 'generic "week: 38. ned.; series: LAIMA; % SKU akcijā: 43%; Zīmols: LAIMA; Nedēļa: 38. ned.; Akciju īpatsvars: 43%" [ref=f2e1069]'
+                    - 'generic "week: 38. ned.; series: MILKA; % SKU akcijā: 57%; Zīmols: MILKA; Nedēļa: 38. ned.; Akciju īpatsvars: 57%" [ref=f2e1070]'
+                    - 'generic "week: 38. ned.; series: PERGALE; % SKU akcijā: 35%; Zīmols: PERGALE; Nedēļa: 38. ned.; Akciju īpatsvars: 35%" [ref=f2e1071]'
+                    - 'generic "week: 39. ned.; series: KARL FAZER; % SKU akcijā: 20%; Zīmols: KARL FAZER; Nedēļa: 39. ned.; Akciju īpatsvars: 20%" [ref=f2e1072]'
+                    - 'generic "week: 39. ned.; series: LAIMA; % SKU akcijā: 22%; Zīmols: LAIMA; Nedēļa: 39. ned.; Akciju īpatsvars: 22%" [ref=f2e1073]'
+                    - 'generic "week: 39. ned.; series: MILKA; % SKU akcijā: 8%; Zīmols: MILKA; Nedēļa: 39. ned.; Akciju īpatsvars: 8%" [ref=f2e1074]'
+                    - 'generic "week: 39. ned.; series: PERGALE; % SKU akcijā: 32%; Zīmols: PERGALE; Nedēļa: 39. ned.; Akciju īpatsvars: 32%" [ref=f2e1075]'
+                    - 'generic "week: 40. ned.; series: KARL FAZER; % SKU akcijā: 20%; Zīmols: KARL FAZER; Nedēļa: 40. ned.; Akciju īpatsvars: 20%" [ref=f2e1076]'
+                    - 'generic "week: 40. ned.; series: LAIMA; % SKU akcijā: 22%; Zīmols: LAIMA; Nedēļa: 40. ned.; Akciju īpatsvars: 22%" [ref=f2e1077]'
+                    - 'generic "week: 40. ned.; series: MILKA; % SKU akcijā: 6%; Zīmols: MILKA; Nedēļa: 40. ned.; Akciju īpatsvars: 6%" [ref=f2e1078]'
+                    - 'generic "week: 40. ned.; series: PERGALE; % SKU akcijā: 33%; Zīmols: PERGALE; Nedēļa: 40. ned.; Akciju īpatsvars: 33%" [ref=f2e1079]'
+                    - 'generic "week: 41. ned.; series: KARL FAZER; % SKU akcijā: 0%; Zīmols: KARL FAZER; Nedēļa: 41. ned.; Akciju īpatsvars: 0%" [ref=f2e1080]'
+                    - 'generic "week: 41. ned.; series: LAIMA; % SKU akcijā: 16%; Zīmols: LAIMA; Nedēļa: 41. ned.; Akciju īpatsvars: 16%" [ref=f2e1081]'
+                    - 'generic "week: 41. ned.; series: MILKA; % SKU akcijā: 20%; Zīmols: MILKA; Nedēļa: 41. ned.; Akciju īpatsvars: 20%" [ref=f2e1082]'
+                    - 'generic "week: 41. ned.; series: PERGALE; % SKU akcijā: 14%; Zīmols: PERGALE; Nedēļa: 41. ned.; Akciju īpatsvars: 14%" [ref=f2e1083]'
+                    - 'generic "week: 42. ned.; series: KARL FAZER; % SKU akcijā: 0%; Zīmols: KARL FAZER; Nedēļa: 42. ned.; Akciju īpatsvars: 0%" [ref=f2e1084]'
+                    - 'generic "week: 42. ned.; series: LAIMA; % SKU akcijā: 16%; Zīmols: LAIMA; Nedēļa: 42. ned.; Akciju īpatsvars: 16%" [ref=f2e1085]'
+                    - 'generic "week: 42. ned.; series: MILKA; % SKU akcijā: 18%; Zīmols: MILKA; Nedēļa: 42. ned.; Akciju īpatsvars: 18%" [ref=f2e1086]'
+                    - 'generic "week: 42. ned.; series: PERGALE; % SKU akcijā: 15%; Zīmols: PERGALE; Nedēļa: 42. ned.; Akciju īpatsvars: 15%" [ref=f2e1087]'
+                    - 'generic "week: 43. ned.; series: KARL FAZER; % SKU akcijā: 83%; Zīmols: KARL FAZER; Nedēļa: 43. ned.; Akciju īpatsvars: 83%" [ref=f2e1088]'
+                    - 'generic "week: 43. ned.; series: LAIMA; % SKU akcijā: 63%; Zīmols: LAIMA; Nedēļa: 43. ned.; Akciju īpatsvars: 63%" [ref=f2e1089]'
+                    - 'generic "week: 43. ned.; series: MILKA; % SKU akcijā: 67%; Zīmols: MILKA; Nedēļa: 43. ned.; Akciju īpatsvars: 67%" [ref=f2e1090]'
+                    - 'generic "week: 43. ned.; series: PERGALE; % SKU akcijā: 44%; Zīmols: PERGALE; Nedēļa: 43. ned.; Akciju īpatsvars: 44%" [ref=f2e1091]'
+                    - 'generic "week: 44. ned.; series: KARL FAZER; % SKU akcijā: 83%; Zīmols: KARL FAZER; Nedēļa: 44. ned.; Akciju īpatsvars: 83%" [ref=f2e1092]'
+                    - 'generic "week: 44. ned.; series: LAIMA; % SKU akcijā: 65%; Zīmols: LAIMA; Nedēļa: 44. ned.; Akciju īpatsvars: 65%" [ref=f2e1093]'
+                    - 'generic "week: 44. ned.; series: MILKA; % SKU akcijā: 70%; Zīmols: MILKA; Nedēļa: 44. ned.; Akciju īpatsvars: 70%" [ref=f2e1094]'
+                    - 'generic "week: 44. ned.; series: PERGALE; % SKU akcijā: 55%; Zīmols: PERGALE; Nedēļa: 44. ned.; Akciju īpatsvars: 55%" [ref=f2e1095]'
+                    - 'generic "week: 45. ned.; series: KARL FAZER; % SKU akcijā: 4%; Zīmols: KARL FAZER; Nedēļa: 45. ned.; Akciju īpatsvars: 4%" [ref=f2e1096]'
+                    - 'generic "week: 45. ned.; series: LAIMA; % SKU akcijā: 27%; Zīmols: LAIMA; Nedēļa: 45. ned.; Akciju īpatsvars: 27%" [ref=f2e1097]'
+                    - 'generic "week: 45. ned.; series: MILKA; % SKU akcijā: 11%; Zīmols: MILKA; Nedēļa: 45. ned.; Akciju īpatsvars: 11%" [ref=f2e1098]'
+                    - 'generic "week: 45. ned.; series: PERGALE; % SKU akcijā: 13%; Zīmols: PERGALE; Nedēļa: 45. ned.; Akciju īpatsvars: 13%" [ref=f2e1099]'
+                    - 'generic "week: 46. ned.; series: KARL FAZER; % SKU akcijā: 4%; Zīmols: KARL FAZER; Nedēļa: 46. ned.; Akciju īpatsvars: 4%" [ref=f2e1100]'
+                    - 'generic "week: 46. ned.; series: LAIMA; % SKU akcijā: 67%; Zīmols: LAIMA; Nedēļa: 46. ned.; Akciju īpatsvars: 67%" [ref=f2e1101]'
+                    - 'generic "week: 46. ned.; series: MILKA; % SKU akcijā: 13%; Zīmols: MILKA; Nedēļa: 46. ned.; Akciju īpatsvars: 13%" [ref=f2e1102]'
+                    - 'generic "week: 46. ned.; series: PERGALE; % SKU akcijā: 16%; Zīmols: PERGALE; Nedēļa: 46. ned.; Akciju īpatsvars: 16%" [ref=f2e1103]'
+                    - 'generic "week: 47. ned.; series: KARL FAZER; % SKU akcijā: 61%; Zīmols: KARL FAZER; Nedēļa: 47. ned.; Akciju īpatsvars: 61%" [ref=f2e1104]'
+                    - 'generic "week: 47. ned.; series: LAIMA; % SKU akcijā: 30%; Zīmols: LAIMA; Nedēļa: 47. ned.; Akciju īpatsvars: 30%" [ref=f2e1105]'
+                    - 'generic "week: 47. ned.; series: MILKA; % SKU akcijā: 32%; Zīmols: MILKA; Nedēļa: 47. ned.; Akciju īpatsvars: 32%" [ref=f2e1106]'
+                    - 'generic "week: 47. ned.; series: PERGALE; % SKU akcijā: 20%; Zīmols: PERGALE; Nedēļa: 47. ned.; Akciju īpatsvars: 20%" [ref=f2e1107]'
+                    - 'generic "week: 48. ned.; series: KARL FAZER; % SKU akcijā: 26%; Zīmols: KARL FAZER; Nedēļa: 48. ned.; Akciju īpatsvars: 26%" [ref=f2e1108]'
+                    - 'generic "week: 48. ned.; series: LAIMA; % SKU akcijā: 29%; Zīmols: LAIMA; Nedēļa: 48. ned.; Akciju īpatsvars: 29%" [ref=f2e1109]'
+                    - 'generic "week: 48. ned.; series: MILKA; % SKU akcijā: 70%; Zīmols: MILKA; Nedēļa: 48. ned.; Akciju īpatsvars: 70%" [ref=f2e1110]'
+                    - 'generic "week: 48. ned.; series: PERGALE; % SKU akcijā: 9%; Zīmols: PERGALE; Nedēļa: 48. ned.; Akciju īpatsvars: 9%" [ref=f2e1111]'
+                    - 'generic "week: 36. ned.; series: Kategorija; % SKU akcijā: 29%; Zīmols: Kategorija; Nedēļa: 36. ned.; Akciju īpatsvars: 29%" [ref=f2e1112]'
+                    - 'generic "week: 37. ned.; series: Kategorija; % SKU akcijā: 28%; Zīmols: Kategorija; Nedēļa: 37. ned.; Akciju īpatsvars: 28%" [ref=f2e1113]'
+                    - 'generic "week: 38. ned.; series: Kategorija; % SKU akcijā: 45%; Zīmols: Kategorija; Nedēļa: 38. ned.; Akciju īpatsvars: 45%" [ref=f2e1114]'
+                    - 'generic "week: 39. ned.; series: Kategorija; % SKU akcijā: 18%; Zīmols: Kategorija; Nedēļa: 39. ned.; Akciju īpatsvars: 18%" [ref=f2e1115]'
+                    - 'generic "week: 40. ned.; series: Kategorija; % SKU akcijā: 20%; Zīmols: Kategorija; Nedēļa: 40. ned.; Akciju īpatsvars: 20%" [ref=f2e1116]'
+                    - 'generic "week: 41. ned.; series: Kategorija; % SKU akcijā: 16%; Zīmols: Kategorija; Nedēļa: 41. ned.; Akciju īpatsvars: 16%" [ref=f2e1117]'
+                    - 'generic "week: 42. ned.; series: Kategorija; % SKU akcijā: 18%; Zīmols: Kategorija; Nedēļa: 42. ned.; Akciju īpatsvars: 18%" [ref=f2e1118]'
+                    - 'generic "week: 43. ned.; series: Kategorija; % SKU akcijā: 38%; Zīmols: Kategorija; Nedēļa: 43. ned.; Akciju īpatsvars: 38%" [ref=f2e1119]'
+                    - 'generic "week: 44. ned.; series: Kategorija; % SKU akcijā: 41%; Zīmols: Kategorija; Nedēļa: 44. ned.; Akciju īpatsvars: 41%" [ref=f2e1120]'
+                    - 'generic "week: 45. ned.; series: Kategorija; % SKU akcijā: 20%; Zīmols: Kategorija; Nedēļa: 45. ned.; Akciju īpatsvars: 20%" [ref=f2e1121]'
+                    - 'generic "week: 46. ned.; series: Kategorija; % SKU akcijā: 29%; Zīmols: Kategorija; Nedēļa: 46. ned.; Akciju īpatsvars: 29%" [ref=f2e1122]'
+                    - 'generic "week: 47. ned.; series: Kategorija; % SKU akcijā: 22%; Zīmols: Kategorija; Nedēļa: 47. ned.; Akciju īpatsvars: 22%" [ref=f2e1123]'
+                    - 'generic "week: 48. ned.; series: Kategorija; % SKU akcijā: 21%; Zīmols: Kategorija; Nedēļa: 48. ned.; Akciju īpatsvars: 21%" [ref=f2e1124]'
+                  - generic:
+                    - 'generic "Nedēļa: 36. ned.; Zīmols: KARL FAZER; Etiķete: 88%"': 88%
+                    - 'generic "Nedēļa: 36. ned.; Zīmols: LAIMA; Etiķete: 59%"': 59%
+                    - 'generic "Nedēļa: 36. ned.; Zīmols: MILKA; Etiķete: 11%"': 11%
+                    - 'generic "Nedēļa: 36. ned.; Zīmols: PERGALE; Etiķete: 12%"': 12%
+                    - 'generic "Nedēļa: 37. ned.; Zīmols: KARL FAZER; Etiķete: 52%"': 52%
+                    - 'generic "Nedēļa: 37. ned.; Zīmols: LAIMA; Etiķete: 39%"': 39%
+                    - 'generic "Nedēļa: 37. ned.; Zīmols: MILKA; Etiķete: 32%"': 32%
+                    - 'generic "Nedēļa: 37. ned.; Zīmols: PERGALE; Etiķete: 14%"': 14%
+                    - 'generic "Nedēļa: 38. ned.; Zīmols: KARL FAZER; Etiķete: 44%"': 44%
+                    - 'generic "Nedēļa: 38. ned.; Zīmols: LAIMA; Etiķete: 43%"': 43%
+                    - 'generic "Nedēļa: 38. ned.; Zīmols: MILKA; Etiķete: 57%"': 57%
+                    - 'generic "Nedēļa: 38. ned.; Zīmols: PERGALE; Etiķete: 35%"': 35%
+                    - 'generic "Nedēļa: 39. ned.; Zīmols: KARL FAZER; Etiķete: 20%"': 20%
+                    - 'generic "Nedēļa: 39. ned.; Zīmols: LAIMA; Etiķete: 22%"': 22%
+                    - 'generic "Nedēļa: 39. ned.; Zīmols: MILKA; Etiķete: 8%"': 8%
+                    - 'generic "Nedēļa: 39. ned.; Zīmols: PERGALE; Etiķete: 32%"': 32%
+                    - 'generic "Nedēļa: 40. ned.; Zīmols: KARL FAZER; Etiķete: 20%"': 20%
+                    - 'generic "Nedēļa: 40. ned.; Zīmols: LAIMA; Etiķete: 22%"': 22%
+                    - 'generic "Nedēļa: 40. ned.; Zīmols: MILKA; Etiķete: 6%"': 6%
+                    - 'generic "Nedēļa: 40. ned.; Zīmols: PERGALE; Etiķete: 33%"': 33%
+                    - 'generic "Nedēļa: 41. ned.; Zīmols: KARL FAZER; Etiķete: 0%"': 0%
+                    - 'generic "Nedēļa: 41. ned.; Zīmols: LAIMA; Etiķete: 16%"': 16%
+                    - 'generic "Nedēļa: 41. ned.; Zīmols: MILKA; Etiķete: 20%"': 20%
+                    - 'generic "Nedēļa: 41. ned.; Zīmols: PERGALE; Etiķete: 14%"': 14%
+                    - 'generic "Nedēļa: 42. ned.; Zīmols: KARL FAZER; Etiķete: 0%"': 0%
+                    - 'generic "Nedēļa: 42. ned.; Zīmols: LAIMA; Etiķete: 16%"': 16%
+                    - 'generic "Nedēļa: 42. ned.; Zīmols: MILKA; Etiķete: 18%"': 18%
+                    - 'generic "Nedēļa: 42. ned.; Zīmols: PERGALE; Etiķete: 15%"': 15%
+                    - 'generic "Nedēļa: 43. ned.; Zīmols: KARL FAZER; Etiķete: 83%"': 83%
+                    - 'generic "Nedēļa: 43. ned.; Zīmols: LAIMA; Etiķete: 63%"': 63%
+                    - 'generic "Nedēļa: 43. ned.; Zīmols: MILKA; Etiķete: 67%"': 67%
+                    - 'generic "Nedēļa: 43. ned.; Zīmols: PERGALE; Etiķete: 44%"': 44%
+                    - 'generic "Nedēļa: 44. ned.; Zīmols: KARL FAZER; Etiķete: 83%"': 83%
+                    - 'generic "Nedēļa: 44. ned.; Zīmols: LAIMA; Etiķete: 65%"': 65%
+                    - 'generic "Nedēļa: 44. ned.; Zīmols: MILKA; Etiķete: 70%"': 70%
+                    - 'generic "Nedēļa: 44. ned.; Zīmols: PERGALE; Etiķete: 55%"': 55%
+                    - 'generic "Nedēļa: 45. ned.; Zīmols: KARL FAZER; Etiķete: 4%"': 4%
+                    - 'generic "Nedēļa: 45. ned.; Zīmols: LAIMA; Etiķete: 27%"': 27%
+                    - 'generic "Nedēļa: 45. ned.; Zīmols: MILKA; Etiķete: 11%"': 11%
+                    - 'generic "Nedēļa: 45. ned.; Zīmols: PERGALE; Etiķete: 13%"': 13%
+                    - 'generic "Nedēļa: 46. ned.; Zīmols: KARL FAZER; Etiķete: 4%"': 4%
+                    - 'generic "Nedēļa: 46. ned.; Zīmols: LAIMA; Etiķete: 67%"': 67%
+                    - 'generic "Nedēļa: 46. ned.; Zīmols: MILKA; Etiķete: 13%"': 13%
+                    - 'generic "Nedēļa: 46. ned.; Zīmols: PERGALE; Etiķete: 16%"': 16%
+                    - 'generic "Nedēļa: 47. ned.; Zīmols: KARL FAZER; Etiķete: 61%"': 61%
+                    - 'generic "Nedēļa: 47. ned.; Zīmols: LAIMA; Etiķete: 30%"': 30%
+                    - 'generic "Nedēļa: 47. ned.; Zīmols: MILKA; Etiķete: 32%"': 32%
+                    - 'generic "Nedēļa: 47. ned.; Zīmols: PERGALE; Etiķete: 20%"': 20%
+                    - 'generic "Nedēļa: 48. ned.; Zīmols: KARL FAZER; Etiķete: 26%"': 26%
+                    - 'generic "Nedēļa: 48. ned.; Zīmols: LAIMA; Etiķete: 29%"': 29%
+                    - 'generic "Nedēļa: 48. ned.; Zīmols: MILKA; Etiķete: 70%"': 70%
+                    - 'generic "Nedēļa: 48. ned.; Zīmols: PERGALE; Etiķete: 9%"': 9%
+                    - 'generic "Nedēļa: 36. ned.; Zīmols: Kategorija; Etiķete: 29%"': 29%
+                    - 'generic "Nedēļa: 37. ned.; Zīmols: Kategorija; Etiķete: 28%"': 28%
+                    - 'generic "Nedēļa: 38. ned.; Zīmols: Kategorija; Etiķete: 45%"': 45%
+                    - 'generic "Nedēļa: 39. ned.; Zīmols: Kategorija; Etiķete: 18%"': 18%
+                    - 'generic "Nedēļa: 40. ned.; Zīmols: Kategorija; Etiķete: 20%"': 20%
+                    - 'generic "Nedēļa: 41. ned.; Zīmols: Kategorija; Etiķete: 16%"': 16%
+                    - 'generic "Nedēļa: 42. ned.; Zīmols: Kategorija; Etiķete: 18%"': 18%
+                    - 'generic "Nedēļa: 43. ned.; Zīmols: Kategorija; Etiķete: 38%"': 38%
+                    - 'generic "Nedēļa: 44. ned.; Zīmols: Kategorija; Etiķete: 41%"': 41%
+                    - 'generic "Nedēļa: 45. ned.; Zīmols: Kategorija; Etiķete: 20%"': 20%
+                    - 'generic "Nedēļa: 46. ned.; Zīmols: Kategorija; Etiķete: 29%"': 29%
+                    - 'generic "Nedēļa: 47. ned.; Zīmols: Kategorija; Etiķete: 22%"': 22%
+                    - 'generic "Nedēļa: 48. ned.; Zīmols: Kategorija; Etiķete: 21%"': 21%
+                  - generic "Gradient legend titled '% SKU akcijā' for fill color with values from 0.0 to 1.0" [ref=f2e1125]:
+                    - generic [ref=f2e1127]:
+                      - generic [ref=f2e1131]:
+                        - generic [ref=f2e1132]: 0%
+                        - generic [ref=f2e1133]: 20%
+                        - generic [ref=f2e1134]: 40%
+                        - generic [ref=f2e1135]: 60%
+                        - generic [ref=f2e1136]: 80%
+                        - generic [ref=f2e1137]: 100%
+                      - generic [ref=f2e1138]: "% SKU akcijā"
+                  - 'generic "X-axis for a discrete scale with 13 values: 36. ned., 37. ned., 38. ned., 39. ned., 40. ned., ending with 48. ned." [ref=f2e1140]':
+                    - generic [ref=f2e1143]:
+                      - generic [ref=f2e1144]: 36. ned.
+                      - generic [ref=f2e1145]: 37. ned.
+                      - generic [ref=f2e1146]: 38. ned.
+                      - generic [ref=f2e1147]: 39. ned.
+                      - generic [ref=f2e1148]: 40. ned.
+                      - generic [ref=f2e1149]: 41. ned.
+                      - generic [ref=f2e1150]: 42. ned.
+                      - generic [ref=f2e1151]: 43. ned.
+                      - generic [ref=f2e1152]: 44. ned.
+                      - generic [ref=f2e1153]: 45. ned.
+                      - generic [ref=f2e1154]: 46. ned.
+                      - generic [ref=f2e1155]: 47. ned.
+                      - generic [ref=f2e1156]: 48. ned.
+                  - 'generic "Y-axis for a discrete scale with 5 values: LAIMA, MILKA, PERGALE, KARL FAZER, Kategorija" [ref=f2e1157]':
+                    - generic [ref=f2e1160]:
+                      - generic [ref=f2e1161]: LAIMA
+                      - generic [ref=f2e1162]: MILKA
+                      - generic [ref=f2e1163]: PERGALE
+                      - generic [ref=f2e1164]: KARL FAZER
+                      - generic [ref=f2e1165]: Kategorija
+        - generic [ref=f2e805]:
+          - region "Akciju veidi Šokolāde · visi tīkli · daļa no akcijas SKU" [ref=f2e807]:
+            - generic [ref=f2e808]:
+              - generic [ref=f2e809]:
+                - generic [ref=f2e810]:
+                  - heading "Akciju veidi" [level=4] [ref=f2e811]
+                  - generic [ref=f2e812]: Šokolāde · visi tīkli · daļa no akcijas SKU
+                - toolbar "Visual actions":
+                  - generic:
+                    - button "Copy"
+                    - generic:
+                      - button "More actions"
+              - group "Visual" [ref=f2e816]:
+                - generic "Vega visualization" [ref=f2e818]:
+                  - img [ref=f2e819]:
+                    - generic [ref=f2e824]:
+                      - generic "X-axis titled 'Daļa no akcijas SKU' for a linear scale with values from 0.0 to 1.0" [ref=f2e828]:
+                        - generic [ref=f2e830]:
+                          - generic:
+                            - generic: 0%
+                            - generic: 20%
+                            - generic: 40%
+                            - generic: 60%
+                            - generic: 80%
+                            - generic: 100%
+                          - generic: Daļa no akcijas SKU
+                      - 'generic "Y-axis for a discrete scale with 5 values: Rimi LV, Barbora LV, Rimi LT, Barbora LT, IKI LT" [ref=f2e831]':
+                        - generic [ref=f2e834]:
+                          - generic [ref=f2e835]: Rimi LV
+                          - generic [ref=f2e836]: Barbora LV
+                          - generic [ref=f2e837]: Rimi LT
+                          - generic [ref=f2e838]: Barbora LT
+                          - generic [ref=f2e839]: IKI LT
+                      - generic [ref=f2e842]:
+                        - generic [ref=f2e849]:
+                          - 'generic "Daļa no akcijas SKU: 94%; retailer: Rimi LV; Akcijas veids: Lojalitātes karte; Tīkls: Rimi LV; SKU akcijā: 67; Daļa: 94%" [ref=f2e850]'
+                          - 'generic "Daļa no akcijas SKU: 3%; retailer: Rimi LV; Akcijas veids: Standarta atlaide; Tīkls: Rimi LV; SKU akcijā: 2; Daļa: 3%" [ref=f2e851]'
+                          - 'generic "Daļa no akcijas SKU: 3%; retailer: Rimi LV; Akcijas veids: Vairāku preču akcija; Tīkls: Rimi LV; SKU akcijā: 2; Daļa: 3%" [ref=f2e852]'
+                        - generic [ref=f2e859]:
+                          - 'generic "Daļa no akcijas SKU: 98%; retailer: Barbora LV; Akcijas veids: Lojalitātes karte; Tīkls: Barbora LV; SKU akcijā: 41; Daļa: 98%" [ref=f2e860]'
+                          - 'generic "Daļa no akcijas SKU: 2%; retailer: Barbora LV; Akcijas veids: Standarta atlaide; Tīkls: Barbora LV; SKU akcijā: 1; Daļa: 2%" [ref=f2e861]'
+                        - generic [ref=f2e868]:
+                          - 'generic "Daļa no akcijas SKU: 88%; retailer: Rimi LT; Akcijas veids: Lojalitātes karte; Tīkls: Rimi LT; SKU akcijā: 30; Daļa: 88%" [ref=f2e869]'
+                          - 'generic "Daļa no akcijas SKU: 12%; retailer: Rimi LT; Akcijas veids: Vairāku preču akcija; Tīkls: Rimi LT; SKU akcijā: 4; Daļa: 12%" [ref=f2e870]'
+                        - generic [ref=f2e877]:
+                          - 'generic "Daļa no akcijas SKU: 52%; retailer: Barbora LT; Akcijas veids: Lojalitātes karte; Tīkls: Barbora LT; SKU akcijā: 17; Daļa: 52%" [ref=f2e878]'
+                          - 'generic "Daļa no akcijas SKU: 48%; retailer: Barbora LT; Akcijas veids: Vairāku preču akcija; Tīkls: Barbora LT; SKU akcijā: 16; Daļa: 48%" [ref=f2e879]'
+                        - generic [ref=f2e886]:
+                          - 'generic "Daļa no akcijas SKU: 85%; retailer: IKI LT; Akcijas veids: Lojalitātes karte; Tīkls: IKI LT; SKU akcijā: 41; Daļa: 85%" [ref=f2e887]'
+                          - 'generic "Daļa no akcijas SKU: 15%; retailer: IKI LT; Akcijas veids: Vairāku preču akcija; Tīkls: IKI LT; SKU akcijā: 7; Daļa: 15%" [ref=f2e888]'
+                      - generic:
+                        - 'generic "Daļa no akcijas SKU: 94%; retailer: Rimi LV; share: 94%; Akcijas veids: Lojalitātes karte"': 94.4%
+                        - 'generic "Daļa no akcijas SKU: 98%; retailer: Barbora LV; share: 98%; Akcijas veids: Lojalitātes karte"': 97.6%
+                        - 'generic "Daļa no akcijas SKU: 88%; retailer: Rimi LT; share: 88%; Akcijas veids: Lojalitātes karte"': 88.2%
+                        - 'generic "Daļa no akcijas SKU: 12%; retailer: Rimi LT; share: 12%; Akcijas veids: Vairāku preču akcija"': 11.…
+                        - 'generic "Daļa no akcijas SKU: 52%; retailer: Barbora LT; share: 52%; Akcijas veids: Lojalitātes karte"': 51.5%
+                        - 'generic "Daļa no akcijas SKU: 48%; retailer: Barbora LT; share: 48%; Akcijas veids: Vairāku preču akcija"': 48.5%
+                        - 'generic "Daļa no akcijas SKU: 85%; retailer: IKI LT; share: 85%; Akcijas veids: Lojalitātes karte"': 85.4%
+                        - 'generic "Daļa no akcijas SKU: 15%; retailer: IKI LT; share: 15%; Akcijas veids: Vairāku preču akcija"': 14.6%
+                      - generic [ref=f2e889]:
+                        - 'generic "retailer: Rimi LV; Tīkls: Rimi LV; Lojalitātes karte: 94%; Standarta atlaide: 3%; Vairāku preču akcija: 3%"'
+                        - 'generic "retailer: Barbora LV; Tīkls: Barbora LV; Lojalitātes karte: 98%; Standarta atlaide: 2%; Vairāku preču akcija: undefined"'
+                        - 'generic "retailer: Rimi LT; Tīkls: Rimi LT; Lojalitātes karte: 88%; Standarta atlaide: undefined; Vairāku preču akcija: 12%"'
+                        - 'generic "retailer: Barbora LT; Tīkls: Barbora LT; Lojalitātes karte: 52%; Standarta atlaide: undefined; Vairāku preču akcija: 48%"'
+                        - 'generic "retailer: IKI LT; Tīkls: IKI LT; Lojalitātes karte: 85%; Standarta atlaide: undefined; Vairāku preču akcija: 15%"'
+                      - 'generic "Symbol legend titled ''Akcijas veids'' for fill color with 3 values: Lojalitātes karte, Standarta atlaide, Vairāku preču akcija" [ref=f2e896]':
+                        - generic [ref=f2e898]:
+                          - generic [ref=f2e902]:
+                            - generic [ref=f2e903]: Lojalitātes karte
+                            - generic [ref=f2e907]: Standarta atlaide
+                            - generic [ref=f2e911]: Vairāku preču ak…
+                          - generic [ref=f2e915]: Akcijas veids
+          - region "Vidējais atlaides dziļums Akcijas SKU ar akcijas cenu · zīmoli bez akcijām nav attēloti" [ref=f2e919]:
+            - generic [ref=f2e920]:
+              - generic [ref=f2e921]:
+                - generic [ref=f2e922]:
+                  - heading "Vidējais atlaides dziļums" [level=4] [ref=f2e923]
+                  - generic [ref=f2e924]: Akcijas SKU ar akcijas cenu · zīmoli bez akcijām nav attēloti
+                - toolbar "Visual actions":
+                  - generic:
+                    - button "Copy"
+                    - generic:
+                      - button "More actions"
+              - group "Visual" [ref=f2e928]:
+                - generic "Vega visualization" [ref=f2e930]:
+                  - img [ref=f2e931]:
+                    - generic [ref=f2e936]:
+                      - generic "X-axis titled 'Vid. atlaides dziļums' for a linear scale with values from 0.0 to 0.5" [ref=f2e940]:
+                        - generic [ref=f2e942]:
+                          - generic:
+                            - generic: 0%
+                            - generic: 10%
+                            - generic: 20%
+                            - generic: 30%
+                            - generic: 40%
+                            - generic: 50%
+                          - generic: Vid. atlaides dziļums
+                      - 'generic "Y-axis for a discrete scale with 4 values: LAIMA, MILKA, PERGALE, KARL FAZER" [ref=f2e943]':
+                        - generic [ref=f2e946]:
+                          - generic [ref=f2e947]: LAIMA
+                          - generic [ref=f2e948]: MILKA
+                          - generic [ref=f2e949]: PERGALE
+                          - generic [ref=f2e950]: KARL FAZER
+                      - generic [ref=f2e953]:
+                        - 'generic "Vid. atlaides dziļums: 26%; brand: MILKA; Tīkls: Barbora LV; Zīmols: MILKA" [ref=f2e961]'
+                        - 'generic "Vid. atlaides dziļums: 32%; brand: PERGALE; Tīkls: Barbora LV; Zīmols: PERGALE" [ref=f2e969]'
+                        - 'generic "Vid. atlaides dziļums: 31%; brand: LAIMA; Tīkls: Rimi LV; Zīmols: LAIMA" [ref=f2e977]'
+                        - 'generic "Vid. atlaides dziļums: 39%; brand: MILKA; Tīkls: Rimi LV; Zīmols: MILKA" [ref=f2e985]'
+                        - 'generic "Vid. atlaides dziļums: 32%; brand: PERGALE; Tīkls: Rimi LV; Zīmols: PERGALE" [ref=f2e993]'
+                        - 'generic "Vid. atlaides dziļums: 40%; brand: KARL FAZER; Tīkls: Rimi LV; Zīmols: KARL FAZER" [ref=f2e1001]'
+                      - 'generic "Symbol legend titled ''Tīkls'' for fill color with 2 values: Barbora LV, Rimi LV" [ref=f2e1002]':
+                        - generic [ref=f2e1004]:
+                          - generic [ref=f2e1008]:
+                            - generic [ref=f2e1009]: Barbora LV
+                            - generic [ref=f2e1015]: Rimi LV
+                          - generic [ref=f2e1021]: Tīkls
+          - region "Konkurentu akciju brīdinājumi" [ref=f2e1024]:
+            - generic [ref=f2e1025]:
+              - heading "Konkurentu akciju brīdinājumi" [level=2] [ref=f2e1026]
+              - generic [ref=f2e1027]: Noteikumi + AI · šonedēļ
+            - list [ref=f2e1028]:
+              - listitem [ref=f2e1029]:
+                - generic [ref=f2e1030]:
+                  - generic [ref=f2e1031]: Augsta
+                  - generic [ref=f2e1032]: MILKA · Barbora LV
+                  - generic "Formulējis Fabric AI" [ref=f2e1034]: AI
+                - generic [ref=f2e1038]: MILKA akcijas pārskats Barbora LV
+                - generic [ref=f2e1039]: "Barbora LV: MILKA akcijā 25 no 35 SKU (71 %, iepriekš 11 %), vidējā atlaide 26 %."
+              - listitem [ref=f2e1040]:
+                - generic [ref=f2e1041]:
+                  - generic [ref=f2e1042]: Info
+                  - generic [ref=f2e1043]: KARL FAZER · Barbora LV
+                  - generic "Formulējis Fabric AI" [ref=f2e1045]: AI
+                - generic [ref=f2e1049]: KARL FAZER akcijas beigas Barbora LV
+                - generic [ref=f2e1050]: KARL FAZER akcija beigusies Barbora LV; akciju īpatsvars kategorijā Šokolāde samazinājās no 67 % līdz 0 % (8 → 0 SKU).
